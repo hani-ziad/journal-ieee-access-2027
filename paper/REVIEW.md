@@ -1,5 +1,9 @@
 # Review log
 
+## Thirteenth pass (25 Nov 2026, evening): the four features lead again
+
+At Hani's request the abstract again opens with the four features as the main contribution, but now followed by their strongest evidence, the TAWOS-to-Red Hat transfer (+0.059, team history no clear gain), and the MariaDB/MongoDB null; then the within-project history result, counts against burndown shape, the time-valid rerun and ageing (248 words). The features are contribution 1 again ("our main contribution"), followed by the replication and cross-source test, then the benchmark. No number changed; 128 of 128 claim checks.
+
 ## Twelfth pass (25 Nov 2026): abstract and contributions reframed
 
 The abstract opened with the four features, so the paper read as a feature-engineering paper whose first claim was also its weakest. It now opens with the comparability problem and the protocol, then gives the findings in order of strength: progress counts beat burndown shape in both sources and within projects; team history gives no clear within-project gain; a model trained on TAWOS ranks serious spillover better inside each Red Hat project because of the four new features (not team history: +0.012 [-0.020, 0.040]), with the MariaDB and MongoDB null stated; then the per-source feature gains with their caveat; time-valid rerun; ageing. The scenario-analysis sentence was cut to stay within 250 words (248). Contributions reordered the same way (benchmark, replication and cross-source test, features, within-project, ageing, data quality, formal setting, labels and decision analysis). No analysis or number changed. Claim checks: the abstract-only scenario check was removed and one transfer check added; 128 of 128 pass (the measurability check on the ten outside projects was run with the raw MariaDB/MongoDB pull absent, so rerun it on the laptop).

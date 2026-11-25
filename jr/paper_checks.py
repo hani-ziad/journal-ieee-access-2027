@@ -394,7 +394,7 @@ tvt = pd.read_csv(jr.ROOT / "results" / "redhat_clean" / "timevalid_transfer.csv
 check("still ranks serious spillover better inside Red Hat projects", tvt.loc[("serious_spillover", NS), "ci_low"] > 0)
 wkd = {s: pd.read_csv(jr.ROOT / "results" / d / "timevalid_weekday.csv").iloc[0] for s, d in (("T", "tawos_all_clean"), ("R", "redhat_clean"))}
 check("no clear edge over the calendar on TAWOS, and a clear one on Red Hat", wkd["T"].ci_low <= 0 and wkd["R"].ci_low > 0)
-check(r"a model ranks serious spillover better inside each Red Hat project (\dPZNewSs{} AUC) thanks to four planning-time features",
+check(r"a model with them ranks serious spillover better inside each Red Hat project (\dPZNewSs{} AUC), while team history adds no clear gain",
       zd.loc[("serious_spillover", "strict+new - strict"), "ci_low"] > 0 and zd.loc[("serious_spillover", "strict - scope"), "ci_low"] <= 0)
 check("within projects neither gain is clear for the same label in the other source",
       Y("planning", "spillover", NS, col="ci_low") <= 0 and W("planning", "serious_spillover", NS, col="ci_low") <= 0)
