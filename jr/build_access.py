@@ -74,8 +74,7 @@ ACK = r"""\section*{Acknowledgment}
 %% IEEE requires the AI system, the sections that use AI-generated content and the level of use to be
 %% stated here. This paragraph describes how the work was actually done in the Claude project. Keep it
 %% accurate: if you rewrite sections yourself or review the code, change the wording to match.
-The sprint-start reconstruction code reused here was written for \cite{abusharkh2027}, with Maryam Hanif
-and Rafat Damseh. The author used Claude (Anthropic), a large language model, to write and run the
+The sprint-start reconstruction code reused here was written for \cite{abusharkh2027}, with Rafat Damseh. The author used Claude (Anthropic), a large language model, to write and run the
 analysis code and to draft and edit the text. The author set the research question, approved the study
 design and every change to it, and checked all statements, numbers and references. The author takes full
 responsibility for the content.
@@ -93,7 +92,7 @@ Colleges of Technology, United Arab Emirates. He previously
 taught computer science for three years at Vanier College, Montreal, Canada. Before teaching, he worked for
 more than ten years as a software engineer in the technology, automotive, aviation, defence and
 secure-payments sectors, with organizations including Ford Motor Company, General Electric, Thales,
-Lockheed Martin and Apple, on embedded and real-time systems, secure payment
+Lockheed Martin and Mobeewave (since acquired by Apple), on embedded and real-time systems, secure payment
 technology and cybersecurity. He holds four Scrum certifications, CSM, A-CSM, CS-CSM and Scrum for AI.
 His research interests include agile software development, mining software repositories and machine
 learning for software project management.

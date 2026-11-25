@@ -123,10 +123,10 @@ check("Ours beats worki by 0.09 to 0.22 AUC", round(min(h2all), 2) == 0.09 and r
 check("on TAWOS, on the held-out subset and on Red Hat",
       all(I(o, "ours - worki", cp, col="ci_low") > 0 and C("in-sprint", o, "ours - worki", cp, "ci_low") > 0
           and X("in-sprint", o, "ours - worki", cp, "ci_low") > 0 for o in SPILL for cp in CPS))
-check("within projects as well as across them, and adding burndown shape to them gives no clear gain",
+check("within projects as well as across them; burndown shape adds no clear gain on top",
       all(W("in-sprint", o, "ours - worki", cp, "ci_low") > 0 and Y("in-sprint", o, "ours - worki", cp, "ci_low") > 0 for o in SPILL for cp in CPS)
       and max(max(W("in-sprint", o, "ours+worki - ours", cp), Y("in-sprint", o, "ours+worki - ours", cp)) for o in ALL4 for cp in CPS) < 0.01)
-check(r"(\dPTNewSp{} AUC, \dPWNewSp{} within projects) and of serious spillover on Red Hat (\dPXNewSs{}, \dPYNewSs{} within)",
+check(r"spillover on TAWOS (\dPTNewSp{}, \dPWNewSp{} within projects) and serious spillover on Red Hat (\dPXNewSs{}, \dPYNewSs{} within)",
       W("planning", "spillover", "strict+new - strict", col="ci_low") > 0 and Y("planning", "serious_spillover", "strict+new - strict", col="ci_low") > 0)
 check("As a group they add to committed scope and team history for spillover on TAWOS and for serious spillover on Red Hat, within projects too, and when a model trained on TAWOS is used on Red Hat",
       P("spillover", "strict+new - strict", col="ci_low") > 0 and X("planning", "spillover", "strict+new - strict", col="ci_low") > 0
@@ -333,8 +333,6 @@ if (R / "robust_net_benefit.csv").exists():
     r5, r9 = nb.loc[("serious_spillover", 0.5)], nb.loc[("serious_spillover", 0.9)]
     check("warning on every sprint is almost as good as any model unless warnings are costly",
           max(r5.nb_planning, r5.nb_25, r5.nb_50) - r5.nb_warn_all < 0.03)
-    check("In a scenario analysis a model beats warning on every sprint only when warnings are costly",
-          max(r5.nb_planning, r5.nb_25, r5.nb_50) - r5.nb_warn_all < 0.03 and min(r9.nb_planning, r9.nb_50) > r9.nb_warn_all + 0.01)
     check("for that label a model beats warning on every sprint only when a warning is costly",
           max(r5.nb_planning, r5.nb_25, r5.nb_50) - r5.nb_warn_all < 0.03 and min(r9.nb_planning, r9.nb_50) > r9.nb_warn_all + 0.01)
     check("the gap is largest", min(r9.nb_planning, r9.nb_50) > r9.nb_warn_all + 0.01)
@@ -396,6 +394,8 @@ tvt = pd.read_csv(jr.ROOT / "results" / "redhat_clean" / "timevalid_transfer.csv
 check("still ranks serious spillover better inside Red Hat projects", tvt.loc[("serious_spillover", NS), "ci_low"] > 0)
 wkd = {s: pd.read_csv(jr.ROOT / "results" / d / "timevalid_weekday.csv").iloc[0] for s, d in (("T", "tawos_all_clean"), ("R", "redhat_clean"))}
 check("no clear edge over the calendar on TAWOS, and a clear one on Red Hat", wkd["T"].ci_low <= 0 and wkd["R"].ci_low > 0)
+check(r"a model ranks serious spillover better inside each Red Hat project (\dPZNewSs{} AUC) thanks to four planning-time features",
+      zd.loc[("serious_spillover", "strict+new - strict"), "ci_low"] > 0 and zd.loc[("serious_spillover", "strict - scope"), "ci_low"] <= 0)
 check("within projects neither gain is clear for the same label in the other source",
       Y("planning", "spillover", NS, col="ci_low") <= 0 and W("planning", "serious_spillover", NS, col="ci_low") <= 0)
 
