@@ -21,6 +21,8 @@ ROOT = Path(__file__).resolve().parents[1]
 def main():
     log = pd.read_csv(ROOT / "data" / "raw" / "tawos_all" / "tawos_resolution_log.csv", header=None,
                       names=["issue", "field", "frm", "to", "t"], dtype={"frm": str, "to": str}, keep_default_na=False)
+    log = log[pd.to_numeric(log["issue"], errors="coerce").notna()].copy()  # drops a header row, if any
+    log["issue"] = log["issue"].astype(int)
     log["t"] = pd.to_datetime(log["t"], errors="coerce")
     log = log.dropna(subset=["t"]).sort_values(["issue", "t"])
     log["state"] = (log["to"].str.strip() != "") & (log["to"].str.upper() != "NULL")
