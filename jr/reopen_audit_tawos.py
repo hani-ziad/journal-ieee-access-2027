@@ -49,7 +49,7 @@ def main():
     f = pd.read_csv(ROOT / "data" / "tawos_all_clean" / "planning_frame.csv", parse_dates=["start_date"])
     f = f[f.nonempty]
     i = pd.read_csv(ROOT / "data" / "tawos_all_clean" / "issue_frame.csv").merge(
-        f[["sprint_id", "start_date", "sprint_length_days"]], on="sprint_id")
+        f[["sprint_id", "project", "start_date", "sprint_length_days"]], on="sprint_id")
     i["start"] = i.start_date.dt.tz_localize(None) if i.start_date.dt.tz is not None else i.start_date
     i["end"] = i.start + pd.to_timedelta(i.sprint_length_days, unit="D")
     i["mid"] = i.start + pd.to_timedelta(i.sprint_length_days / 2, unit="D")
@@ -69,6 +69,10 @@ def main():
     i["done_h"] = i.done.astype(bool)
     i.loc[has, "done_h"] = a.end_h
     (ROOT / "results" / "tawos_all_clean").mkdir(parents=True, exist_ok=True)
+    i["end_mismatch"] = False
+    i.loc[has, "end_mismatch"] = a.end_h != a.end_rule
+    i.groupby("project").agg(pairs=("issue", "size"), end_mismatch=("end_mismatch", "sum")).to_csv(
+        ROOT / "results" / "tawos_all_clean" / "reopen_by_project.csv")
     g = i.groupby("sprint_id").agg(n=("done", "size"), d_rule=("done", "sum"), d_h=("done_h", "sum"))
     sp_rule, sp_h = g.d_rule < g.n, g.d_h < g.n
     ss_rule, ss_h = (1 - g.d_rule / g.n) >= 0.30, (1 - g.d_h / g.n) >= 0.30

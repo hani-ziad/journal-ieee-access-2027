@@ -422,6 +422,9 @@ rl = pd.read_csv(jr.ROOT / "results" / "tawos_all_clean" / "reopen_relabel.csv")
 check(r"replayed them for all \TRoPairs{} committed issue--sprint pairs", tr["pairs"] == 27765 and tr["sprints"] == 2409)
 check("always the same way: the issue had been resolved by then, but its final resolution date is later",
       tr["end_unfinished_by_history_but_done_by_rule"] == 0 and tr["mismatch_at_planned_end"] == tr["end_mismatch_on_reopened_issues"] + tr["end_mismatch_resolution_reset_without_reopening"])
+bp = pd.read_csv(jr.ROOT / "results" / "tawos_all_clean" / "reopen_by_project.csv")
+check(r"from none in \TRoProjNone{} projects to \TRoProjMax\% in \TRoProjMaxName{}",
+      bp.end_mismatch.sum() == tr["mismatch_at_planned_end"] and bp.pairs.sum() == tr["pairs"])
 check("all towards fewer spillovers", tr["spillover_rate_history"] < tr["spillover_rate_rule"] and tr["serious_spillover_rate_history"] < tr["serious_spillover_rate_rule"])
 check(r"Their spillover gain on TAWOS stays clear (\TRoDSp{}, against \TRoDSpPaper{} with the paper's labels)",
       rl.loc[("spillover", "replayed"), "lo"] > 0 and abs(rl.loc[("spillover", "paper"), "delta"] - 0.0373) < 5e-4)

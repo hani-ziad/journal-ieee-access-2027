@@ -29,6 +29,11 @@ def main():
               "TRoSp": pct(t["spillover_label_changes"], t["sprints"]), "TRoSs": pct(t["serious_spillover_label_changes"], t["sprints"]),
               "TRoDSp": iv(rl.loc[("spillover", "replayed")]), "TRoDSpPaper": iv(rl.loc[("spillover", "paper")]),
               "TRoDSs": iv(rl.loc[("serious_spillover", "replayed")]), "TRoDSsPaper": iv(rl.loc[("serious_spillover", "paper")])})
+    bp = pd.read_csv(ROOT / "results" / "tawos_all_clean" / "reopen_by_project.csv")
+    bp["pct"] = 100 * bp.end_mismatch / bp.pairs
+    top = bp.loc[bp.pct.idxmax()]
+    m.update({"TRoProjNone": f"{int((bp.end_mismatch == 0).sum())}", "TRoProjMax": f"{top.pct:.0f}",
+              "TRoProjMaxName": top.project})
     (ROOT / "paper" / "tables" / "reopennums.tex").write_text("".join(f"\\newcommand{{\\{k}}}{{{v}}}\n" for k, v in m.items()))
 
 
