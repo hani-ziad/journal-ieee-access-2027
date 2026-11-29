@@ -352,3 +352,24 @@ named only as the first bin where pooled minus borrowed (or own minus borrowed) 
 later bins. In both sources, otherwise reported as no clear switch.
 
 - **Result (30 Nov 2026).** A fails: the model range covers 93.8% (TAWOS) and 88.6% (Red Hat) but its median width is 0.88 and 0.67 of the whole 0-1 scale, above the 0.5 limit; on TAWOS it is wider than the history range (+0.136 [+0.085, +0.189]), on Red Hat narrower (-0.154 [-0.190, -0.116]). B fails: on the more confident half the model makes the same calls as always predicting the commoner class for spillover and serious spillover (difference 0.000 in both sources); for late closure it is better on Red Hat (-0.029 [-0.081, -0.007]) but not clearly on TAWOS (-0.052 [-0.165, +0.030]). C: the borrowed model beats the velocity ratio for a team with under ten sprints only for late closure (TAWOS +0.214 [+0.092, +0.318], Red Hat +0.180 [+0.036, +0.315]); for the spillover labels the intervals include zero. No switch point: a team's own model is never clearly better than the borrowed one in either source, and over all sprints it is worse for spillover on Red Hat (-0.091 [-0.176, -0.052]) and for serious spillover on Red Hat (-0.048 [-0.113, -0.022]); TAWOS -0.047 [-0.113, +0.011] and -0.010 [-0.055, +0.029]; late closure +0.047 [-0.009, +0.082] and +0.003 [-0.042, +0.021]. Not added to the paper.
+
+## 19. Text baseline (added 30 Nov 2026, written and pushed before any result of this analysis was computed; exploratory)
+
+Why: the paper says "we do not test text" although Sprint2Vec (TSE 2025) found that issue text helps. A reviewer
+will ask what our four features add once text is in. TAWOS only: the Red Hat pull kept no issue text.
+Export: data_export/06_issue_text.sql (title and description of every issue ever in a sprint, and every change to
+either). Code: jr/text_features.py, jr/text_tests.py. Results: results/tawos_all_clean/text_*.csv.
+
+Text at the sprint start t0, per committed issue: title and description replayed as every other field (the To value
+of the last change at or before t0; else the From value of the first later change; else the exported value),
+description cut to 2,000 characters. Same test sprints and quarters as jr/timevalid.py. For each quarter, on the
+committed issues of the training sprints known before it only: TF-IDF (lower-case words and word pairs, in at least
+5 issues, at most 20,000 terms, English stop words removed, sublinear counts), reduced to 50 components by
+truncated SVD (seed 42); a sprint's text vector is the mean over its committed issues. Nothing is fitted on test
+sprints. Model and intervals as in the paper.
+Comparisons (time-valid, pooled and within projects), for spillover, serious spillover and late closure:
+ (a) strict+new+text minus strict+new: does text add to our set;
+ (b) strict+new+text minus strict+text: do the four features still add once text is in;
+ (c) strict+text minus strict, beside strict+new minus strict: text against the four features.
+Reading rule, fixed now: a difference "holds" only with the interval above zero pooled AND within projects.
+The four features "survive text" for a label if (b) holds for it. Everything is reported whichever way it goes.
