@@ -1,5 +1,19 @@
 # Review log
 
+## Seventeenth pass (29 Nov 2026): strict reviewer pass
+
+Verdict: major revision at IEEE Access; reject at a top SE venue as it stands. Ranked by rejection risk:
+1. The main contribution is small and source-dependent: +0.037 spillover on TAWOS but +0.016 (interval on zero) on the held-out subset and +0.016 on Red Hat, which fails the time-valid rerun; serious spillover +0.017 (not clear) on TAWOS, +0.070 on Red Hat. No per-feature ablation in the paper (the 17 Nov analysis, reverted at Hani's request, shows re-estimated share adds nothing alone). The cleanest evidence is the transfer, +0.059 [0.034, 0.081] (checked against results/redhat_clean/transfer_differences.csv).
+2. The spillover labels are near-saturated: 90% and 96% positive (serious 82% and 90%); the TAWOS test set has 73 negatives (110 for serious). The balanced median label (49%) is only secondary.
+3. The primary protocol is not time-valid across projects (638 of 734 TAWOS and 1,021 of 1,536 Red Hat test sprints start before some training sprint). The time-valid rerun exists but is secondary, in a paper about leakage.
+4. Forking paths: many analyses added after the full run (measurability rule, held-out subset, within-project, Red Hat, Holm, choet+ctx, ageing, feature rounds 2 and 3, beta-binomial). Only 8 of 22 TAWOS comparisons hold, 5 after Holm, and 4 of those 8 are H2.
+5. H2 compares against a weakened burndown family; the paper itself says the gap means little. FIXED in this pass: the abstract and the Introduction now state the fair result (burndown indicators add no clear gain on top of progress counts) instead of the 0.09-0.22 gap. 124 of 124 checks pass.
+6. No text or tuned baseline (Sprint2Vec-style text was left out because it helped there, which argues for including it); gradient boosting with fixed settings only.
+7. External validity: open-source TAWOS 2012-2020 plus one company; hidden issues; story-point fallback; transfer fails on MariaDB/MongoDB.
+8. Practical value: at p* = 0.5 warning on every sprint is almost as good as the model for serious spillover; the decision tables have no intervals.
+9. The formal setting is long for what it delivers (the paper calls the results elementary).
+10. Overlap with the CCECE submission must be disclosed in the cover letter; authorship (contributions, approval of bios) must be settled before submission.
+
 ## Sixteenth pass (29 Nov 2026, evening): Dr Rafat's structure comments and Hani's three comments
 
 - Introduction cut from about 1,030 to about 550 words. Second-to-last paragraph: what others did and the three gaps (hindsight, measurement, comparability), plus a two-sentence note on the overlap with the CCECE paper. Last paragraph: three contributions inline, (1) the four features as the main contribution, (2) the two-source benchmark with the cross-source transfer, (3) the stricter evaluation (within-project, time-valid rerun, ageing). The eight-item list and the "short answer" paragraph are gone; the formal setting, labels, decision analysis and data-quality checks are named in one supporting sentence.

@@ -113,17 +113,19 @@ Y = lambda st, o, comp, cp=None, col="delta": float(yd[(yd.stage == st) & (yd.ou
                                                        & ((yd.checkpoint == cp) if cp is not None else yd.checkpoint.isna())][col].iloc[0])
 zd = pd.read_csv(RHR / "transfer_differences.csv").set_index(["outcome", "comparison"])
 Z = lambda o, comp, col="delta": float(zd.loc[(o, comp), col])
-check("ranks spillover better than eleven burndown-chart indicators from an earlier study, by 0.09 to 0.22 AUC, within projects too",
+check("counts of issues done and still open rank spillover well",
       all(I(o, "ours - worki", cp, col="ci_low") > 0 and X("in-sprint", o, "ours - worki", cp, "ci_low") > 0 for o in SPILL for cp in CPS)
       and P("spillover", "strict+new - strict", col="ci_low") > 0 and X("planning", "spillover", "strict+new - strict", col="ci_low") > 0
       and W("planning", "serious_spillover", "strict - scope", col="ci_low") < 0 and Y("planning", "serious_spillover", "strict - scope", col="ci_low") < 0)
 h2all = [I(o, "ours - worki", cp) for o in SPILL for cp in CPS] + [X("in-sprint", o, "ours - worki", cp) for o in SPILL for cp in CPS]
-check("than eleven burndown-chart indicators from an earlier study, by 0.09 to 0.22 AUC", round(min(h2all), 2) == 0.09 and round(max(h2all), 2) == 0.22)
 check("Ours beats worki by 0.09 to 0.22 AUC", round(min(h2all), 2) == 0.09 and round(max(h2all), 2) == 0.22)
 check("on TAWOS, on the held-out subset and on Red Hat",
       all(I(o, "ours - worki", cp, col="ci_low") > 0 and C("in-sprint", o, "ours - worki", cp, "ci_low") > 0
           and X("in-sprint", o, "ours - worki", cp, "ci_low") > 0 for o in SPILL for cp in CPS))
-check("within projects too; adding the indicators gives no clear gain",
+check("eleven burndown-chart indicators from an earlier study add no clear gain on top of them, within projects too",
+      all(W("in-sprint", o, "ours - worki", cp, "ci_low") > 0 and Y("in-sprint", o, "ours - worki", cp, "ci_low") > 0 for o in SPILL for cp in CPS)
+      and max(max(W("in-sprint", o, "ours+worki - ours", cp), Y("in-sprint", o, "ours+worki - ours", cp)) for o in ALL4 for cp in CPS) < 0.01)
+check("burndown-shape indicators add no clear gain to simple progress counts in either source",
       all(W("in-sprint", o, "ours - worki", cp, "ci_low") > 0 and Y("in-sprint", o, "ours - worki", cp, "ci_low") > 0 for o in SPILL for cp in CPS)
       and max(max(W("in-sprint", o, "ours+worki - ours", cp), Y("in-sprint", o, "ours+worki - ours", cp)) for o in ALL4 for cp in CPS) < 0.01)
 check(r"spillover on TAWOS (\dPTNewSp{}, \dPWNewSp{} within projects) and serious spillover on Red Hat (\dPXNewSs{}, \dPYNewSs{} within)",
