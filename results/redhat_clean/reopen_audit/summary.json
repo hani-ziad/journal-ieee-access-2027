@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-29",
+  "source": "Red Hat public Jira (redhat.atlassian.net), changelog of each issue read anonymously via /rest/api/3/issue/{key}/changelog",
+  "sample": "300 committed issue-sprint pairs drawn at random (seed 20261129) from the 79,395 in data/redhat_clean/issue_frame.csv, nonempty sprints",
+  "method": "resolution state replayed from the timestamped 'resolution' field events at sprint start, at 50% of the planned duration and at the planned end, compared with the rule used in the paper (last resolution date recorded at export)",
+  "n": 300,
+  "errors": 0,
+  "resolved_at_start_but_counted_committed": 0,
+  "mismatch_at_midpoint": 5,
+  "mismatch_at_planned_end": 8,
+  "end_done_by_history_but_unfinished_by_rule": 7,
+  "end_unfinished_by_history_but_done_by_rule": 1,
+  "ever_reopened": 20,
+  "done_by_rule": 99,
+  "done_by_history": 105,
+  "wilson95_pct": {"end_mismatch": [1.4, 5.2], "mid_mismatch": [0.7, 3.8], "resolved_at_start": [0.0, 1.3], "ever_reopened": [4.4, 10.1]},
+  "label_flip_simulation": "flip each issue the rule counts unfinished to finished with probability 7/201 (and 0.06 as an upper bound), 200 draws over all 5,093 nonempty Red Hat sprints",
+  "label_flips_pct": {"spillover": [0.37, 0.65], "serious_spillover": [1.01, 1.79]},
+  "mismatch_keys": ["SAT-32615", "GITOPS-2572", "ACM-7899", "TRACING-2968", "RHODS-291", "TRACING-3764", "SAT-35219", "RHODS-25"],
+  "not_covered": "TAWOS (its extract holds no status or resolution history); the models were not rerun with replayed resolution"
+}

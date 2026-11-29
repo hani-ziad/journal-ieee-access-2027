@@ -113,22 +113,18 @@ Y = lambda st, o, comp, cp=None, col="delta": float(yd[(yd.stage == st) & (yd.ou
                                                        & ((yd.checkpoint == cp) if cp is not None else yd.checkpoint.isna())][col].iloc[0])
 zd = pd.read_csv(RHR / "transfer_differences.csv").set_index(["outcome", "comparison"])
 Z = lambda o, comp, col="delta": float(zd.loc[(o, comp), col])
-check("counts of issues done and still open rank spillover well",
-      all(I(o, "ours - worki", cp, col="ci_low") > 0 and X("in-sprint", o, "ours - worki", cp, "ci_low") > 0 for o in SPILL for cp in CPS)
-      and P("spillover", "strict+new - strict", col="ci_low") > 0 and X("planning", "spillover", "strict+new - strict", col="ci_low") > 0
-      and W("planning", "serious_spillover", "strict - scope", col="ci_low") < 0 and Y("planning", "serious_spillover", "strict - scope", col="ci_low") < 0)
 h2all = [I(o, "ours - worki", cp) for o in SPILL for cp in CPS] + [X("in-sprint", o, "ours - worki", cp) for o in SPILL for cp in CPS]
 check("Ours beats worki by 0.09 to 0.22 AUC", round(min(h2all), 2) == 0.09 and round(max(h2all), 2) == 0.22)
 check("on TAWOS, on the held-out subset and on Red Hat",
       all(I(o, "ours - worki", cp, col="ci_low") > 0 and C("in-sprint", o, "ours - worki", cp, "ci_low") > 0
           and X("in-sprint", o, "ours - worki", cp, "ci_low") > 0 for o in SPILL for cp in CPS))
-check("eleven burndown-chart indicators from an earlier study add no clear gain to them, within projects too",
+check("eleven burndown-chart indicators from an earlier study add no clear gain to counts of issues done and still open",
       all(W("in-sprint", o, "ours - worki", cp, "ci_low") > 0 and Y("in-sprint", o, "ours - worki", cp, "ci_low") > 0 for o in SPILL for cp in CPS)
       and max(max(W("in-sprint", o, "ours+worki - ours", cp), Y("in-sprint", o, "ours+worki - ours", cp)) for o in ALL4 for cp in CPS) < 0.01)
 check("burndown-shape indicators add no clear gain to simple progress counts in either source",
       all(W("in-sprint", o, "ours - worki", cp, "ci_low") > 0 and Y("in-sprint", o, "ours - worki", cp, "ci_low") > 0 for o in SPILL for cp in CPS)
       and max(max(W("in-sprint", o, "ours+worki - ours", cp), Y("in-sprint", o, "ours+worki - ours", cp)) for o in ALL4 for cp in CPS) < 0.01)
-check(r"They raise the AUC for spillover on TAWOS by \dPTNewSp{} (\dPWNewSp{} within projects) and for serious spillover on Red Hat by \dPXNewSs{} (\dPYNewSs{} within)",
+check("Within projects the spillover gain keeps its size on TAWOS",
       W("planning", "spillover", "strict+new - strict", col="ci_low") > 0 and Y("planning", "serious_spillover", "strict+new - strict", col="ci_low") > 0)
 check("They add to committed scope and team history for spillover on TAWOS and for serious spillover on Red Hat, within projects too",
       P("spillover", "strict+new - strict", col="ci_low") > 0 and X("planning", "spillover", "strict+new - strict", col="ci_low") > 0
@@ -180,7 +176,8 @@ check("little better than issue age alone", 0 < rkT["model"] - rkT["age"] < 0.05
 check("None of the three changes plain spillover",
       all(q.loc[("spillover", st), "p_lo"] <= 0 <= q.loc[("spillover", st), "p_hi"] for q in (qT, qR) for st in ("+calendar", "+depth", "+issue model")))
 check("added no gain that held in both sources", not any(passes(qT, o, st) and passes(qR, o, st) for o, st in R2))
-check("ranks serious spillover better inside 16 of 17 Red Hat projects", Z("serious_spillover", "strict+new - strict", "ci_low") > 0
+check(r"mean within-project gain \dPZNewSs{} over 16 testable projects, positive in 14", Z("serious_spillover", "strict+new - strict", "ci_low") > 0
+      and (lambda q: int(((q["strict+new"] - q["strict"]) > 0).sum()) == 14 and int(q.dropna().shape[0]) == 16)(pd.read_csv(RHR / "transfer_per_project.csv").query("outcome == 'serious_spillover'").pivot_table(index="project", columns="features", values="auc").dropna())
       and int(pd.read_csv(RHR / "transfer_differences.csv").set_index(["outcome", "comparison"]).loc[("serious_spillover", "strict+new - strict"), "projects"]) == 16)
 check(r"Within projects, history alone adds \dPWStrSs{} \cPWStrSs{} for serious spillover on TAWOS and \dPYStrSs{} \cPYStrSs{} on Red Hat",
       W("planning", "serious_spillover", "strict - scope", col="ci_low") < 0 and Y("planning", "serious_spillover", "strict - scope", col="ci_low") < 0
@@ -381,14 +378,13 @@ check("Most findings keep their size",
 check("History alone still shows no clear within-project gain for serious spillover",
       all(TV(s, "time-valid", "planning", "serious_spillover", "strict - scope", "w_low") < 0 for s in "TR"))
 check("One result does not survive", TV("R", "paper", "planning", "spillover", NS, "p_low") > 0 and TV("R", "time-valid", "planning", "spillover", NS, "p_low") <= 0)
-check("These results hold when training uses only sprints finished before each test sprint, except a small Red Hat spillover gain",
-      TV("R", "time-valid", "planning", "spillover", NS, "p_low") <= 0 and TV("T", "time-valid", "planning", "spillover", NS, "p_low") > 0)
 tvt = pd.read_csv(jr.ROOT / "results" / "redhat_clean" / "timevalid_transfer.csv").set_index(["outcome", "comparison"])
 check("still ranks serious spillover better inside Red Hat projects", tvt.loc[("serious_spillover", NS), "ci_low"] > 0)
 wkd = {s: pd.read_csv(jr.ROOT / "results" / d / "timevalid_weekday.csv").iloc[0] for s, d in (("T", "tawos_all_clean"), ("R", "redhat_clean"))}
 check("no clear edge over the calendar on TAWOS, and a clear one on Red Hat", wkd["T"].ci_low <= 0 and wkd["R"].ci_low > 0)
-check(r"a model with them ranks serious spillover better inside 16 of 17 Red Hat projects (\dPZNewSs{} AUC), while team history adds no clear gain",
-      zd.loc[("serious_spillover", "strict+new - strict"), "ci_low"] > 0 and zd.loc[("serious_spillover", "strict - scope"), "ci_low"] <= 0)
+check(r"a model with them ranks serious spillover better within Red Hat projects (mean gain \TvdZNewSs{} over \TvZProj{} testable projects), while team history adds no clear gain",
+      tvt.loc[("serious_spillover", NS), "ci_low"] > 0 and tvt.loc[("serious_spillover", "strict - scope"), "ci_low"] <= 0
+      and int(tvt.loc[("serious_spillover", NS), "projects"]) == 14)
 check("within projects neither gain is clear for the same label in the other source",
       Y("planning", "spillover", NS, col="ci_low") <= 0 and W("planning", "serious_spillover", NS, col="ci_low") <= 0)
 
@@ -408,6 +404,20 @@ check("For serious spillover on Red Hat the carried-in share, the issue age and 
       and [f for f in F4 if PF("Red Hat", "serious_spillover", DROP, f).lo > 0] == ["carried_in_share"])
 check("The re-estimated share shows no clear gain on its own in either source",
       all(PF(s, o, ADD, "reestimated_share").lo <= 0 for s, o in (("TAWOS", "spillover"), ("TAWOS", "serious_spillover"), ("Red Hat", "spillover"), ("Red Hat", "serious_spillover"))))
+
+# abstract headline under the time-valid protocol (29 Nov 2026)
+check(r"The new features give AUC gains of \TvvdTNewSp{} for spillover on TAWOS (\TvvwTNewSp{} within projects) and \TvvdRNewSs{} for serious spillover on Red Hat (\TvvwRNewSs{} within)",
+      TV("T", "time-valid", "planning", "spillover", NS, "p_low") > 0 and TV("T", "time-valid", "planning", "spillover", NS, "w_low") > 0
+      and TV("R", "time-valid", "planning", "serious_spillover", NS, "p_low") > 0 and TV("R", "time-valid", "planning", "serious_spillover", NS, "w_low") > 0
+      and TV("T", "time-valid", "planning", "serious_spillover", NS, "w_low") <= 0 and TV("R", "time-valid", "planning", "spillover", NS, "w_low") <= 0)
+# reopened-issue audit (results/redhat_clean/reopen_audit)
+import json as _json
+ro = _json.loads((jr.ROOT / "results" / "redhat_clean" / "reopen_audit" / "summary.json").read_text())
+check(r"in a Red Hat sample this misjudged \RoEnd\% of issues at the planned end",
+      ro["n"] == 300 and ro["errors"] == 0 and round(100 * ro["mismatch_at_planned_end"] / ro["n"], 1) == 2.7)
+check("None had been resolved at the sprint start", ro["resolved_at_start_but_counted_committed"] == 0)
+check("mostly issues finished in time and reopened later",
+      ro["end_done_by_history_but_unfinished_by_rule"] > ro["end_unfinished_by_history_but_done_by_rule"])
 
 print(f"{n - len(fails)} of {n} checks pass")
 print("FAILS:", fails)
