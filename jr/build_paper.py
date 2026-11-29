@@ -105,6 +105,8 @@ def fmt(e):
 
 
 def main():
+    from jr import split_tables
+    split_tables.main()
     paper = jr.ROOT / "paper"
     body = (paper / "main_body.tex").read_text()
     scan = body.replace("\\input{theory}", (paper / "theory.tex").read_text())

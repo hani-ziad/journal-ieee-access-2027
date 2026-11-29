@@ -63,7 +63,7 @@ Leakage, where a model sees information it would not have when deployed, is a kn
 
 \subsection{Predictive monitoring and warnings as decisions}
 
-Predictive process monitoring \cite{marquez2018,teinemaa2019} faces the same problem with event logs: it predicts the outcome of a running case from a prefix of its events, and benchmarks compare methods on common logs \cite{difrancesco2018,teinemaa2019}. Our in-sprint checkpoints are prefixes in this sense. Alarm-based monitoring \cite{fahrenkrog2022} treats a warning as a decision with a cost, which is the view we take in Section~\ref{sec:theory}.
+Predictive process monitoring \cite{marquez2018,teinemaa2019} faces the same problem with event logs: it predicts the outcome of a running case from a prefix of its events, and benchmarks compare methods on common logs \cite{difrancesco2018,teinemaa2019}. Our in-sprint checkpoints are prefixes in this sense. Alarm-based monitoring \cite{fahrenkrog2022} treats a warning as a decision with a cost, which is the view we take in the decision analysis.
 
 \subsection{Ranking, thresholds and calibration}
 
@@ -246,7 +246,7 @@ Table~\ref{tab:planauc} gives the AUC of the planning-time sets. Late closure is
 \begin{table}[t]
 \centering
 \small
-\caption{Planning-time ROC-AUC, gradient boosting. Time: per-project time split. LOPO: leave one project out (no project feature).}
+\caption{Planning-time ROC-AUC, gradient boosting. Time: per-project time split. LOPO: leave one project out (no project feature). Seriously late and scope churn: Appendix.}
 \label{tab:planauc}
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{@{}lrrrrrr@{}}
@@ -255,7 +255,7 @@ Table~\ref{tab:planauc} gives the AUC of the planning-time sets. Late closure is
 \cmidrule(lr){2-4}\cmidrule(l){5-7}
 Outcome & scope & strict & +new & scope & strict & +new \\
 \midrule
-\tabinput{tables/planning_auc.tex}
+\tabinput{tables/planning_auc_main.tex}
 \bottomrule
 \end{tabular}
 \end{table}
@@ -270,7 +270,7 @@ Table~\ref{tab:inauc} gives the in-sprint AUC, on the nonempty sprints still ope
 \begin{table}[t]
 \centering
 \small
-\caption{In-sprint ROC-AUC at 25\% and 50\% of the planned duration, gradient boosting, time split.}
+\caption{In-sprint ROC-AUC at 25\% and 50\% of the planned duration, gradient boosting, time split. Seriously late and scope churn: Appendix.}
 \label{tab:inauc}
 \footnotesize
 \setlength{\tabcolsep}{2.4pt}
@@ -278,7 +278,7 @@ Table~\ref{tab:inauc} gives the in-sprint AUC, on the nonempty sprints still ope
 \toprule
 Outcome & At & scope & worki & choet & +ctx & ours & +worki \\
 \midrule
-\tabinput{tables/insprint_auc.tex}
+\tabinput{tables/insprint_auc_main.tex}
 \bottomrule
 \end{tabular}
 \end{table}
@@ -286,7 +286,7 @@ Outcome & At & scope & worki & choet & +ctx & ours & +worki \\
 \begin{table*}[t]
 \centering
 \footnotesize
-\caption{What each family adds to the others during the sprint: differences in AUC with 95\% intervals over projects (gradient boosting, time split).}
+\caption{What each family adds to the others during the sprint: differences in AUC with 95\% intervals over projects (gradient boosting, time split). Seriously late and scope churn: Appendix.}
 \label{tab:fair}
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{@{}llccc@{}}
@@ -294,7 +294,7 @@ Outcome & At & scope & worki & choet & +ctx & ours & +worki \\
 Outcome & At & Burndown shape added & Planning context added & Our progress counts \\
 & & ours+worki $-$ ours & choet+ctx $-$ choet & ours $-$ choet+ctx \\
 \midrule
-\tabinput{tables/fair.tex}
+\tabinput{tables/fair_main.tex}
 \bottomrule
 \end{tabular}
 \end{table*}
@@ -388,22 +388,7 @@ Three further checks belong here. \emph{Transfer.} Scoring only the \TvZN{} of \
 
 A difference of 0.03 AUC means little to a team. Table~\ref{tab:budgets} in the Appendix asks a concrete question instead: if someone can look into only 10\% or 20\% of the sprints, how many of the ones flagged are real problems? The budgets are set over all test sprints, so this is the view of someone who oversees many teams, not of one team. For serious spillover in its median form, the history-aware model raises the hit rate among the top 10\% from \bSmTenScope\% to \bSmTenNew\% (\bSmTenExtra{} more real problems among \bSmTenFlag{} flagged sprints), against a base rate of \bSmTenBase\%. For late closure the gain is \bLcTenScope\% to \bLcTenNew\%.
 
-This is a scenario analysis. The cost of a warning and the share of a failure it averts are assumed, not estimated from interventions, and the table gives point estimates without intervals, so it shows under which assumptions a model could pay, not that acting on a warning improves a sprint. Table~\ref{tab:nb} applies the net benefit (\ref{eq:nb}) on the \NbN{} sprints scored at all three stages. Never warning scores zero. For serious spillover, warning on every sprint is almost as good as any model unless warnings are costly: at $p^{*} = 0.5$ warning on all sprints gives \nbSsHalfAll{} against \nbSsHalfPlan{} at planning and \nbSsHalfB{} at 50\%. The model's margin grows with the threshold: at $p^{*} = 0.7$ the planning model is already ahead, and at $p^{*} = 0.9$, where a warning must be nearly certain to pay, the gap is largest (\nbSsNinePlan{} at planning and \nbSsNineB{} at 50\%, against \nbSsNineAll{} for warning on all). There, waiting until 50\% of the sprint pays only if a warning at that point still averts at least \beSsNineB{} of what an early warning would. For late closure the picture is reversed: warning on all sprints loses at any threshold above the base rate, the planning-time model gains a little (\nbLcThreePlan{} at $p^{*} = 0.3$, \nbLcHalfPlan{} at 0.5), and the in-sprint models gain no more than the planning model, so waiting never pays. Fig.~\ref{fig:reliability} shows the calibration behind these numbers.
-
-\begin{table}[t]
-\centering
-\small
-\caption{Net benefit (\ref{eq:nb}) per sprint, in units of the averted failure cost, on the same \NbN{} test sprints. All: warn on every sprint. Never warning scores 0.}
-\label{tab:nb}
-\setlength{\tabcolsep}{3pt}
-\begin{tabular}{@{}lrrrrr@{}}
-\toprule
-Outcome & $p^{*}$ & All & Planning & 25\% & 50\% \\
-\midrule
-\tabinput{tables/net_benefit.tex}
-\bottomrule
-\end{tabular}
-\end{table}
+This is a scenario analysis. The cost of a warning and the share of a failure it averts are assumed, not estimated from interventions, and the table gives point estimates without intervals, so it shows under which assumptions a model could pay, not that acting on a warning improves a sprint. A warning pays when the calibrated risk is at least $p^{*}$, the cost of a warning divided by the failure cost it averts. Table~\ref{tab:nb} in the Appendix applies the net benefit (\ref{eq:nb}) on the \NbN{} sprints scored at all three stages. Never warning scores zero. For serious spillover, warning on every sprint is almost as good as any model unless warnings are costly: at $p^{*} = 0.5$ warning on all sprints gives \nbSsHalfAll{} against \nbSsHalfPlan{} at planning and \nbSsHalfB{} at 50\%. For late closure the picture is reversed: warning on all sprints loses at any threshold above the base rate, the planning-time model gains a little (\nbLcThreePlan{} at $p^{*} = 0.3$, \nbLcHalfPlan{} at 0.5), and the in-sprint models gain no more than the planning model, so waiting never pays. Fig.~\ref{fig:reliability} shows the calibration behind these numbers.
 
 \begin{figure}[!htb]
 \centering
@@ -412,44 +397,29 @@ Outcome & $p^{*}$ & All & Planning & 25\% & 50\% \\
 \label{fig:reliability}
 \end{figure}
 
-\subsection{Outside projects}
+\subsection{Transfer and cold start}
 \label{sec:external}
 
-Table~\ref{tab:external} trains on all of TAWOS and tests on each outside project with at least five sprints in each class. We find no evidence of transfer. For the two spillover labels, where history helped most inside TAWOS, scope alone scores \eSpScope{} and \eSsScope, and the history-aware sets score lower. For late closure all three sets sit between \eLcStrict{} and \eLcScope. Only \eKSp{} outside projects are testable for spillover, and the spread across projects is large, so we can only say that we see no transfer, not that there is none. We cannot tell whether the cause is the new organisations, because two simpler reasons could explain it. The outside test scores ranking within each project, where history adds little even inside TAWOS (Section~\ref{sec:within}), and its feature sets leave out story points, which MariaDB does not record.
+Trained on all of TAWOS and tested on the ten MariaDB and MongoDB projects, without story points, the models show no clear transfer (Table~\ref{tab:external} in the Appendix). Few of those projects can be scored, so we can only say that we see no transfer there, not that there is none.
 
-The Red Hat cohort allows a better test of transfer: \ZKSs{} projects can be scored for serious spillover, against \eKSs{} here, and story points can stay in. Table~\ref{tab:transfer} trains on all of TAWOS, without the project feature, and scores each Red Hat project on its own sprints. Here the models do transfer. For serious spillover the per-project AUC rises from \zPSsScope{} for scope to \zPSsNew{} for strict+new. The gain comes from the new features (\dPZNewSs{} \cPZNewSs), not from history (\dPZStrSs{} \cPZStrSs), which matches the within-project results. The new features also help spillover (\dPZNewSp{} \cPZNewSp, \ZKSp{} projects) and, slightly, seriously late (\dPZNewSl{} \cPZNewSl). Scope churn does not transfer. The contrast with the MariaDB and MongoDB test is partly story points: two of the four new features, the unestimated and re-estimated shares, carry no information where story points are missing. Sprint2Vec trains one model per project and names cross-project training, for teams with no history of their own, as future work \cite{sprint2vec}. For tabular features this test is a first answer: a model that has never seen a team still ranks that team's sprints, and the features that carry across are the new ones.
+The Red Hat cohort allows a better test of transfer: \ZKSs{} projects can be scored for serious spillover, against \eKSs{} in the outside set, and story points can stay in. Table~\ref{tab:transfer} trains on all of TAWOS, without the project feature, and scores each Red Hat project on its own sprints. Here the models do transfer. For serious spillover the per-project AUC rises from \zPSsScope{} for scope to \zPSsNew{} for strict+new. The gain comes from the new features (\dPZNewSs{} \cPZNewSs), not from history (\dPZStrSs{} \cPZStrSs), which matches the within-project results. The new features also help spillover (\dPZNewSp{} \cPZNewSp, \ZKSp{} projects) and, slightly, seriously late (\dPZNewSl{} \cPZNewSl). Scope churn does not transfer. The contrast with the MariaDB and MongoDB test is partly story points: two of the four new features, the unestimated and re-estimated shares, carry no information where story points are missing. Sprint2Vec trains one model per project and names cross-project training, for teams with no history of their own, as future work \cite{sprint2vec}. For tabular features this test is a first answer: a model that has never seen a team still ranks that team's sprints, and the features that carry across are the new ones.
 
 A follow-up, added after the main results, asks how long a team should borrow. All sprints of each source were scored by the quarter they start in, with models fitted only on sprints whose outcome was known before that quarter: a borrowed model that never saw the team's project, and the team's own model once it had 30 finished sprints with both classes. The own model is never clearly better than the borrowed one, in any band of team history and in either source. Over all scored sprints, own minus borrowed is \CsOwnDTSp{} \CsOwnCTSp{} for spillover, \CsOwnDTSs{} \CsOwnCTSs{} for serious spillover and \CsOwnDTLc{} \CsOwnCTLc{} for late closure on TAWOS, and \CsOwnDRSp{} \CsOwnCRSp, \CsOwnDRSs{} \CsOwnCRSs{} and \CsOwnDRLc{} \CsOwnCRLc{} on Red Hat, where the own model is clearly worse for both spillover labels. Adding the team's sprints to the shared training pool, with the project feature, does help late closure (\CsPoolDTLc{} \CsPoolCTLc{} and \CsPoolDRLc{} \CsPoolCRLc). For a new team, with fewer than ten finished sprints, the borrowed model beats the velocity ratio for late closure (\CsNewDTLc{} \CsNewCTLc{} over \CsNewNT{} sprints on TAWOS, \CsNewDRLc{} \CsNewCRLc{} over \CsNewNR{} on Red Hat); for the two spillover labels the intervals include zero.
 
 \begin{table*}[t]
 \centering
 \footnotesize
-\caption{Trained on all TAWOS sprints, scored on each Red Hat project: mean per-project AUC (gradient boosting, no project feature, story points kept), and paired differences with 95\% intervals over projects. $k$: Red Hat projects with at least five sprints in each class.}
+\caption{Trained on all TAWOS sprints, scored on each Red Hat project: mean per-project AUC (gradient boosting, no project feature, story points kept), and paired differences with 95\% intervals over projects. $k$: Red Hat projects with at least five sprints in each class. Seriously late and scope churn: Appendix.}
 \label{tab:transfer}
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{@{}lrccccc@{}}
 \toprule
 Outcome & $k$ & scope & strict & strict+new & New features & History alone \\
 \midrule
-\tabinput{tables/transfer.tex}
+\tabinput{tables/transfer_main.tex}
 \bottomrule
 \end{tabular}
 \end{table*}
-
-\begin{table}[t]
-\centering
-\footnotesize
-\caption{Outside projects: mean $\pm$ s.d.\ of per-project AUC, gradient boosting trained on all TAWOS sprints. $k$: projects with at least five sprints in each class.}
-\label{tab:external}
-\setlength{\tabcolsep}{3pt}
-\begin{tabular}{@{}lrccc@{}}
-\toprule
-Outcome & $k$ & scope & strict & strict+new \\
-\midrule
-\tabinput{tables/external.tex}
-\bottomrule
-\end{tabular}
-\end{table}
 
 \subsection{Model ageing}
 \label{sec:ageing}
@@ -504,7 +474,7 @@ Late closure is the moment someone pressed ``Complete sprint'' in Jira. That dep
 
 \emph{Construct.} The labels come from Jira fields, not from asking teams whether a sprint went badly, and we validated none of them against a team's own record. Throughout, spillover means committed issues that the export shows as unresolved at the planned end. Late closure and seriously late measure when a sprint was closed in the tool. Spillover counts issues, not effort. The median nonempty sprint leaves \CarryMedPct\% of its committed issues unresolved at the planned end, and \CleanNothingPct\% of nonempty sprints resolve none. In open-source projects an issue is often resolved at a release or a merge rather than when the work stops, so the carry ratio partly measures when a project resolves issues, not only how much work was left. The measurability check catches only issues closed with no date at all; a project that sets resolution dates late passes it and still overstates spillover. We think this is the largest threat to the spillover labels, and only the teams themselves can settle it.
 
-\emph{Internal.} The resolution time $r_i$ is the last one the export records. An issue resolved before the planned end and later reopened therefore counts as unfinished at that end, an issue resolved before a sprint started and reopened later can count as committed to it, and the progress counts at a checkpoint can reflect a later reopening. The time-valid rerun does not remove this. Our extracts keep only the Sprint and Story Points histories, so we measured it separately. For TAWOS we exported the resolution events of the committed issues from its database and replayed them for all \TRoPairs{} committed issue--sprint pairs. At the planned end the rule misjudged \TRoEnd\% of them, always the same way: the issue had been resolved by then, but its final resolution date is later, either because it was reopened (\TRoReo{} pairs) or because its resolution was set again without being cleared, which moves the recorded date (\TRoReset{}). The share varies by project, from none in \TRoProjNone{} projects to \TRoProjMax\% in \TRoProjMaxName{}. At mid-sprint the share was \TRoMid\%, and \TRoStart\% of committed issues were already resolved at the sprint start. Rebuilt from the replayed state, the labels change for \TRoSp\% of TAWOS sprints for spillover and \TRoSs\% for serious spillover, all towards fewer spillovers. We reran the comparison of the new features on these labels. Under the per-project split their spillover gain on TAWOS stays clear (\TRoDSp{}, against \TRoDSpPaper{} with the paper's labels), and their serious-spillover gain, not clear with the paper's labels, becomes clear (\TRoDSs{}, against \TRoDSsPaper{}). The time-valid rerun gives the same picture: spillover \TRoTvSp{} pooled and \TRoTvwSp{} within projects (against \TvvdTNewSp{} and \TvvwTNewSp{}), serious spillover \TRoTvSs{} and \TRoTvwSs{} (against \TvvdTNewSs{} and \TvvwTNewSs{}). Trained on the replayed TAWOS labels, the model with the new features still ranks serious spillover better within Red Hat projects (mean gain \TRoTrSs{} over \TRoTrProj{} projects, against \TvdZNewSs{}). These reruns were added after the full run, so we report them but keep the paper's labels everywhere else. For Red Hat we replayed a random sample of 300 committed issues from its public Jira (the sample, scripts and counts for both sources are in the repository). None had been resolved at the sprint start. At the planned end the rule misjudged \RoEnd\% of them (95\% interval \RoEndCI) and at mid-sprint \RoMid\%. Flipping that share of unfinished issues at random changes about \RoFlipSp\% of spillover and \RoFlipSs\% of serious-spillover labels; we did not rerun the Red Hat models. Both sources hide private issues from anonymous readers (Section~\ref{sec:redhat}), more so on Red Hat (median \GapRhMed\% of issue numbers) than on TAWOS (\GapTwMed\%). A hidden issue in a sprint lowers its committed scope and can hide spillover. The findings that hold in both sources survive this difference, but the absolute AUC values in either source may be off. The reconstruction depends on the change log. Where it is missing, story points fall back on the exported value; we measured the share and repeated the main comparisons without it. Issue type, priority and assignee are left out because only their final values exist, which also means the choet set lacks team and issue features its authors used. The strict, choet+ctx and ours sets carry the project as a feature; leave-one-project-out testing removes it.
+\emph{Internal.} The resolution time $r_i$ is the last one the export records. An issue resolved before the planned end and later reopened therefore counts as unfinished at that end, an issue resolved before a sprint started and reopened later can count as committed to it, and the progress counts at a checkpoint can reflect a later reopening. The time-valid rerun does not remove this. Our extracts keep only the Sprint and Story Points histories, so we measured it separately. For TAWOS we exported the resolution events of the committed issues from its database and replayed them for all \TRoPairs{} committed issue--sprint pairs. At the planned end the rule misjudged \TRoEnd\% of them, always the same way: the issue had been resolved by then, but its final resolution date is later, either because it was reopened (\TRoReo{} pairs) or because its resolution was set again without being cleared, which moves the recorded date (\TRoReset{}). Rebuilt from the replayed state, the labels change for \TRoSp\% of TAWOS sprints for spillover and \TRoSs\% for serious spillover, all towards fewer spillovers. On those labels the spillover gain of the new features on TAWOS stays clear, their serious-spillover gain becomes clear and the transfer to Red Hat holds, and a sample of 300 Red Hat issues gives a similar error (\RoEnd\% at the planned end); the Appendix gives the details. Both sources hide private issues from anonymous readers (Section~\ref{sec:redhat}), more so on Red Hat (median \GapRhMed\% of issue numbers) than on TAWOS (\GapTwMed\%). A hidden issue in a sprint lowers its committed scope and can hide spillover. The findings that hold in both sources survive this difference, but the absolute AUC values in either source may be off. The reconstruction depends on the change log. Where it is missing, story points fall back on the exported value; we measured the share and repeated the main comparisons without it. Issue type, priority and assignee are left out because only their final values exist, which also means the choet set lacks team and issue features its authors used. The strict, choet+ctx and ours sets carry the project as a feature; leave-one-project-out testing removes it.
 
 \emph{Hypotheses and analysis choices.} The hypotheses were written after a development run on eight projects. Several choices were made after the full run: the measurability check, the choet+ctx set, the Holm adjustment, the held-out subset, the Red Hat cohort, the tuned and calendar-cut variants, the within-project analysis and the decision analysis. All are logged with dates and reasons, and we report their effect whichever way it went. The TAWOS held-out subset is not an independent replication: its \ConfProj{} projects are part of the full cohort, so the two estimates share \ConfSprints{} sprints, and every choice made after the full run was made with those projects in view. The Red Hat cohort is our main answer to this threat. Its projects were chosen by a rule fixed before any label was computed on them, and the hypotheses, labels, features, protocol and code were not changed for it. One thing was seen beforehand: the screening of candidate projects printed rough label rates, which the rule does not use. The Red Hat cohort was added after the full TAWOS run, so it is a replication we chose to run, and we report it whichever way it went.
 
@@ -523,6 +493,182 @@ Code, export queries, the measurability and reconstruction checks, the reconstru
 \appendix
 
 \section*{Appendix: Further Results}
+
+\subsection*{Formal results}
+
+\emph{Empty sprints inflate ROC-AUC.}
+
+\begin{proposition}
+\label{prop:auc}
+Split the negatives of a test set into structural negatives $N_0$ and ordinary negatives $N_1$, and let $\pi_0 = |N_0| / (|N_0| + |N_1|)$. Then
+\begin{equation}
+\mathrm{AUC}_{\mathrm{all}} = \pi_0\, A_0 + (1 - \pi_0)\, \mathrm{AUC}_{N_1},
+\label{eq:aucmix}
+\end{equation}
+where $A_0$ is the probability that a random positive outscores a random structural negative, and $\mathrm{AUC}_{N_1}$ is the AUC on the positives and ordinary negatives alone. If the model ranks every structural negative below every positive, $A_0 = 1$ and the inflation is $\pi_0 (1 - \mathrm{AUC}_{N_1})$.
+\end{proposition}
+
+\begin{proof}
+AUC is the probability that a random positive outscores a random negative. Conditioning on which kind of negative is drawn gives (\ref{eq:aucmix}).
+\end{proof}
+
+The decomposition is elementary and holds exactly, so there is nothing to test. Its use is that it puts a number on the inflation.
+
+To show its size we score spillover on all sprints, empty ones included, with the time split made over all sprints (the one used for the late labels, Section~\ref{sec:protocol}). Its test set has \NegAll{} negatives, and \NegStruct{} of them commit nothing, so $\pi_0 = \PiZero$. The model (strict+new, gradient boosting) has an AUC of \AucNonempty{} on the \TestFullNonempty{} nonempty sprints of this test set; this differs from Table~\ref{tab:planauc}, which uses the split made over nonempty sprints. The measured $A_0$ is \AZero, so (\ref{eq:aucmix}) gives \AucPred{} for the full population, which is the AUC observed there. The gap of \Inflation{} is entirely the empty sprints. A study that keeps them in the denominator reports this gap as skill whenever its model ranks empty sprints below the others, as any model with committed scope among its features will ($A_0$ close to one).
+
+\emph{Why a fitted threshold does not travel.} Youden's index picks the threshold that maximises sensitivity plus specificity, which is the same as minimising $\mathrm{FNR} + \mathrm{FPR}$. With prevalence $\pi$, a miss cost $c_{\mathrm{FN}}$ and a false-alarm cost $c_{\mathrm{FP}}$, the expected cost per sprint is $\pi c_{\mathrm{FN}} \mathrm{FNR} + (1 - \pi) c_{\mathrm{FP}} \mathrm{FPR}$. This is proportional to $\mathrm{FNR} + \mathrm{FPR}$ exactly when
+\begin{equation}
+\frac{c_{\mathrm{FN}}}{c_{\mathrm{FP}}} = \frac{1 - \pi}{\pi}.
+\label{eq:youden}
+\end{equation}
+
+\begin{proposition}
+\label{prop:youden}
+On the population where it is fitted, with prevalence $\pi_{\mathrm{train}}$, a Youden threshold minimises expected cost for the cost ratio $(1 - \pi_{\mathrm{train}}) / \pi_{\mathrm{train}}$ given by (\ref{eq:youden}). On another population it is cost-optimal for a given ratio only under further assumptions, for instance that the scores of positives and of negatives are distributed as in training and that the prevalence is the same; if the scores shift, a different threshold can be better even at the same prevalence. For a calibrated score the cost-optimal rule warns when $p \ge p^{*} = c_{\mathrm{FP}} / (c_{\mathrm{FP}} + c_{\mathrm{FN}})$, which does not depend on prevalence \cite{elkan2001}, so recalibrating the score per population and choosing the operating threshold from stated costs are separate steps.
+\end{proposition}
+
+The link between a Youden threshold and the cost ratio it implies is standard in the ROC literature \cite{hernandez2012}; the first sentence of the proposition restates it. The second is a warning, not a theorem: a threshold carried to new teams keeps the training population's implied ratio only as a description of how it was chosen, and whether it is still a good operating point depends on the new teams' scores. We use it to read an empirical pattern, why a threshold that worked on TAWOS misses most failures on some new teams. Sensitivity depends only on the scores of the positives. That it falls with prevalence in our data is plausibly because history features make a team's scores track its own base rate, so a team with fewer failures gets lower scores across the board, its failures included; we have not tested this explanation.
+
+For late closure the training prevalence is \TrainPrev, so the implied ratio is \TrainRatio. On the \ExtProjects{} testable outside projects the same threshold meets prevalences from \PrevMin{} to \PrevMax, where (\ref{eq:youden}) would call for ratios from \RatioMin{} down to \RatioMax. The observed sensitivity runs from \SensMin{} to \SensMax, with a rank correlation of \SpearmanPS{} with prevalence. The ranking travels because AUC does not depend on a threshold; the threshold does not travel. A deployment has to recalibrate it per team or set it from stated costs.
+
+\emph{When issues do not finish independently.}
+
+\begin{proposition}
+\label{prop:overdisp}
+If $p_s \sim \mathrm{Beta}\big((1-q_s)(1-r)/r,\ q_s(1-r)/r\big)$ and, given $p_s$, each committed issue is left unfinished independently with probability $p_s$, then $\mathbb{E}[\rho_s] = 1 - q_s$ and
+\begin{equation}
+\mathrm{Var}[\rho_s] = \frac{q_s (1 - q_s)}{n_s}\,\big(1 + (n_s - 1)\, r\big).
+\label{eq:overdisp}
+\end{equation}
+As $n_s$ grows, $\mathrm{Var}[\rho_s] \to r\, q_s (1 - q_s)$ rather than to zero, and $\Pr[\rho_s \ge \tau] \to \Pr[p_s \ge \tau]$ rather than to 0 or 1.
+\end{proposition}
+
+\begin{proof}
+By the law of total variance, $\mathrm{Var}[\rho_s] = \mathbb{E}[p_s(1-p_s)]/n_s + \mathrm{Var}[p_s]$. For the beta distribution above, $\mathrm{Var}[p_s] = r\,q_s(1-q_s)$ and $\mathbb{E}[p_s(1-p_s)] = (1-r)\,q_s(1-q_s)$. Adding the two terms gives (\ref{eq:overdisp}). Given $p_s$, $\rho_s \to p_s$ as $n_s$ grows, which gives the limits.
+\end{proof}
+
+\subsection*{Warnings as decisions}
+
+A warning raised at checkpoint $c$ costs $\kappa$ and, if the sprint would otherwise fail, averts a fraction $e(c)$ of the failure cost $F$, with $e$ falling as $c$ grows. Warning at calibrated risk $p$ has expected cost $\kappa + F p (1 - e(c))$ against $F p$ for staying silent, so the warning pays when
+\begin{equation}
+p \ge \frac{\kappa}{e(c)\, F}.
+\label{eq:warn}
+\end{equation}
+The bar rises as the sprint goes on, because a late warning saves less. Writing $p^{*} = \kappa / (e(c) F)$ and summing over $N$ sprints, the saving of a warning rule over silence, in units of $e(c) F$ per sprint, is
+\begin{equation}
+\mathrm{NB}(p^{*}) = \frac{\mathrm{TP}}{N} - p^{*}\, \frac{\mathrm{TP} + \mathrm{FP}}{N},
+\label{eq:nb}
+\end{equation}
+which is the net benefit of decision-curve analysis \cite{vickers2006} up to a factor $1 - p^{*}$. At a common threshold, a warning at checkpoint $c$ beats a warning at planning only if $e(c)\,\mathrm{NB}_c > e(0)\,\mathrm{NB}_0$, that is, only if it still averts at least the fraction $\mathrm{NB}_0 / \mathrm{NB}_c$ of what an early warning would. Since $p^{*}$ itself rises as $e(c)$ falls, this is a first-order guide rather than an exact rule. Because (\ref{eq:warn}) needs a calibrated $p$, we report calibration beside AUC.
+
+The model's margin grows with the threshold: at $p^{*} = 0.7$ the planning model is already ahead, and at $p^{*} = 0.9$, where a warning must be nearly certain to pay, the gap is largest (\nbSsNinePlan{} at planning and \nbSsNineB{} at 50\%, against \nbSsNineAll{} for warning on all). There, waiting until 50\% of the sprint pays only if a warning at that point still averts at least \beSsNineB{} of what an early warning would.
+
+\begin{table}[h]
+\centering
+\small
+\caption{Net benefit (\ref{eq:nb}) per sprint, in units of the averted failure cost, on the same \NbN{} test sprints. All: warn on every sprint. Never warning scores 0.}
+\label{tab:nb}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Outcome & $p^{*}$ & All & Planning & 25\% & 50\% \\
+\midrule
+\tabinput{tables/net_benefit.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection*{Outside projects: MariaDB and MongoDB}
+
+Table~\ref{tab:external} trains on all of TAWOS and tests on each outside project with at least five sprints in each class. We find no evidence of transfer. For the two spillover labels, where history helped most inside TAWOS, scope alone scores \eSpScope{} and \eSsScope, and the history-aware sets score lower. For late closure all three sets sit between \eLcStrict{} and \eLcScope. Only \eKSp{} outside projects are testable for spillover, and the spread across projects is large, so we can only say that we see no transfer, not that there is none. We cannot tell whether the cause is the new organisations, because two simpler reasons could explain it. The outside test scores ranking within each project, where history adds little even inside TAWOS (Section~\ref{sec:within}), and its feature sets leave out story points, which MariaDB does not record.
+
+\begin{table}[h]
+\centering
+\footnotesize
+\caption{Outside projects: mean $\pm$ s.d.\ of per-project AUC, gradient boosting trained on all TAWOS sprints. $k$: projects with at least five sprints in each class.}
+\label{tab:external}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrccc@{}}
+\toprule
+Outcome & $k$ & scope & strict & strict+new \\
+\midrule
+\tabinput{tables/external.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection*{Reopened issues: audit and reruns}
+\label{sec:reopen}
+
+Section~\ref{sec:threats} reports that the rule based on the final resolution date misjudges \TRoEnd\% of the committed TAWOS issue--sprint pairs at the planned end. The share varies by project, from none in \TRoProjNone{} projects to \TRoProjMax\% in \TRoProjMaxName{}. At mid-sprint the share was \TRoMid\%, and \TRoStart\% of committed issues were already resolved at the sprint start. We reran the comparison of the new features on these labels. Under the per-project split their spillover gain on TAWOS stays clear (\TRoDSp{}, against \TRoDSpPaper{} with the paper's labels), and their serious-spillover gain, not clear with the paper's labels, becomes clear (\TRoDSs{}, against \TRoDSsPaper{}). The time-valid rerun gives the same picture: spillover \TRoTvSp{} pooled and \TRoTvwSp{} within projects (against \TvvdTNewSp{} and \TvvwTNewSp{}), serious spillover \TRoTvSs{} and \TRoTvwSs{} (against \TvvdTNewSs{} and \TvvwTNewSs{}). Trained on the replayed TAWOS labels, the model with the new features still ranks serious spillover better within Red Hat projects (mean gain \TRoTrSs{} over \TRoTrProj{} projects, against \TvdZNewSs{}). These reruns were added after the full run, so we report them but keep the paper's labels everywhere else. For Red Hat we replayed a random sample of 300 committed issues from its public Jira (the sample, scripts and counts for both sources are in the repository). None had been resolved at the sprint start. At the planned end the rule misjudged \RoEnd\% of them (95\% interval \RoEndCI) and at mid-sprint \RoMid\%. Flipping that share of unfinished issues at random changes about \RoFlipSp\% of spillover and \RoFlipSs\% of serious-spillover labels; we did not rerun the Red Hat models.
+
+\subsection*{The two further labels: seriously late and scope churn}
+
+The hypothesis tests for these two labels are in Table~\ref{tab:hyp}. The tables below give their rows of Tables~\ref{tab:planauc}, \ref{tab:inauc}, \ref{tab:fair} and \ref{tab:transfer}.
+
+\begin{table}[h]
+\centering
+\small
+\caption{Planning-time ROC-AUC for the two further labels; columns as in Table~\ref{tab:planauc}.}
+\label{tab:planaucx}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{Time split} & \multicolumn{3}{c}{LOPO} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Outcome & scope & strict & +new & scope & strict & +new \\
+\midrule
+\tabinput{tables/planning_auc_extra.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering
+\small
+\caption{In-sprint ROC-AUC for seriously late; columns as in Table~\ref{tab:inauc}.}
+\label{tab:inaucx}
+\footnotesize
+\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Outcome & At & scope & worki & choet & +ctx & ours & +worki \\
+\midrule
+\tabinput{tables/insprint_auc_extra.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table*}[h]
+\centering
+\footnotesize
+\caption{What each family adds during the sprint for seriously late; columns as in Table~\ref{tab:fair}.}
+\label{tab:fairx}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Outcome & At & Burndown shape added & Planning context added & Our progress counts \\
+& & ours+worki $-$ ours & choet+ctx $-$ choet & ours $-$ choet+ctx \\
+\midrule
+\tabinput{tables/fair_extra.tex}
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[h]
+\centering
+\footnotesize
+\caption{Trained on TAWOS, scored on each Red Hat project, for the two further labels; columns as in Table~\ref{tab:transfer}.}
+\label{tab:transferx}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrccccc@{}}
+\toprule
+Outcome & $k$ & scope & strict & strict+new & New features & History alone \\
+\midrule
+\tabinput{tables/transfer_extra.tex}
+\bottomrule
+\end{tabular}
+\end{table*}
 
 \subsection*{A second round of features (exploratory)}
 \label{sec:round2}
@@ -753,8 +899,6 @@ Outcome & Stage & Brier & Ref. & ECE & Slope \\
 
 \bibitem{skellam1948} J. G. Skellam, ``A probability distribution derived from the binomial distribution by regarding the probability of success as variable between the sets of trials,'' \emph{J. R. Stat. Soc. Ser. B}, vol. 10, no. 2, pp. 257--261, 1948, doi: \url{10.1111/j.2517-6161.1948.tb00014.x}.
 
-\bibitem{vickers2006} A. J. Vickers and E. B. Elkin, ``Decision curve analysis: A novel method for evaluating prediction models,'' \emph{Med. Decis. Making}, vol. 26, no. 6, pp. 565--574, 2006, doi: \url{10.1177/0272989X06295361}.
-
 \bibitem{breiman2001} L. Breiman, ``Random forests,'' \emph{Mach. Learn.}, vol. 45, no. 1, pp. 5--32, 2001, doi: \url{10.1023/A:1010933404324}.
 
 \bibitem{friedman2001} J. H. Friedman, ``Greedy function approximation: A gradient boosting machine,'' \emph{Ann. Statist.}, vol. 29, no. 5, pp. 1189--1232, 2001, doi: \url{10.1214/aos/1013203451}.
@@ -770,6 +914,8 @@ Outcome & Stage & Brier & Ref. & ECE & Slope \\
 \bibitem{youden1950} W. J. Youden, ``Index for rating diagnostic tests,'' \emph{Cancer}, vol. 3, no. 1, pp. 32--35, 1950, doi: \url{10.1002/1097-0142(1950)3:1<32::AID-CNCR2820030106>3.0.CO;2-3}.
 
 \bibitem{tarone1979} R. E. Tarone, ``Testing the goodness of fit of the binomial distribution,'' \emph{Biometrika}, vol. 66, no. 3, pp. 585--590, 1979, doi: \url{10.1093/biomet/66.3.585}.
+
+\bibitem{vickers2006} A. J. Vickers and E. B. Elkin, ``Decision curve analysis: A novel method for evaluating prediction models,'' \emph{Med. Decis. Making}, vol. 26, no. 6, pp. 565--574, 2006, doi: \url{10.1177/0272989X06295361}.
 
 \end{thebibliography}
 
