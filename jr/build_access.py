@@ -98,31 +98,33 @@ His research interests include agile software development, mining software repos
 learning for software project management.
 \end{IEEEbiography}
 
-%% Drafted 29 Nov 2026 from each author's public UAEU or IEEE profile; each author must check and
-%% approve their own text. Photos: ask each author for one, then switch IEEEbiographynophoto to
-%% IEEEbiography with \includegraphics as for the first author.
-\begin{IEEEbiographynophoto}{Salah Bouktif}
+%% Drafted 29 Nov 2026 from each author's public UAEU or IEEE profile and titles given by Hani;
+%% each author must check and approve their own text. Photos supplied by Hani.
+\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{salah_bouktif.jpg}}]{Salah Bouktif}
 received the engineering degree in computer science in 1994 and the master's degree in industrial
 computing in 1996 from the University of Tunis, Tunisia, and the Ph.D. degree in computer science from
 the University of Montreal, Canada, in 2005. He was a Postdoctoral Scholar at Polytechnique Montr\'eal,
 Canada, from 2005 to 2007. He joined the College of Information Technology, United Arab Emirates
-University, Al Ain, in 2007, where he is an Associate Professor of software engineering and coordinates
+University, Al Ain, in 2007, where he is a Professor of software engineering and coordinates
 the M.Sc. program in software engineering. Before his doctoral studies, he worked as a senior software
 engineer and project manager at the Tunisian national railway company (SNCFT). His research interests
 include search-based software engineering, software quality and testing, machine learning and data
 mining.
-\end{IEEEbiographynophoto}
+\end{IEEEbiography}
 
-\begin{IEEEbiographynophoto}{Rafat Damseh}
+\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{rafat_damseh.jpg}}]{Rafat Damseh}
 received the Ph.D. degree from Polytechnique Montr\'eal, Canada. He led machine
 learning projects at the Computational Clinical Neuroimaging Group of the MGH Martinos Center for
-Biomedical Imaging, Harvard Medical School. Since 2021 he has been an Assistant Professor in the
-Department of Computer Science and Software Engineering, College of Information Technology, United Arab
+Biomedical Imaging, Harvard Medical School. He joined United Arab Emirates University in 2021 and is
+an Associate Professor in the Department of Computer Science and Software Engineering, College of Information Technology, United Arab
 Emirates University, Al Ain. His research interests include machine learning and deep learning for
 medical image computing and computer-aided diagnosis.
-\end{IEEEbiographynophoto}
+\end{IEEEbiography}
 
-%% TODO: biography for Maryam Hanif (no public profile found; ask her for degree, program and interests).
+\begin{IEEEbiographynophoto}{Maryam Hanif}
+is a graduate student at United Arab Emirates University, Al Ain, United Arab Emirates.
+\end{IEEEbiographynophoto}
+%% Minimal bio (no public profile found). Ask Maryam for her degree program and research interests.
 
 \EOD
 
