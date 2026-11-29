@@ -1,5 +1,9 @@
 # Review log
 
+## Fifteenth pass (29 Nov 2026, afternoon): four authors
+
+At Hani's request the journal now lists Hani AbuSharkh, Salah Bouktif, Rafat Damseh and Maryam Hanif (UAEU for the last three). The CCECE citation is now "H. AbuSharkh and S. Bouktif". The acknowledgment says "the authors", with the first author setting the question and checking every number; the running head is "AbuSharkh et al.". Still missing before submission: a biography and photo for each new author (IEEE Access requires them), and confirmation from each that they contributed and approve the paper. On 16 Nov Hani said Maryam had not contributed to the research; IEEE authorship rules need that settled. No number changed; 128 of 128 claim checks pass.
+
 ## Fourteenth pass (29 Nov 2026): sole author everywhere
 
 At Hani's request every paper now lists only Hani AbuSharkh; he will add co-authors later. In this paper that changes two lines: the CCECE citation is now "H. AbuSharkh" only, and the acknowledgment no longer says the reconstruction code was written "with Rafat Damseh". No number changed; 128 of 128 claim checks pass.

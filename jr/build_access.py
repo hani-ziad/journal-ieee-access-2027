@@ -55,7 +55,7 @@ FRONT = r"""\begin{document}
 
 \title{What Predicts Sprint Spillover Without Hindsight? A Two-Source Benchmark of Feature Families on Public Jira Data}
 
-\author{\uppercase{Hani AbuSharkh}\authorrefmark{1,2}}
+\author{\uppercase{Hani AbuSharkh}\authorrefmark{1,2}, \uppercase{Salah Bouktif}\authorrefmark{2}, \uppercase{Rafat Damseh}\authorrefmark{2}, and \uppercase{Maryam Hanif}\authorrefmark{2}}
 
 \address[1]{Higher Colleges of Technology, Al Ain, United Arab Emirates (e-mail: habusharkh@hct.ac.ae)}
 \address[2]{United Arab Emirates University, Al Ain, United Arab Emirates}
@@ -63,8 +63,8 @@ FRONT = r"""\begin{document}
 %% \tfootnote{This work was supported in part by ...}
 
 \markboth
-{AbuSharkh: What Predicts Sprint Spillover Without Hindsight?}
-{AbuSharkh: What Predicts Sprint Spillover Without Hindsight?}
+{AbuSharkh \textit{et al.}: What Predicts Sprint Spillover Without Hindsight?}
+{AbuSharkh \textit{et al.}: What Predicts Sprint Spillover Without Hindsight?}
 
 \corresp{Corresponding author: Hani AbuSharkh (e-mail: habusharkh@hct.ac.ae).}
 
@@ -74,9 +74,9 @@ ACK = r"""\section*{Acknowledgment}
 %% IEEE requires the AI system, the sections that use AI-generated content and the level of use to be
 %% stated here. This paragraph describes how the work was actually done in the Claude project. Keep it
 %% accurate: if you rewrite sections yourself or review the code, change the wording to match.
-The sprint-start reconstruction code reused here was written for \cite{abusharkh2027}. The author used Claude (Anthropic), a large language model, to write and run the
-analysis code and to draft and edit the text. The author set the research question, approved the study
-design and every change to it, and checked all statements, numbers and references. The author takes full
+The sprint-start reconstruction code reused here was written for \cite{abusharkh2027}. The authors used Claude (Anthropic), a large language model, to write and run the
+analysis code and to draft and edit the text. The first author set the research question, approved the study
+design and every change to it, and checked all statements, numbers and references. The authors take full
 responsibility for the content.
 %% After you rewrite the Introduction and Discussion yourself, add: "The author wrote the Introduction
 %% and Discussion."
@@ -97,6 +97,9 @@ technology and cybersecurity. He holds four Scrum certifications, CSM, A-CSM, CS
 His research interests include agile software development, mining software repositories and machine
 learning for software project management.
 \end{IEEEbiography}
+
+%% TODO before submission: IEEE Access needs a biography and a photo for every author.
+%% Add IEEEbiography blocks for Salah Bouktif, Rafat Damseh and Maryam Hanif (text from each author).
 
 \EOD
 
