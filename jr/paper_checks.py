@@ -458,6 +458,28 @@ check("(issues per assignee, for serious spillover), about what chance gives for
 check("Team size added to the strict set or to the choet counts gave no clear gain either",
       not any((pdf.comparison.isin(["strict+team - strict", "choet+team - choet"])) & (pdf.protocol == "time-valid") & (pdf.p_low > 0) & (pdf.w_low > 0)))
 
+# velocity-ratio baseline and cold start (PLAN.md 17 and 18C; added 30 Nov 2026)
+_ex = {c: (pd.read_csv(jr.ROOT / "results" / c / "velocity_rule.csv").set_index(["outcome", "scorer"]),
+           pd.read_csv(jr.ROOT / "results" / c / "coldstart_diff.csv")) for c in ("tawos_all_clean", "redhat_clean")}
+_vt, _ct = _ex["tawos_all_clean"]; _vr, _cr = _ex["redhat_clean"]
+check("For late closure the ratio is at chance",
+      all(abs(v.loc[("late_closure", "velocity ratio"), "pooled"] - 0.5) < 0.05 and v.loc[("late_closure", "model (time-valid)"), "p_low"] > 0 for v in (_vt, _vr)))
+check("within a project the ratio ranks as well as the model",
+      _vt.loc[("serious_spillover", "model (time-valid)"), "w_low"] < 0 < _vt.loc[("serious_spillover", "model (time-valid)"), "w_high"]
+      and _vr.loc[("serious_spillover", "model (time-valid)"), "w_low"] > 0 and _vr.loc[("serious_spillover", "model (time-valid)"), "p_low"] > 0)
+_own = lambda c: c[c.comparison == "own - borrowed"]
+check("The own model is never clearly better than the borrowed one, in any band of team history and in either source",
+      not (_own(_ct).low > 0).any() and not (_own(_cr).low > 0).any())
+_g = lambda c, o, k, cmp: c[(c.outcome == o) & (c.k == k) & (c.comparison == cmp)].iloc[0]
+check("where the own model is clearly worse for both spillover labels",
+      all(_g(_cr, o, "all", "own - borrowed").high < 0 for o in ("spillover", "serious_spillover")))
+check("does help late closure", all(_g(c, "late_closure", "all", "pooled - borrowed").low > 0 for c in (_ct, _cr)))
+check("for the two spillover labels the intervals include zero",
+      all(_g(c, "late_closure", "0-9", "borrowed - ratio").low > 0 for c in (_ct, _cr))
+      and all(_g(c, o, "0-9", "borrowed - ratio").low < 0 < _g(c, o, "0-9", "borrowed - ratio").high
+              for c in (_ct, _cr) for o in ("spillover", "serious_spillover")))
+check("ranked a team's sprints at least as well as one fitted on the team's own history", not (_own(_ct).low > 0).any() and not (_own(_cr).low > 0).any())
+
 print(f"{n - len(fails)} of {n} checks pass")
 print("FAILS:", fails)
 
