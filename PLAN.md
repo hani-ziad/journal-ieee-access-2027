@@ -263,3 +263,7 @@ zero pooled AND within projects. If it helps on TAWOS for at least one outcome, 
 Red Hat and the same tests rerun; a gain is claimed in the paper only if it holds in both sources. If nothing
 helps on TAWOS, Red Hat is not pulled and the paper reports the TAWOS result as a negative finding. Everything is
 reported, including failures. Any change to this plan after the first result is logged here with its reason.
+
+Deviation before any result (29 Nov, while building the features, no outcome computed): the assignee log turned out
+to use TAWOS user ids already, the same as the issue table, so the planned key-to-id mapping was dropped (the last
+log change matches the final assignee for 96% of issues; the rest are data inconsistencies, not a different key).

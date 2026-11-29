@@ -1,0 +1,13 @@
+{
+  "pairs": 27765,
+  "pairs_assignee_replayed": 17023,
+  "pairs_assignee_fallback": 10742,
+  "pairs_unassigned_at_start": 3994,
+  "log_keys_mapped_to_user_ids": 4135,
+  "log_key_mapping_agreement": 0.9644,
+  "assignee_changes": 227557,
+  "change_author_rows": 1953410,
+  "comment_author_rows": 774818,
+  "pairs_with_people_before_start": 27532,
+  "sprints_with_features": 2409
+}
