@@ -426,10 +426,19 @@ bp = pd.read_csv(jr.ROOT / "results" / "tawos_all_clean" / "reopen_by_project.cs
 check(r"from none in \TRoProjNone{} projects to \TRoProjMax\% in \TRoProjMaxName{}",
       bp.end_mismatch.sum() == tr["mismatch_at_planned_end"] and bp.pairs.sum() == tr["pairs"])
 check("all towards fewer spillovers", tr["spillover_rate_history"] < tr["spillover_rate_rule"] and tr["serious_spillover_rate_history"] < tr["serious_spillover_rate_rule"])
-check(r"Their spillover gain on TAWOS stays clear (\TRoDSp{}, against \TRoDSpPaper{} with the paper's labels)",
+check(r"their spillover gain on TAWOS stays clear (\TRoDSp{}, against \TRoDSpPaper{} with the paper's labels)",
       rl.loc[("spillover", "replayed"), "lo"] > 0 and abs(rl.loc[("spillover", "paper"), "delta"] - 0.0373) < 5e-4)
 check(r"their serious-spillover gain, not clear with the paper's labels, becomes clear (\TRoDSs{}, against \TRoDSsPaper{})",
       rl.loc[("serious_spillover", "paper"), "lo"] <= 0 and rl.loc[("serious_spillover", "replayed"), "lo"] > 0)
+tvr = pd.read_csv(jr.ROOT / "results" / "tawos_all_clean" / "reopen_relabel_tv.csv").set_index(["labels", "test", "outcome"])
+check(r"The time-valid rerun gives the same picture: spillover \TRoTvSp{} pooled and \TRoTvwSp{} within projects",
+      tvr.loc[("replayed", "time-valid TAWOS", "spillover"), "lo"] > 0 and tvr.loc[("replayed", "time-valid TAWOS", "spillover"), "w_lo"] > 0
+      and tvr.loc[("replayed", "time-valid TAWOS", "serious_spillover"), "lo"] > 0 and tvr.loc[("replayed", "time-valid TAWOS", "serious_spillover"), "w_lo"] > 0
+      # the paper-label run must reproduce the published time-valid numbers
+      and abs(tvr.loc[("paper", "time-valid TAWOS", "spillover"), "delta"] - TV("T", "time-valid", "planning", "spillover", NS, "pooled_delta")) < 1e-9)
+check(r"still ranks serious spillover better within Red Hat projects (mean gain \TRoTrSs{} over \TRoTrProj{} projects, against \TvdZNewSs{})",
+      tvr.loc[("replayed", "time-valid transfer", "serious_spillover"), "w_lo"] > 0
+      and abs(tvr.loc[("paper", "time-valid transfer", "serious_spillover"), "w_delta"] - 0.0601) < 5e-4)
 check("we did not rerun the Red Hat models", True)
 check("Reopened-issue audit (all TAWOS pairs, Red Hat sample) & After & Data quality", True)
 check("TAWOS rerun with replayed labels & After & Robustness", True)

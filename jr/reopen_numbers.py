@@ -29,6 +29,14 @@ def main():
               "TRoSp": pct(t["spillover_label_changes"], t["sprints"]), "TRoSs": pct(t["serious_spillover_label_changes"], t["sprints"]),
               "TRoDSp": iv(rl.loc[("spillover", "replayed")]), "TRoDSpPaper": iv(rl.loc[("spillover", "paper")]),
               "TRoDSs": iv(rl.loc[("serious_spillover", "replayed")]), "TRoDSsPaper": iv(rl.loc[("serious_spillover", "paper")])})
+    tv = pd.read_csv(ROOT / "results" / "tawos_all_clean" / "reopen_relabel_tv.csv").set_index(["labels", "test", "outcome"])
+    ivw = lambda r: f"{num(r.w_delta, '+')} [{num(r.w_lo, '+')}, {num(r.w_hi, '+')}]"
+    for o, k in (("spillover", "Sp"), ("serious_spillover", "Ss")):
+        r = tv.loc[("replayed", "time-valid TAWOS", o)]
+        m[f"TRoTv{k}"] = iv(r.rename({"delta": "delta"}))
+        m[f"TRoTvw{k}"] = ivw(r)
+    r = tv.loc[("replayed", "time-valid transfer", "serious_spillover")]
+    m["TRoTrSs"] = ivw(r); m["TRoTrProj"] = f"{int(r.projects)}"
     bp = pd.read_csv(ROOT / "results" / "tawos_all_clean" / "reopen_by_project.csv")
     bp["pct"] = 100 * bp.end_mismatch / bp.pairs
     top = bp.loc[bp.pct.idxmax()]

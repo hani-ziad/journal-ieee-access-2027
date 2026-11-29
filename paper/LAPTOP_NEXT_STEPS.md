@@ -4,7 +4,8 @@
    - TAWOS export: run data_export/03_resolution_log.sql in MySQL Workbench, copy
      C:\ProgramData\MySQL\MySQL Server 8.0\Uploads\tawos_resolution_log.csv to data/raw/tawos_all/,
      then python -m jr.reopen_audit_tawos, python -m jr.reopen_relabel_tawos, python -m jr.reopen_numbers.
-   - Still open: rerun the time-valid and transfer comparisons on replayed labels; replay Red Hat in full
+   - Time-valid and transfer reruns on replayed labels: DONE (python -m jr.reopen_relabel_tv).
+   - Still open: replay Red Hat in full
      (needs a re-pull of the resolution field for all cohort issues).
 
 2. Time-valid protocol as the main analysis (both reviews)
