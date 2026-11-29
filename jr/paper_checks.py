@@ -155,7 +155,7 @@ check("about half of the loss for late closure and most of it for spillover",
 check("The gain of the new features survives ageing", G(gR, "serious_spillover", 3, "new gain", "ci_low") > 0)
 check("a three-year-old model lost 0.06 to 0.10 AUC",
       round(min(-G(gR, o, 3) for o in AGED3), 2) == 0.06 and round(max(-G(gR, o, 3) for o in AGED3), 2) == 0.10)
-check("On Red Hat a model trained on data three years older scores 0.06 to 0.10 AUC lower",
+check("On Red Hat, a three-year-old model scores 0.06 to 0.10 AUC lower",
       round(min(-G(gR, o, 3) for o in AGED3), 2) == 0.06 and round(max(-G(gR, o, 3) for o in AGED3), 2) == 0.10)
 check("on Red Hat a three-year-old one ranked every outcome worse than a fresh one", all(G(gR, o, 3, col="ci_high") < 0 for o in AGED3))
 check("at least half of that difference remained when the fresh model was given no more training data",
@@ -179,7 +179,7 @@ check("None of the three changes plain spillover",
       all(q.loc[("spillover", st), "p_lo"] <= 0 <= q.loc[("spillover", st), "p_hi"] for q in (qT, qR) for st in ("+calendar", "+depth", "+issue model")))
 check("added no gain that held in both sources", not any(passes(qT, o, st) and passes(qR, o, st) for o, st in R2))
 check("ranks serious spillover better inside each Red Hat project", Z("serious_spillover", "strict+new - strict", "ci_low") > 0)
-check("Within a project, team history gives no clear gain in either source",
+check(r"Within projects, history alone adds \dPWStrSs{} \cPWStrSs{} for serious spillover on TAWOS and \dPYStrSs{} \cPYStrSs{} on Red Hat",
       W("planning", "serious_spillover", "strict - scope", col="ci_low") < 0 and Y("planning", "serious_spillover", "strict - scope", col="ci_low") < 0
       and W("planning", "spillover", "strict - scope", col="ci_low") < 0 and Y("planning", "spillover", "strict - scope", col="ci_low") < 0)
 check("no feature family we tried moves it much",
