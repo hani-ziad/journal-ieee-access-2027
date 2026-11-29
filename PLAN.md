@@ -227,3 +227,39 @@ the convention for open and reopened issues stated.
 Not done, and why: validation of labels against team records (needs teams); making rolling origin the protocol of every table (would
 regenerate all 22 hypothesis tests and every table; the rerun covers the headline comparisons instead); intervals for the net-benefit
 table; bin counts on the calibration figure; leave-one-organisation-out training.
+
+
+## 15. Fourth feature round: people (added 29 Nov 2026, written and pushed before any result of this analysis was computed)
+
+Why: TAWOS keeps a timestamped assignee history (342,509 assignee changes), the author of every change and the
+author and date of every comment (checked 29 Nov with schema-only queries; no outcome was looked at). These allow
+people features rebuilt as they stood at the sprint start. Export: data_export/04_people_events.sql.
+Code: jr/people_features.py (features), jr/people_tests.py (tests). Results: results/tawos_all_clean/people_*.csv.
+
+Features, over the committed issues of a sprint at its start t0 (the pairs in data/tawos_all_clean/issue_frame.csv):
+- P1 unassigned_share: share of committed issues with no assignee at t0.
+- P2 log_issues_per_assignee: log(1 + committed issues / max(1, distinct assignees at t0)).
+- P3 top_assignee_share: largest share of committed issues held by one assignee at t0 (0 when none is assigned).
+- P4 median_people_per_issue: median, over committed issues, of the distinct people who changed or commented on
+  the issue before t0.
+- P5 new_assignee_share: share of the distinct assignees at t0 who held no committed issue at the start of the
+  project's previous sprint (by start date); missing when there is no previous sprint or no assignee.
+- T team_size: distinct assignees at t0 (used only to complete the earlier-work baselines, below).
+Assignee at t0: the To value of the last assignee change at or before t0; if there is none, the From value of the
+first change after t0; if the issue has no assignee change, its final assignee (static fallback; its share is
+reported). Empty sprints have no committed issues; their P values are missing (median imputation, as for the
+other features).
+
+Tests, with the paper's model (gradient boosting, fixed settings), project one-hot and 2,000 project-cluster
+resamples:
+- H-P (main): strict+new+P1..P5 minus strict+new, for spillover and serious spillover (nonempty sprints) and late
+  closure (all sprints), under the per-project time split and under the time-valid protocol (jr/timevalid.py),
+  pooled and within projects. Holm adjustment over the three outcomes.
+- Each of P1..P5 alone added to strict+new: reported, exploratory.
+- Baseline completion: T added to strict (planning) and to the choet set (in-sprint, 25% and 50%); reported.
+
+Success rule (as in sections 12 and 13): the people set helps an outcome only if its time-valid interval is above
+zero pooled AND within projects. If it helps on TAWOS for at least one outcome, the same fields are pulled for
+Red Hat and the same tests rerun; a gain is claimed in the paper only if it holds in both sources. If nothing
+helps on TAWOS, Red Hat is not pulled and the paper reports the TAWOS result as a negative finding. Everything is
+reported, including failures. Any change to this plan after the first result is logged here with its reason.
