@@ -1,5 +1,9 @@
 # Review log
 
+## Fourteenth pass (29 Nov 2026): sole author everywhere
+
+At Hani's request every paper now lists only Hani AbuSharkh; he will add co-authors later. In this paper that changes two lines: the CCECE citation is now "H. AbuSharkh" only, and the acknowledgment no longer says the reconstruction code was written "with Rafat Damseh". No number changed; 128 of 128 claim checks pass.
+
 ## Thirteenth pass (25 Nov 2026, evening): the four features lead again
 
 At Hani's request the abstract again opens with the four features as the main contribution, but now followed by their strongest evidence, the TAWOS-to-Red Hat transfer (+0.059, team history no clear gain), and the MariaDB/MongoDB null; then the within-project history result, counts against burndown shape, the time-valid rerun and ageing (248 words). The features are contribution 1 again ("our main contribution"), followed by the replication and cross-source test, then the benchmark. No number changed; 128 of 128 claim checks.
