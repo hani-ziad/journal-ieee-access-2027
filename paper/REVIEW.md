@@ -1,5 +1,12 @@
 # Review log
 
+## Sixteenth pass (29 Nov 2026, evening): Dr Rafat's structure comments and Hani's three comments
+
+- Introduction cut from about 1,030 to about 550 words. Second-to-last paragraph: what others did and the three gaps (hindsight, measurement, comparability), plus a two-sentence note on the overlap with the CCECE paper. Last paragraph: three contributions inline, (1) the four features as the main contribution, (2) the two-source benchmark with the cross-source transfer, (3) the stricter evaluation (within-project, time-valid rerun, ageing). The eight-item list and the "short answer" paragraph are gone; the formal setting, labels, decision analysis and data-quality checks are named in one supporting sentence.
+- Abstract: the vague burndown sentence now says what was compared (counting issues done and still open against eleven burndown-chart indicators from an earlier study). 249 words.
+- Section III is now "Methodology": A. Formal Setting, B. Data and Reconstruction, C. Outcomes, Features and Protocol (their old subsections are now sub-subsections). Labels unchanged, so every cross-reference still resolves.
+- Claim checks: five rephrased to the new text; four dropped because their sentences left with the long contribution list (the label verdicts, the data-quality consequence, the within-project summary, the ageing remainder). The facts are still in the body and its own checks. 124 of 124 pass. No number changed.
+
 ## Fifteenth pass (29 Nov 2026, afternoon): four authors
 
 At Hani's request the journal now lists Hani AbuSharkh, Salah Bouktif, Rafat Damseh and Maryam Hanif (UAEU for the last three). The CCECE citation is now "H. AbuSharkh and S. Bouktif". The acknowledgment says "the authors", with the first author setting the question and checking every number; the running head is "AbuSharkh et al.". Still missing before submission: a biography and photo for each new author (IEEE Access requires them), and confirmation from each that they contributed and approve the paper. On 16 Nov Hani said Maryam had not contributed to the research; IEEE authorship rules need that settled. No number changed; 128 of 128 claim checks pass.

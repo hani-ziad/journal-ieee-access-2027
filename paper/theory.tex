@@ -1,12 +1,15 @@
 % Formal setting. Every number here comes from tables/numbers.tex, written by jr/tables.py
 % from results/<cohort>/theory_numbers.json, and is checked by jr/theory_checks.py.
 
-\section{Formal Setting}
+\section{Methodology}
+\label{sec:method}
+
+\subsection{Formal Setting}
 \label{sec:theory}
 
 This section fixes what ``no hindsight'' means for a Jira export, adds a matching rule for the outcomes, and works out four consequences: how empty sprints inflate ROC-AUC, why a threshold fitted on one group of teams does not carry to another, how the two spillover labels should differ, and why a simple model of sprint completion can rank sprints well yet give probabilities that are too extreme. None of them is deep. Their use is that each turns a pattern that is easy to miss into something the data can confirm or contradict. The first three were in the study plan before the full-cohort run; the fourth (Section~\ref{sec:overdisp}) was added after it, to explain a result.
 
-\subsection{The event log and the sprint state}
+\subsubsection{The event log and the sprint state}
 
 A Jira export is an event log $\mathcal{E} = \{(i, f, v^{-}, v^{+}, t)\}$: issue $i$ had field $f$ changed from $v^{-}$ to $v^{+}$ at time $t$. With each issue's creation time $\gamma_i$ and resolution time $r_i$ (the last resolution the export records; we set $r_i = \infty$ while the issue is open, so an open or reopened issue counts as unresolved until it is resolved for the last time), the log gives the value of any field at any time by replaying the changes in order. Write $\mathcal{E}_{\le t}$ for the events up to time $t$, and $\mathcal{F}_t$ for what they tell us together with the sprint calendar, which is fixed at planning. A sprint $s$ has a start $a_s$, a planned end $b_s$ and a closure time $c_s$.
 
@@ -21,7 +24,7 @@ where $\mathrm{sprint}_i(t)$ is the issue's sprint field at time $t$ as replayed
 \end{equation}
 spillover is $y^{\mathrm{sp}}_s = \mathbf{1}[\rho_s > 0]$, serious spillover is $y^{\tau}_s = \mathbf{1}[\rho_s \ge \tau]$, late closure is $y^{\mathrm{late}}_s = \mathbf{1}[c_s - b_s > \delta]$ with $\delta$ one day (three for ``seriously late''), and scope churn is $\mathbf{1}[m_s / n_s \ge \theta]$, where $m_s$ counts issues added after $a_s$ and still in the sprint at $b_s$.
 
-\subsection{Admissible features}
+\subsubsection{Admissible features}
 
 \begin{definition}[Admissible feature]
 A feature $x(s, t)$ for sprint $s$ at prediction time $t$ is admissible if it is a function of $\mathcal{F}_t$ alone, that is, of $\mathcal{E}_{\le t}$ and the sprint calendar.
@@ -37,7 +40,7 @@ An outcome of sprint $s$ that depends on $\{r_i : i \in C_s\}$ is measurable if,
 
 An issue that is closed but has no $r_i$ was finished at an unknown time. Counting it as never finished, which is what a rule that reads only $r_i$ does, makes $\rho_s$ too large and turns a recording habit into spillover. We check this per project (Section~\ref{sec:setup}).
 
-\subsection{Empty sprints inflate ROC-AUC}
+\subsubsection{Empty sprints inflate ROC-AUC}
 
 A sprint with $n_s = 0$ cannot spill, so it is a negative by construction. Keeping such sprints in a spillover evaluation rewards the model for something it did not have to learn.
 
@@ -59,7 +62,7 @@ The decomposition is elementary and holds exactly, so there is nothing to test. 
 
 To show its size we score spillover on all sprints, empty ones included, with the time split made over all sprints (the one used for the late labels, Section~\ref{sec:protocol}). Its test set has \NegAll{} negatives, and \NegStruct{} of them commit nothing, so $\pi_0 = \PiZero$. The model (strict+new, gradient boosting) has an AUC of \AucNonempty{} on the \TestFullNonempty{} nonempty sprints of this test set; this differs from Table~\ref{tab:planauc}, which uses the split made over nonempty sprints. The measured $A_0$ is \AZero, so (\ref{eq:aucmix}) gives \AucPred{} for the full population, which is the AUC observed there. The gap of \Inflation{} is entirely the empty sprints. A study that keeps them in the denominator reports this gap as skill whenever its model ranks empty sprints below the others, as any model with committed scope among its features will ($A_0$ close to one).
 
-\subsection{Why a fitted threshold does not travel}
+\subsubsection{Why a fitted threshold does not travel}
 
 Youden's index picks the threshold that maximises sensitivity plus specificity, which is the same as minimising $\mathrm{FNR} + \mathrm{FPR}$. With prevalence $\pi$, a miss cost $c_{\mathrm{FN}}$ and a false-alarm cost $c_{\mathrm{FP}}$, the expected cost per sprint is $\pi c_{\mathrm{FN}} \mathrm{FNR} + (1 - \pi) c_{\mathrm{FP}} \mathrm{FPR}$. This is proportional to $\mathrm{FNR} + \mathrm{FPR}$ exactly when
 \begin{equation}
@@ -76,7 +79,7 @@ The link between a threshold rule and the cost ratio it implies is standard in t
 
 For late closure the training prevalence is \TrainPrev, so the implied ratio is \TrainRatio. On the \ExtProjects{} testable outside projects the same threshold meets prevalences from \PrevMin{} to \PrevMax, where (\ref{eq:youden}) would call for ratios from \RatioMin{} down to \RatioMax. The observed sensitivity runs from \SensMin{} to \SensMax, with a rank correlation of \SpearmanPS{} with prevalence. The ranking travels because AUC does not depend on a threshold; the threshold does not travel. A deployment has to recalibrate it per team or set it from stated costs.
 
-\subsection{A minimal model of the two spillover labels}
+\subsubsection{A minimal model of the two spillover labels}
 
 Suppose each committed issue of sprint $s$ is finished by the planned end independently with probability $q_s$, a property of the team and the period rather than of the issue. The number left unfinished is then $\mathrm{Binomial}(n_s, 1 - q_s)$, and
 \begin{align}
@@ -87,7 +90,7 @@ Two predictions follow. By (\ref{eq:any}) the ``any'' label is driven by $n_s$ a
 
 The model also gives a predictor with no learning at all. Estimate $q_s$ from the team's last finished sprints, which is admissible, and read the risk of either label off the binomial distribution. If this one-number-per-team model ranks sprints nearly as well as a learned model, then most of what the learned model does is estimate $q_s$.
 
-\subsection{When issues do not finish independently}
+\subsubsection{When issues do not finish independently}
 \label{sec:overdisp}
 
 We added this part after the full run, when the binomial model ranked well but gave poor probabilities. The binomial model assumes that the issues of a sprint finish independently. They plausibly do not: a blocked dependency, a sick developer or an underestimated epic holds back several issues at once. A standard way to allow for this \cite{skellam1948} is to let the unfinished probability $p_s$ itself vary from sprint to sprint around $1 - q_s$, with a beta distribution whose spread is set by one parameter $r \in (0, 1)$, the correlation between two issues of the same sprint. The count left unfinished is then beta-binomial.
@@ -108,7 +111,7 @@ By the law of total variance, $\mathrm{Var}[\rho_s] = \mathbb{E}[p_s(1-p_s)]/n_s
 
 Two things follow. If $r > 0$, the binomial model's variance is too small by the factor $1 + (n_s - 1) r$, which grows with the size of the sprint, so the binomial probabilities will be too extreme for large sprints. And committed scope matters even less for serious spillover than the binomial model says, because a large sprint no longer averages its luck away. Section~\ref{sec:results} estimates $r$ and checks both. Neither model covers scope added during the sprint. We use them to read the results, not as a claim about how teams work.
 
-\subsection{Warnings as decisions}
+\subsubsection{Warnings as decisions}
 
 A warning raised at checkpoint $c$ costs $\kappa$ and, if the sprint would otherwise fail, averts a fraction $e(c)$ of the failure cost $F$, with $e$ falling as $c$ grows. Warning at calibrated risk $p$ has expected cost $\kappa + F p (1 - e(c))$ against $F p$ for staying silent, so the warning pays when
 \begin{equation}
