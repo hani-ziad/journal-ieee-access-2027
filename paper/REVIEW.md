@@ -1,5 +1,11 @@
 # Review log
 
+## Eighteenth pass (29 Nov 2026): third-party review and own review, text fixes
+
+Applied: Proposition 2 restated (a Youden threshold's cost ratio holds on the fitted population; carrying it to new teams is not cost-optimal in general; counterexample from the third-party review accepted). Abstract: AUC differences named as such, "16 of 17 Red Hat projects" (transfer_differences.csv), "no clear transfer". "First test" softened; "every AUC in this literature is pooled" changed to "most". Spillover defined as a Jira record, not validated completion. The last-resolution (reopen) problem stated in Threats. "A model with no learning" renamed "no fitted classifier". Balanced median label reported next to the primary one (0.037 [0.010, 0.061]; LOPO 0.029). Single-feature table added to the Appendix as exploratory (results/perfeature, jr/perfeature.py, jr/perfeature_table.py). Feature rounds 2 and 3 moved to the Appendix. Table of planned and later analyses added. AI statement names the sections. Cover letter draft added. 128 of 128 checks pass. No result changed.
+
+Not done (needs raw data on the laptop, see LAPTOP_NEXT_STEPS.md): the reopened-issue audit and making the time-valid protocol the main analysis.
+
 ## Seventeenth pass (29 Nov 2026): strict reviewer pass
 
 Verdict: major revision at IEEE Access; reject at a top SE venue as it stands. Ranked by rejection risk:

@@ -75,7 +75,8 @@ ACK = r"""\section*{Acknowledgment}
 %% stated here. This paragraph describes how the work was actually done in the Claude project. Keep it
 %% accurate: if you rewrite sections yourself or review the code, change the wording to match.
 The sprint-start reconstruction code reused here was written for \cite{abusharkh2027}. The authors used Claude (Anthropic), a large language model, to write and run the
-analysis code and to draft and edit the text. The first author set the research question, approved the study
+analysis code behind every result in Sections III-B, III-C and IV and the Appendix, and to draft and edit
+the text of every section. The first author set the research question, approved the study
 design and every change to it, and checked all statements, numbers and references. The authors take full
 responsibility for the content.
 %% After you rewrite the Introduction and Discussion yourself, add: "The author wrote the Introduction

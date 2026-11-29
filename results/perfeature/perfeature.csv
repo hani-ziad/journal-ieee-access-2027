@@ -1,0 +1,79 @@
+source,outcome,comparison,feature,delta,lo,hi,rate_above_median,rate_at_or_below,mean_within_project_spearman,n_projects
+TAWOS,spillover,all four new - strict,all four,0.03728265600066305,0.02120683347966052,0.05654214544570667,,,,
+TAWOS,spillover,strict + this one - strict,carried_in_share,0.00703583196899682,-0.002355171036500636,0.018251481315998404,,,,
+TAWOS,spillover,all four - all but this one,carried_in_share,0.006414108967317977,-0.0007373312570497308,0.013222270731863732,,,,
+TAWOS,spillover,strict + this one - strict,log_median_issue_age,0.016506745694568004,0.0056816513965487064,0.03295962711221287,,,,
+TAWOS,spillover,all four - all but this one,log_median_issue_age,0.009750689076326702,-0.004037377295323796,0.02588726514387862,,,,
+TAWOS,spillover,strict + this one - strict,unestimated_share,0.0066627981679895365,-8.338549404815464e-06,0.01430696665898939,,,,
+TAWOS,spillover,all four - all but this one,unestimated_share,0.0010465670528256865,-0.004719445169292122,0.007040062074107446,,,,
+TAWOS,spillover,strict + this one - strict,reestimated_share,0.01130499658052353,-0.0026900178646312224,0.02447790063677434,,,,
+TAWOS,spillover,all four - all but this one,reestimated_share,0.011802374981866315,-0.001196320213531929,0.02387793621876945,,,,
+TAWOS,spillover,direction,carried_in_share,,,,0.9192982456140351,0.8841607565011821,0.15569716799051644,25.0
+TAWOS,spillover,direction,log_median_issue_age,,,,0.924812030075188,0.8770627062706271,0.10246722930161688,25.0
+TAWOS,spillover,direction,unestimated_share,,,,0.9224219489120151,0.8838757396449705,0.07972383114329372,24.0
+TAWOS,spillover,direction,reestimated_share,,,,0.9311551925320887,0.884020618556701,0.020859902573741845,25.0
+TAWOS,serious_spillover,all four new - strict,all four,0.01719114219114226,-0.00850156685840501,0.04959754194042571,,,,
+TAWOS,serious_spillover,strict + this one - strict,carried_in_share,-0.0008814102564104198,-0.016050745434030442,0.011565076908673306,,,,
+TAWOS,serious_spillover,all four - all but this one,carried_in_share,-0.0038024475524472967,-0.019993816005946092,0.007699841090058359,,,,
+TAWOS,serious_spillover,strict + this one - strict,log_median_issue_age,0.016054778554778437,-0.0036144603822505115,0.045876062815896776,,,,
+TAWOS,serious_spillover,all four - all but this one,log_median_issue_age,0.015493881118881392,-0.005834709589932837,0.04189978370477063,,,,
+TAWOS,serious_spillover,strict + this one - strict,unestimated_share,0.0061698717948717174,-0.008893699982880754,0.024858979769885842,,,,
+TAWOS,serious_spillover,all four - all but this one,unestimated_share,-0.0024184149184146575,-0.014152098430078159,0.009521114112866914,,,,
+TAWOS,serious_spillover,strict + this one - strict,reestimated_share,0.0017628205128205066,-0.011090144320043748,0.013867665198391898,,,,
+TAWOS,serious_spillover,all four - all but this one,reestimated_share,0.003292540792540821,-0.006385534554558381,0.01440473758675969,,,,
+TAWOS,serious_spillover,direction,carried_in_share,,,,0.8473684210526315,0.7959022852639874,0.13394530612951247,26.0
+TAWOS,serious_spillover,direction,log_median_issue_age,,,,0.8554720133667502,0.7854785478547854,0.15208298688694696,26.0
+TAWOS,serious_spillover,direction,unestimated_share,,,,0.8524124881740776,0.7951183431952663,0.08385333387193587,25.0
+TAWOS,serious_spillover,direction,reestimated_share,,,,0.8343057176196033,0.8125,-0.015774246441157894,26.0
+TAWOS,late_closure,all four new - strict,all four,0.0009685503911317506,-0.01083894516137752,0.01291897949275732,,,,
+TAWOS,late_closure,strict + this one - strict,carried_in_share,-0.0025503982014656312,-0.009194412546569806,0.0033833643582980794,,,,
+TAWOS,late_closure,all four - all but this one,carried_in_share,0.004190571126593712,0.0009746294168325259,0.007957419809752045,,,,
+TAWOS,late_closure,strict + this one - strict,log_median_issue_age,-0.00016967306122006587,-0.007166771820785203,0.007835525050961323,,,,
+TAWOS,late_closure,all four - all but this one,log_median_issue_age,0.002870302618974474,-0.0013931723546632773,0.007489265776441116,,,,
+TAWOS,late_closure,strict + this one - strict,unestimated_share,0.00015199878400984357,-0.008893524710901062,0.006195238492508849,,,,
+TAWOS,late_closure,all four - all but this one,unestimated_share,0.0003269741283928873,-0.0045573498421850964,0.005106862901898807,,,,
+TAWOS,late_closure,strict + this one - strict,reestimated_share,0.00393959639020558,-0.000928615446137329,0.009552355260248748,,,,
+TAWOS,late_closure,all four - all but this one,reestimated_share,0.0012407342601724602,-0.0028781890265950766,0.007050793747714784,,,,
+TAWOS,late_closure,direction,carried_in_share,,,,0.37915601023017903,0.43702651515151514,-0.014489522386844407,26.0
+TAWOS,late_closure,direction,log_median_issue_age,,,,0.38579545454545455,0.43684759916492694,-0.014143241402809733,26.0
+TAWOS,late_closure,direction,unestimated_share,,,,0.4180451127819549,0.4092071611253197,0.028948330348202808,25.0
+TAWOS,late_closure,direction,reestimated_share,,,,0.3717105263157895,0.42583212735166426,-0.022957374489429257,26.0
+Red Hat,spillover,all four new - strict,all four,0.015707710596100655,0.0025462922295319463,0.02714236976098388,,,,
+Red Hat,spillover,strict + this one - strict,carried_in_share,0.0002540056694065873,-0.01606084568603964,0.010016090305647665,,,,
+Red Hat,spillover,all four - all but this one,carried_in_share,0.0070308769291730355,-0.002268270940989073,0.014669000895172974,,,,
+Red Hat,spillover,strict + this one - strict,log_median_issue_age,0.0053239588307612,-0.003643816042129677,0.014892507993584676,,,,
+Red Hat,spillover,all four - all but this one,log_median_issue_age,0.010068784735275282,0.0043537711932766345,0.016954080727473696,,,,
+Red Hat,spillover,strict + this one - strict,unestimated_share,0.007427125773447396,0.0008154669953899685,0.012861218417286891,,,,
+Red Hat,spillover,all four - all but this one,unestimated_share,0.005903091757007983,0.0006327345378097232,0.011192736707326238,,,,
+Red Hat,spillover,strict + this one - strict,reestimated_share,-0.0015951556038729109,-0.004245207547622945,0.002236906848324329,,,,
+Red Hat,spillover,all four - all but this one,reestimated_share,-0.0019406033142659318,-0.00648713456997734,0.0014541189453062752,,,,
+Red Hat,spillover,direction,carried_in_share,,,,0.9699122440451317,0.945925925925926,0.0868369921448139,16.0
+Red Hat,spillover,direction,log_median_issue_age,,,,0.9712937475422729,0.9431372549019608,0.09448545845582662,16.0
+Red Hat,spillover,direction,unestimated_share,,,,0.9730215827338129,0.9449285465318926,0.05431669581961859,16.0
+Red Hat,spillover,direction,reestimated_share,,,,0.9807527801539777,0.9372050816696915,0.08836482481100821,16.0
+Red Hat,serious_spillover,all four new - strict,all four,0.06997596288221808,0.037897761343141705,0.14100105454239129,,,,
+Red Hat,serious_spillover,strict + this one - strict,carried_in_share,0.05908472618182481,0.02215937183085139,0.12332453727439559,,,,
+Red Hat,serious_spillover,all four - all but this one,carried_in_share,0.023271284029291683,0.007269835924250545,0.06053296474221049,,,,
+Red Hat,serious_spillover,strict + this one - strict,log_median_issue_age,0.03798609946522058,0.014259404438091686,0.08852330342914344,,,,
+Red Hat,serious_spillover,all four - all but this one,log_median_issue_age,0.0010192483276501019,-0.006413677943039336,0.01748584537380261,,,,
+Red Hat,serious_spillover,strict + this one - strict,unestimated_share,0.0178154172955447,0.007037887069228829,0.03499071800209042,,,,
+Red Hat,serious_spillover,all four - all but this one,unestimated_share,0.0061788436096670285,-0.005017438460636456,0.014265233364049992,,,,
+Red Hat,serious_spillover,strict + this one - strict,reestimated_share,-0.002407438463115197,-0.009350680309429205,0.0015198707503341973,,,,
+Red Hat,serious_spillover,all four - all but this one,reestimated_share,-0.0010602418618518294,-0.00776333806644596,0.00667293522357421,,,,
+Red Hat,serious_spillover,direction,carried_in_share,,,,0.9385708315921437,0.8577777777777778,0.17153686371731283,17.0
+Red Hat,serious_spillover,direction,log_median_issue_age,,,,0.9382618953991348,0.8533333333333334,0.16973927990640258,17.0
+Red Hat,serious_spillover,direction,unestimated_share,,,,0.9348021582733813,0.865458347856396,0.06745235433209162,17.0
+Red Hat,serious_spillover,direction,reestimated_share,,,,0.9029084687767323,0.8896551724137931,0.00395884010864124,17.0
+Red Hat,late_closure,all four new - strict,all four,-0.007877331894330042,-0.023538245053169555,0.003978737122741181,,,,
+Red Hat,late_closure,strict + this one - strict,carried_in_share,-0.0003069988826971404,-0.008981794397388531,0.005475420270524343,,,,
+Red Hat,late_closure,all four - all but this one,carried_in_share,-0.0015029973468378977,-0.005668590893918587,0.0022104394219129935,,,,
+Red Hat,late_closure,strict + this one - strict,log_median_issue_age,-0.0016863318908709735,-0.006999748436986747,0.003943009254760039,,,,
+Red Hat,late_closure,all four - all but this one,log_median_issue_age,-0.0011259508317507105,-0.004382897769230126,0.00241645051954716,,,,
+Red Hat,late_closure,strict + this one - strict,unestimated_share,-0.003115822462978479,-0.015598893821636423,0.005916533333282828,,,,
+Red Hat,late_closure,all four - all but this one,unestimated_share,-0.004226207154198192,-0.020545311443610957,0.007068401017827415,,,,
+Red Hat,late_closure,strict + this one - strict,reestimated_share,-0.0049733818996917645,-0.011653261289431066,-0.002013487336592306,,,,
+Red Hat,late_closure,all four - all but this one,reestimated_share,-0.0017304359557089866,-0.0045601714078053746,0.0020968907888930855,,,,
+Red Hat,late_closure,direction,carried_in_share,,,,0.3695150115473441,0.31454107940873155,0.08017845289369052,17.0
+Red Hat,late_closure,direction,log_median_issue_age,,,,0.35818181818181816,0.3228146536089953,0.04943275894840566,17.0
+Red Hat,late_closure,direction,unestimated_share,,,,0.3884861407249467,0.30487033523086654,0.08899427852387343,17.0
+Red Hat,late_closure,direction,reestimated_share,,,,0.3034764826175869,0.37001959503592424,-0.06300760345277293,17.0

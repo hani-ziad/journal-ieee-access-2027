@@ -122,13 +122,13 @@ check("Ours beats worki by 0.09 to 0.22 AUC", round(min(h2all), 2) == 0.09 and r
 check("on TAWOS, on the held-out subset and on Red Hat",
       all(I(o, "ours - worki", cp, col="ci_low") > 0 and C("in-sprint", o, "ours - worki", cp, "ci_low") > 0
           and X("in-sprint", o, "ours - worki", cp, "ci_low") > 0 for o in SPILL for cp in CPS))
-check("eleven burndown-chart indicators from an earlier study add no clear gain on top of them, within projects too",
+check("eleven burndown-chart indicators from an earlier study add no clear gain to them, within projects too",
       all(W("in-sprint", o, "ours - worki", cp, "ci_low") > 0 and Y("in-sprint", o, "ours - worki", cp, "ci_low") > 0 for o in SPILL for cp in CPS)
       and max(max(W("in-sprint", o, "ours+worki - ours", cp), Y("in-sprint", o, "ours+worki - ours", cp)) for o in ALL4 for cp in CPS) < 0.01)
 check("burndown-shape indicators add no clear gain to simple progress counts in either source",
       all(W("in-sprint", o, "ours - worki", cp, "ci_low") > 0 and Y("in-sprint", o, "ours - worki", cp, "ci_low") > 0 for o in SPILL for cp in CPS)
       and max(max(W("in-sprint", o, "ours+worki - ours", cp), Y("in-sprint", o, "ours+worki - ours", cp)) for o in ALL4 for cp in CPS) < 0.01)
-check(r"spillover on TAWOS (\dPTNewSp{}, \dPWNewSp{} within projects) and serious spillover on Red Hat (\dPXNewSs{}, \dPYNewSs{} within)",
+check(r"They raise the AUC for spillover on TAWOS by \dPTNewSp{} (\dPWNewSp{} within projects) and for serious spillover on Red Hat by \dPXNewSs{} (\dPYNewSs{} within)",
       W("planning", "spillover", "strict+new - strict", col="ci_low") > 0 and Y("planning", "serious_spillover", "strict+new - strict", col="ci_low") > 0)
 check("They add to committed scope and team history for spillover on TAWOS and for serious spillover on Red Hat, within projects too",
       P("spillover", "strict+new - strict", col="ci_low") > 0 and X("planning", "spillover", "strict+new - strict", col="ci_low") > 0
@@ -180,7 +180,8 @@ check("little better than issue age alone", 0 < rkT["model"] - rkT["age"] < 0.05
 check("None of the three changes plain spillover",
       all(q.loc[("spillover", st), "p_lo"] <= 0 <= q.loc[("spillover", st), "p_hi"] for q in (qT, qR) for st in ("+calendar", "+depth", "+issue model")))
 check("added no gain that held in both sources", not any(passes(qT, o, st) and passes(qR, o, st) for o, st in R2))
-check("ranks serious spillover better inside each Red Hat project", Z("serious_spillover", "strict+new - strict", "ci_low") > 0)
+check("ranks serious spillover better inside 16 of 17 Red Hat projects", Z("serious_spillover", "strict+new - strict", "ci_low") > 0
+      and int(pd.read_csv(RHR / "transfer_differences.csv").set_index(["outcome", "comparison"]).loc[("serious_spillover", "strict+new - strict"), "projects"]) == 16)
 check(r"Within projects, history alone adds \dPWStrSs{} \cPWStrSs{} for serious spillover on TAWOS and \dPYStrSs{} \cPYStrSs{} on Red Hat",
       W("planning", "serious_spillover", "strict - scope", col="ci_low") < 0 and Y("planning", "serious_spillover", "strict - scope", col="ci_low") < 0
       and W("planning", "spillover", "strict - scope", col="ci_low") < 0 and Y("planning", "spillover", "strict - scope", col="ci_low") < 0)
@@ -380,16 +381,34 @@ check("Most findings keep their size",
 check("History alone still shows no clear within-project gain for serious spillover",
       all(TV(s, "time-valid", "planning", "serious_spillover", "strict - scope", "w_low") < 0 for s in "TR"))
 check("One result does not survive", TV("R", "paper", "planning", "spillover", NS, "p_low") > 0 and TV("R", "time-valid", "planning", "spillover", NS, "p_low") <= 0)
-check("These results hold when training uses only sprints finished before each test sprint, except a small pooled spillover gain on Red Hat",
+check("These results hold when training uses only sprints finished before each test sprint, except a small Red Hat spillover gain",
       TV("R", "time-valid", "planning", "spillover", NS, "p_low") <= 0 and TV("T", "time-valid", "planning", "spillover", NS, "p_low") > 0)
 tvt = pd.read_csv(jr.ROOT / "results" / "redhat_clean" / "timevalid_transfer.csv").set_index(["outcome", "comparison"])
 check("still ranks serious spillover better inside Red Hat projects", tvt.loc[("serious_spillover", NS), "ci_low"] > 0)
 wkd = {s: pd.read_csv(jr.ROOT / "results" / d / "timevalid_weekday.csv").iloc[0] for s, d in (("T", "tawos_all_clean"), ("R", "redhat_clean"))}
 check("no clear edge over the calendar on TAWOS, and a clear one on Red Hat", wkd["T"].ci_low <= 0 and wkd["R"].ci_low > 0)
-check(r"a model with them ranks serious spillover better inside each Red Hat project (\dPZNewSs{} AUC), while team history adds no clear gain",
+check(r"a model with them ranks serious spillover better inside 16 of 17 Red Hat projects (\dPZNewSs{} AUC), while team history adds no clear gain",
       zd.loc[("serious_spillover", "strict+new - strict"), "ci_low"] > 0 and zd.loc[("serious_spillover", "strict - scope"), "ci_low"] <= 0)
 check("within projects neither gain is clear for the same label in the other source",
       Y("planning", "spillover", NS, col="ci_low") <= 0 and W("planning", "serious_spillover", NS, col="ci_low") <= 0)
 
+# balanced label and single features (added 29 Nov 2026, after the third-party review)
+check(r"the new features add \dPTNewSm{} \cPTNewSm{} on TAWOS and \dPLNewSm{} \cPLNewSm{} under leave-one-project-out testing",
+      P("serious_spillover_median", "strict+new - strict", col="ci_low") > 0)
+pf = pd.read_csv(jr.ROOT / "results" / "perfeature" / "perfeature.csv")
+def PF(src, out, comp, feat):
+    return pf[(pf.source == src) & (pf.outcome == out) & (pf.comparison == comp) & (pf.feature == feat)].iloc[0]
+ADD, DROP = "strict + this one - strict", "all four - all but this one"
+F4 = ["carried_in_share", "log_median_issue_age", "unestimated_share", "reestimated_share"]
+check("only the median issue age has a clear gain of its own for spillover on TAWOS, and none is needed once the other three are present",
+      [f for f in F4 if PF("TAWOS", "spillover", ADD, f).lo > 0] == ["log_median_issue_age"]
+      and all(PF("TAWOS", "spillover", DROP, f).lo <= 0 for f in F4))
+check("For serious spillover on Red Hat the carried-in share, the issue age and the unestimated share each add on their own, and only the carried-in share is still needed given the others",
+      [f for f in F4 if PF("Red Hat", "serious_spillover", ADD, f).lo > 0] == F4[:3]
+      and [f for f in F4 if PF("Red Hat", "serious_spillover", DROP, f).lo > 0] == ["carried_in_share"])
+check("The re-estimated share shows no clear gain on its own in either source",
+      all(PF(s, o, ADD, "reestimated_share").lo <= 0 for s, o in (("TAWOS", "spillover"), ("TAWOS", "serious_spillover"), ("Red Hat", "spillover"), ("Red Hat", "serious_spillover"))))
+
 print(f"{n - len(fails)} of {n} checks pass")
 print("FAILS:", fails)
+
