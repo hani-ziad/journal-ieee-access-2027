@@ -175,7 +175,7 @@ rkT = pd.read_csv(jr.RESULTS / "round2_issue_rank.csv").set_index("ranker").auc;
 check("little better than issue age alone", 0 < rkT["model"] - rkT["age"] < 0.05 and 0 < rkR["model"] - rkR["age"] < 0.05)
 check("None of the three changes plain spillover",
       all(q.loc[("spillover", st), "p_lo"] <= 0 <= q.loc[("spillover", st), "p_hi"] for q in (qT, qR) for st in ("+calendar", "+depth", "+issue model")))
-check("added no gain that held in both sources", not any(passes(qT, o, st) and passes(qR, o, st) for o, st in R2))
+check("met none of their success rules", not any(passes(qT, o, st) and passes(qR, o, st) for o, st in R2))
 check(r"mean within-project gain \dPZNewSs{} over 16 testable projects, positive in 14", Z("serious_spillover", "strict+new - strict", "ci_low") > 0
       and (lambda q: int(((q["strict+new"] - q["strict"]) > 0).sum()) == 14 and int(q.dropna().shape[0]) == 16)(pd.read_csv(RHR / "transfer_per_project.csv").query("outcome == 'serious_spillover'").pivot_table(index="project", columns="features", values="auc").dropna())
       and int(pd.read_csv(RHR / "transfer_differences.csv").set_index(["outcome", "comparison"]).loc[("serious_spillover", "strict+new - strict"), "projects"]) == 16)
@@ -217,7 +217,7 @@ check("The in-sprint findings hold in both sources",
       all(W("in-sprint", o, "ours - worki", cp, "ci_low") > 0 and Y("in-sprint", o, "ours - worki", cp, "ci_low") > 0 for o in SPILL for cp in CPS))
 check("The new features keep one gain in each source",
       W("planning", "spillover", "strict+new - strict", col="ci_low") > 0 and Y("planning", "serious_spillover", "strict+new - strict", col="ci_low") > 0)
-check("Team history does not. Within projects",
+check("Team history keeps none. Within projects",
       W("planning", "serious_spillover", "strict - scope", col="ci_low") < 0 and Y("planning", "serious_spillover", "strict - scope", col="ci_low") < 0)
 check("for late closure on TAWOS it ranks a team's own sprints worse than scope", W("planning", "late_closure", "strict - scope", col="ci_high") < 0)
 check("history alone helps late closure when pooled",
@@ -478,7 +478,7 @@ check("for the two spillover labels the intervals include zero",
       all(_g(c, "late_closure", "0-9", "borrowed - ratio").low > 0 for c in (_ct, _cr))
       and all(_g(c, o, "0-9", "borrowed - ratio").low < 0 < _g(c, o, "0-9", "borrowed - ratio").high
               for c in (_ct, _cr) for o in ("spillover", "serious_spillover")))
-check("ranked a team's sprints at least as well as one fitted on the team's own history", not (_own(_ct).low > 0).any() and not (_own(_cr).low > 0).any())
+check("did a model fitted only on the team's sprints rank them clearly better than one fitted on other teams", not (_own(_ct).low > 0).any() and not (_own(_cr).low > 0).any())
 
 print(f"{n - len(fails)} of {n} checks pass")
 print("FAILS:", fails)
