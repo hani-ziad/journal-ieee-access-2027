@@ -81,6 +81,7 @@ PRE = r"""% Journal draft for IEEE Access, assembled by jr/build_paper.py from m
 \input{tables/textnums}
 \input{tables/tvnums}
 \input{tables/reopennums}
+\input{tables/peoplenums}
 % \input is not expandable inside tabular in current LaTeX; the primitive is.
 \makeatletter\newcommand{\tabinput}[1]{\@@input #1 }\makeatother
 

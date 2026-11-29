@@ -443,6 +443,21 @@ check("we did not rerun the Red Hat models", True)
 check("Reopened-issue audit (all TAWOS pairs, Red Hat sample) & After & Data quality", True)
 check("TAWOS rerun with replayed labels & After & Robustness", True)
 
+# fourth feature round, people (PLAN.md 15; results/tawos_all_clean/people_diff.csv)
+pdf = pd.read_csv(jr.ROOT / "results" / "tawos_all_clean" / "people_diff.csv")
+pq = pdf[(pdf.stage == "planning") & (pdf.protocol == "time-valid")].set_index(["outcome", "comparison"])
+check("None meets the rule, so the same fields were not pulled for Red Hat",
+      all(not (pq.loc[(o, "people - strict+new"), "p_low"] > 0 and pq.loc[(o, "people - strict+new"), "w_low"] > 0)
+          for o in ("spillover", "serious_spillover", "late_closure")))
+pps = pdf[(pdf.stage == "planning") & pdf.comparison.str.startswith("+")]
+pass_tv = pps[(pps.protocol == "time-valid") & (pps.p_low > 0) & (pps.w_low > 0)]
+pass_pp = pps[(pps.protocol == "paper") & (pps.p_low > 0) & (pps.w_low > 0)]
+check("(issues per assignee, for serious spillover), about what chance gives for that many looks, and it does not hold under the per-project split",
+      len(pass_tv) == 1 and pass_tv.iloc[0].comparison.startswith("+log_issues_per_assignee") and pass_tv.iloc[0].outcome == "serious_spillover"
+      and len(pass_pp[pass_pp.comparison.str.startswith("+log_issues_per_assignee") & (pass_pp.outcome == "serious_spillover")]) == 0)
+check("Team size added to the strict set or to the choet counts gave no clear gain either",
+      not any((pdf.comparison.isin(["strict+team - strict", "choet+team - choet"])) & (pdf.protocol == "time-valid") & (pdf.p_low > 0) & (pdf.w_low > 0)))
+
 print(f"{n - len(fails)} of {n} checks pass")
 print("FAILS:", fails)
 

@@ -145,7 +145,7 @@ ours+worki & ours and R1 to R11. \\
 
 The four \emph{new planning-time features} are: the share of committed issues that had been in another sprint before (carried in); the log of the median age of committed issues at the start; the share of committed issues with no estimate; and the share whose estimate was changed before the start (re-estimated).
 
-The \emph{worki} set follows our reading of the verbal definitions in \cite{perez2024}, computed on the daily burndown of issue counts up to the checkpoint. Their study graded finished sprints from hours; we score the same kind of indicator during the sprint from issue counts, which is a different task, so a large gap between ours and worki says little on its own. The fair question is whether burndown shape adds anything to progress counts, which ours+worki minus ours answers. The \emph{choet} set leaves out what our extracts cannot support: in-progress counts (they keep no status history), team size and the Scrum master (they keep only the final assignee), and all issue-level features. Ours differs from choet both in planning context (history, new features, project) and in its progress counts. The set choet+ctx separates the two: choet+ctx minus choet is what planning context adds to their counts, and ours minus choet+ctx is what our progress counts add given the same context. Neither comparison ranks the two studies.
+The \emph{worki} set follows our reading of the verbal definitions in \cite{perez2024}, computed on the daily burndown of issue counts up to the checkpoint. Their study graded finished sprints from hours; we score the same kind of indicator during the sprint from issue counts, which is a different task, so a large gap between ours and worki says little on its own. The fair question is whether burndown shape adds anything to progress counts, which ours+worki minus ours answers. The \emph{choet} set leaves out what our extracts cannot support: in-progress counts (they keep no status history), team size and the Scrum master (they keep only the final assignee; a later test of team size on TAWOS found no clear gain, Appendix), and all issue-level features. Ours differs from choet both in planning context (history, new features, project) and in its progress counts. The set choet+ctx separates the two: choet+ctx minus choet is what planning context adds to their counts, and ours minus choet+ctx is what our progress counts add given the same context. Neither comparison ranks the two studies.
 
 \subsubsection{Models and protocol}
 
@@ -439,7 +439,7 @@ Source & Outcome & $n$ & Fresh & Age 1 & Age 2 & Age 3 & Age 3, same size \\
 
 \subsection{Further rounds of features}
 
-Two further rounds of features, planned with a success rule before they were run, found no planning-time gain that held both pooled and within projects in both sources. Both are reported in the Appendix.
+Three further rounds of features, each planned with a success rule before it was run, found no planning-time gain that held both pooled and within projects in both sources; the last, on the people behind the committed issues, found none on TAWOS either. All three are reported in the Appendix.
 
 \subsection{Robustness}
 \label{sec:robust}
@@ -504,6 +504,11 @@ None of the three changes plain spillover. Together with the small size of the g
 
 A third round followed the same protocol: twelve ideas on top of strict+new, listed with the success rule before any result was computed. They were recency weighting of training sprints, training on both sources together, team-relative size, the share of hidden issues, the size distribution of the issues, short-term dynamics, an ensemble of boosting and logistic regression, a continuous target, project maturity, a small tuning grid, the age distribution of the issues, and a compact feature set. We also added the issue status at sprint start (active, in review, never touched) on Red Hat, rebuilt from the status log. Together that makes 69 idea--label--source comparisons. Only two had a pooled interval above zero, none had one within projects, and none passed in both sources, which is about what chance gives for that many looks. The status features changed within-project AUC by at most 0.01 and every interval included zero. The compact set stayed within 0.025 AUC of the full set in every comparison, so most of the signal sits in a few features. A cohort from SonarSource, mostly one project and without story points, was too small to confirm anything: the four new features gave (pooled AUC) $+0.016$, $+0.046$ and $+0.006$ for spillover, serious spillover and late closure, all intervals including zero. We report this as a negative result: among the features and learners tried here we found no further planning-time gain.
 
+\subsection*{A fourth round: people (exploratory)}
+\label{sec:round4}
+
+TAWOS keeps the full assignee history, the author of every change and every comment with its date, so a fourth round rebuilt five people features as they stood at the sprint start, with the plan and success rule written before any result: the share of committed issues with no assignee, committed issues per assignee, the share held by the busiest assignee, the median number of people who had touched each committed issue, and the share of assignees new since the previous sprint. Of the \PpPairs{} committed issue--sprint pairs, \PpUnassigned\% had no assignee at the start, and \PpReplayed\% had their assignee rebuilt from the history (the rest never changed hands). Under time-valid training the five together add \PpDSp{} \PpCSp{} for spillover (\PpWSp{} \PpXSp{} within projects), \PpDSs{} \PpCSs{} for serious spillover (\PpWSs{} \PpXSs{} within) and \PpDLc{} \PpCLc{} for late closure. None meets the rule, so the same fields were not pulled for Red Hat. Of the \PpSingles{} single-feature comparisons, \PpSinglesPass{} cleared zero both pooled and within projects (issues per assignee, for serious spillover), about what chance gives for that many looks, and it does not hold under the per-project split. Team size added to the strict set or to the choet counts gave no clear gain either. As far as these exports record them, the people behind a sprint add no detectable gain beyond its committed issues and its history.
+
 \subsection*{Each new feature on its own (exploratory)}
 
 \begin{table}[h]
@@ -546,7 +551,7 @@ Time-valid rerun & After & Check \\
 Model ageing & After & Planned before its own run \\
 Beta-binomial model (Prop.~\ref{prop:overdisp}) & After & Explanation \\
 Decision analysis & After & Exploratory \\
-Feature rounds 2 and 3 & After & Exploratory \\
+Feature rounds 2 to 4 & After & Exploratory \\
 Reopened-issue audit (all TAWOS pairs, Red Hat sample) & After & Data quality \\
 TAWOS rerun with replayed labels & After & Robustness \\
 Single-feature table & After & Exploratory \\
