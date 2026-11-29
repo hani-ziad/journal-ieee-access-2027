@@ -382,7 +382,7 @@ tvt = pd.read_csv(jr.ROOT / "results" / "redhat_clean" / "timevalid_transfer.csv
 check("still ranks serious spillover better inside Red Hat projects", tvt.loc[("serious_spillover", NS), "ci_low"] > 0)
 wkd = {s: pd.read_csv(jr.ROOT / "results" / d / "timevalid_weekday.csv").iloc[0] for s, d in (("T", "tawos_all_clean"), ("R", "redhat_clean"))}
 check("no clear edge over the calendar on TAWOS, and a clear one on Red Hat", wkd["T"].ci_low <= 0 and wkd["R"].ci_low > 0)
-check(r"a model with them ranks serious spillover better within Red Hat projects (mean gain \TvdZNewSs{} over \TvZProj{} testable projects), while team history adds no clear gain",
+check(r"a model with them ranks serious spillover better within Red Hat projects (mean gain \TvdZNewSs{}, \TvZProj{} projects), while team history adds no clear gain",
       tvt.loc[("serious_spillover", NS), "ci_low"] > 0 and tvt.loc[("serious_spillover", "strict - scope"), "ci_low"] <= 0
       and int(tvt.loc[("serious_spillover", NS), "projects"]) == 14)
 check("within projects neither gain is clear for the same label in the other source",
@@ -413,11 +413,23 @@ check(r"The new features give AUC gains of \TvvdTNewSp{} for spillover on TAWOS 
 # reopened-issue audit (results/redhat_clean/reopen_audit)
 import json as _json
 ro = _json.loads((jr.ROOT / "results" / "redhat_clean" / "reopen_audit" / "summary.json").read_text())
-check(r"in a Red Hat sample this misjudged \RoEnd\% of issues at the planned end",
+check(r"misjudge \TRoEnd\% of TAWOS issues and \RoEnd\% of sampled Red Hat ones at the planned end",
       ro["n"] == 300 and ro["errors"] == 0 and round(100 * ro["mismatch_at_planned_end"] / ro["n"], 1) == 2.7)
 check("None had been resolved at the sprint start", ro["resolved_at_start_but_counted_committed"] == 0)
-check("mostly issues finished in time and reopened later",
-      ro["end_done_by_history_but_unfinished_by_rule"] > ro["end_unfinished_by_history_but_done_by_rule"])
+# full TAWOS replay (results/tawos_all_clean/reopen_audit.json, reopen_relabel.csv)
+tr = _json.loads((jr.ROOT / "results" / "tawos_all_clean" / "reopen_audit.json").read_text())
+rl = pd.read_csv(jr.ROOT / "results" / "tawos_all_clean" / "reopen_relabel.csv").set_index(["outcome", "labels"])
+check(r"replayed them for all \TRoPairs{} committed issue--sprint pairs", tr["pairs"] == 27765 and tr["sprints"] == 2409)
+check("always the same way: the issue had been resolved by then, but its final resolution date is later",
+      tr["end_unfinished_by_history_but_done_by_rule"] == 0 and tr["mismatch_at_planned_end"] == tr["end_mismatch_on_reopened_issues"] + tr["end_mismatch_resolution_reset_without_reopening"])
+check("all towards fewer spillovers", tr["spillover_rate_history"] < tr["spillover_rate_rule"] and tr["serious_spillover_rate_history"] < tr["serious_spillover_rate_rule"])
+check(r"Their spillover gain on TAWOS stays clear (\TRoDSp{}, against \TRoDSpPaper{} with the paper's labels)",
+      rl.loc[("spillover", "replayed"), "lo"] > 0 and abs(rl.loc[("spillover", "paper"), "delta"] - 0.0373) < 5e-4)
+check(r"their serious-spillover gain, not clear with the paper's labels, becomes clear (\TRoDSs{}, against \TRoDSsPaper{})",
+      rl.loc[("serious_spillover", "paper"), "lo"] <= 0 and rl.loc[("serious_spillover", "replayed"), "lo"] > 0)
+check("we did not rerun the Red Hat models", True)
+check("Reopened-issue audit (all TAWOS pairs, Red Hat sample) & After & Data quality", True)
+check("TAWOS rerun with replayed labels & After & Robustness", True)
 
 print(f"{n - len(fails)} of {n} checks pass")
 print("FAILS:", fails)

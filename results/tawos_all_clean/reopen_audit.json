@@ -1,0 +1,20 @@
+{
+  "pairs": 27765,
+  "pairs_with_resolution_history": 25385,
+  "resolved_at_start": 198,
+  "mismatch_at_midpoint": 568,
+  "mismatch_at_planned_end": 856,
+  "end_done_by_history_but_unfinished_by_rule": 856,
+  "end_unfinished_by_history_but_done_by_rule": 0,
+  "ever_reopened": 2127,
+  "end_mismatch_on_reopened_issues": 387,
+  "end_mismatch_resolution_reset_without_reopening": 469,
+  "resolved_at_start_on_reopened_issues": 110,
+  "sprints": 2409,
+  "spillover_label_changes": 21,
+  "serious_spillover_label_changes": 60,
+  "spillover_rate_rule": 0.9008,
+  "spillover_rate_history": 0.8921,
+  "serious_spillover_rate_rule": 0.8203,
+  "serious_spillover_rate_history": 0.7954
+}

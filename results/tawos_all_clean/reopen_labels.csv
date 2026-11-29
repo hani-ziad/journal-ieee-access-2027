@@ -1,0 +1,2410 @@
+sprint_id,label_spillover_h,label_serious_spillover_h
+Alloy Framework__574,1,1
+Alloy Framework__604,1,1
+Alloy Framework__609,1,1
+Alloy Framework__614,1,1
+Alloy Framework__615,1,1
+Alloy Framework__616,1,1
+Alloy Framework__622,1,1
+Alloy Framework__623,1,1
+Alloy Framework__624,1,1
+Alloy Framework__626,0,0
+Alloy Framework__627,0,0
+Alloy Framework__628,1,1
+Alloy Framework__630,1,1
+Alloy Framework__631,0,0
+Alloy Framework__632,1,1
+Alloy Framework__637,1,1
+Alloy Framework__639,0,0
+Alloy Framework__649,1,1
+Alloy Framework__650,0,0
+Alloy Framework__652,0,0
+Alloy Framework__655,0,0
+Alloy Framework__656,0,0
+Alloy Framework__663,1,0
+Alloy Framework__664,1,1
+Alloy Framework__665,1,1
+Alloy Framework__668,1,1
+Alloy Framework__669,1,0
+Alloy Framework__670,1,1
+Alloy Framework__671,1,1
+Alloy Framework__672,0,0
+Alloy Framework__673,1,0
+Alloy Framework__674,1,1
+Alloy Framework__675,0,0
+Alloy Framework__678,1,1
+Alloy Framework__679,0,0
+Alloy Framework__680,1,1
+Alloy Framework__681,1,1
+Alloy Framework__683,1,1
+Apache Mesos__265,1,1
+Apache Mesos__267,1,1
+Apache Mesos__268,1,0
+Apache Mesos__270,1,1
+Apache Mesos__272,1,1
+Apache Mesos__273,1,1
+Apache Mesos__274,1,1
+Apache Mesos__289,1,1
+Apache Mesos__291,1,1
+Apache Mesos__314,1,1
+Apache Mesos__318,1,1
+Apache Mesos__320,1,1
+Apache Mesos__321,1,0
+Apache Mesos__322,1,1
+Apache Mesos__323,1,1
+Apache Mesos__324,1,1
+Apache Mesos__325,0,0
+Apache Mesos__326,1,1
+Apache Mesos__327,0,0
+Apache Mesos__329,1,0
+Apache Mesos__330,1,0
+Apache Mesos__331,1,1
+Apache Mesos__332,1,1
+Apache Mesos__333,1,1
+Apache Mesos__334,1,1
+Apache Mesos__335,1,1
+Apache Mesos__336,1,1
+Apache Mesos__337,1,1
+Apache Mesos__338,1,1
+Apache Mesos__339,1,1
+Apache Mesos__340,1,1
+Apache Mesos__341,1,1
+Apache Mesos__342,1,1
+Apache Mesos__343,1,1
+Apache Mesos__344,1,1
+Apache Mesos__345,1,1
+Apache Mesos__346,1,1
+Apache Mesos__347,1,1
+Apache Mesos__348,1,1
+Apache Mesos__349,1,1
+Apache Mesos__350,1,1
+Apache Mesos__351,1,1
+Apache Mesos__352,1,0
+Apache Mesos__353,1,1
+Apache Mesos__354,1,1
+Apache Mesos__355,1,1
+Apache Mesos__356,0,0
+Apache Mesos__357,1,1
+Apache Mesos__358,1,1
+Apache Mesos__359,1,1
+Apache Mesos__360,1,1
+Apache Mesos__361,1,1
+Apache Mesos__362,1,1
+Apache Mesos__364,1,1
+Apache Mesos__367,1,1
+Apache Mesos__368,1,1
+Apache Mesos__369,1,1
+Apache Mesos__370,1,1
+Apache Mesos__377,1,1
+Apache Mesos__378,1,1
+Apache Mesos__379,1,1
+Apache Mesos__380,1,1
+Apache Mesos__381,1,1
+Apache Mesos__383,1,1
+Apache Mesos__384,1,1
+Apache Mesos__385,1,1
+Apache Mesos__386,1,1
+Apache Mesos__387,1,1
+Apache Mesos__388,1,1
+Apache Mesos__391,1,1
+Apache Mesos__392,1,1
+Apache Mesos__393,1,1
+Apache Mesos__396,0,0
+Apache Mesos__398,1,1
+Apache Mesos__399,1,1
+Apache Mesos__400,1,1
+Apache Mesos__402,1,1
+Apache Mesos__403,1,1
+Apache Mesos__404,1,1
+Apache Mesos__405,1,1
+Apache Mesos__406,1,1
+Apache Mesos__407,1,1
+Apache Mesos__408,1,0
+Apache Mesos__410,1,1
+Apache Mesos__411,1,1
+Apache Mesos__412,1,1
+Apache Mesos__414,1,1
+Apache Mesos__415,1,0
+Apache Mesos__416,1,1
+Apache Mesos__417,0,0
+Apache Mesos__418,1,1
+Apache Mesos__419,1,1
+Apache Mesos__420,1,1
+Apache Mesos__421,1,0
+Apache Mesos__422,1,1
+Apache Mesos__423,1,1
+Apache Mesos__424,1,1
+Apache Mesos__425,1,1
+Apache Mesos__426,1,1
+Apache Mesos__427,1,1
+Apache Mesos__428,1,0
+Apache Mesos__429,1,1
+Apache Mesos__430,1,1
+Apache Mesos__432,1,1
+Apache Mesos__442,1,0
+Apache Mesos__443,1,1
+Apache Mesos__447,1,1
+Apache Mesos__453,1,1
+Apache Mesos__455,1,1
+Apache Mesos__456,0,0
+Apache Mesos__457,1,1
+Apache Mesos__459,1,1
+Apache Mesos__461,1,1
+Apache Mesos__463,1,1
+Apache Mesos__464,1,1
+Apache Mesos__465,1,1
+Apache Mesos__466,1,1
+Apache Mesos__467,1,1
+Apache Mesos__468,1,1
+Apache Mesos__469,1,1
+Apache Mesos__470,1,1
+Apache Mesos__471,1,1
+Apache Mesos__472,1,1
+Apache Mesos__473,1,1
+Apache Mesos__474,1,1
+Apache Mesos__475,1,1
+Apache Mesos__476,1,1
+Apache Mesos__477,1,1
+Apache Mesos__478,1,1
+Apache Mesos__483,1,1
+Apache Mesos__486,1,1
+Apache Mesos__488,1,1
+Apache Mesos__489,1,1
+Apache Usergrid__492,1,1
+Apache Usergrid__494,1,1
+Apache Usergrid__495,1,1
+Apache Usergrid__496,1,1
+Apache Usergrid__497,1,0
+Apache Usergrid__498,1,1
+Apache Usergrid__499,1,1
+Apache Usergrid__500,1,1
+Apache Usergrid__501,1,0
+Apache Usergrid__502,1,1
+Apache Usergrid__503,1,1
+Apache Usergrid__504,1,1
+Apache Usergrid__505,1,1
+Apache Usergrid__506,1,1
+Apache Usergrid__507,1,1
+Apache Usergrid__508,1,1
+Apache Usergrid__509,1,1
+Apache Usergrid__510,1,1
+Apache Usergrid__511,1,1
+Apache Usergrid__512,1,1
+Apache Usergrid__513,1,1
+Apache Usergrid__514,1,1
+Apache Usergrid__516,1,0
+Apache Usergrid__517,1,1
+Apache Usergrid__518,1,1
+Apache Usergrid__519,1,1
+Apache Usergrid__520,1,1
+Apache Usergrid__521,1,1
+Apache Usergrid__522,1,1
+Apache Usergrid__523,1,1
+Apache Usergrid__524,1,1
+Apache Usergrid__525,1,0
+Apache Usergrid__526,1,0
+Apache Usergrid__527,1,1
+Appcelerator Daemon__801,1,1
+Appcelerator Daemon__826,1,1
+Appcelerator Daemon__828,1,1
+Appcelerator Daemon__829,1,1
+Appcelerator Daemon__832,1,1
+Appcelerator Daemon__833,1,1
+Appcelerator Daemon__835,0,0
+Appcelerator Daemon__837,1,1
+Appcelerator Daemon__842,1,1
+Appcelerator Daemon__843,1,1
+Appcelerator Daemon__847,1,1
+Appcelerator Daemon__848,1,1
+Appcelerator Daemon__850,1,1
+Appcelerator Daemon__855,1,1
+Appcelerator Daemon__856,1,1
+Appcelerator Daemon__857,1,1
+Appcelerator Studio__4508,1,1
+Appcelerator Studio__4509,0,0
+Appcelerator Studio__4510,0,0
+Appcelerator Studio__4519,1,1
+Appcelerator Studio__4520,1,1
+Appcelerator Studio__4521,1,1
+Appcelerator Studio__4522,1,1
+Appcelerator Studio__4524,1,1
+Appcelerator Studio__4525,1,1
+Appcelerator Studio__4526,1,1
+Appcelerator Studio__4528,1,1
+Appcelerator Studio__4530,1,1
+Appcelerator Studio__4531,1,1
+Appcelerator Studio__4533,1,1
+Appcelerator Studio__4534,0,0
+Appcelerator Studio__4536,1,1
+Appcelerator Studio__4537,1,1
+Appcelerator Studio__4539,1,1
+Appcelerator Studio__4540,1,1
+Appcelerator Studio__4541,1,1
+Appcelerator Studio__4542,1,1
+Appcelerator Studio__4543,1,0
+Appcelerator Studio__4546,1,0
+Appcelerator Studio__4547,1,1
+Appcelerator Studio__4548,1,1
+Appcelerator Studio__4549,1,1
+Appcelerator Studio__4550,1,1
+Appcelerator Studio__4551,1,1
+Appcelerator Studio__4552,1,1
+Appcelerator Studio__4553,1,1
+Appcelerator Studio__4554,1,1
+Appcelerator Studio__4555,1,1
+Appcelerator Studio__4556,1,1
+Appcelerator Studio__4557,1,1
+Appcelerator Studio__4558,1,1
+Appcelerator Studio__4559,1,1
+Appcelerator Studio__4561,1,1
+Appcelerator Studio__4562,1,1
+Appcelerator Studio__4563,1,1
+Appcelerator Studio__4565,1,1
+Appcelerator Studio__4566,1,1
+Appcelerator Studio__4567,1,1
+Appcelerator Studio__4568,1,1
+Appcelerator Studio__4569,1,1
+Appcelerator Studio__4570,1,1
+Appcelerator Studio__4571,1,1
+Appcelerator Studio__4572,1,1
+Appcelerator Studio__4573,1,1
+Appcelerator Studio__4575,1,1
+Appcelerator Studio__4576,1,1
+Appcelerator Studio__4577,1,1
+Appcelerator Studio__4578,1,1
+Appcelerator Studio__4579,1,1
+Appcelerator Studio__4581,1,1
+Appcelerator Studio__4582,1,1
+Appcelerator Studio__4583,1,1
+Appcelerator Studio__4584,1,1
+Appcelerator Studio__4585,1,1
+Appcelerator Studio__4586,1,1
+Appcelerator Studio__4587,1,1
+Appcelerator Studio__4588,1,1
+Appcelerator Studio__4589,1,1
+Appcelerator Studio__4591,1,1
+Appcelerator Studio__4592,1,1
+Appcelerator Studio__4593,1,1
+Appcelerator Studio__4594,1,1
+Appcelerator Studio__4595,1,1
+Appcelerator Studio__4596,1,1
+Appcelerator Studio__4598,1,1
+Appcelerator Studio__4599,1,1
+Appcelerator Studio__4600,1,1
+Appcelerator Studio__4602,1,1
+Appcelerator Studio__4603,1,1
+Appcelerator Studio__4604,1,1
+Appcelerator Studio__4605,1,1
+Appcelerator Studio__4606,1,1
+Appcelerator Studio__4607,1,1
+Appcelerator Studio__4609,1,1
+Appcelerator Studio__4610,1,1
+Appcelerator Studio__4611,1,1
+Appcelerator Studio__4613,1,1
+Appcelerator Studio__4614,1,1
+Appcelerator Studio__4615,1,1
+Appcelerator Studio__4616,1,1
+Appcelerator Studio__4618,1,1
+Appcelerator Studio__4619,1,1
+Appcelerator Studio__4620,1,1
+Appcelerator Studio__4621,1,1
+Appcelerator Studio__4622,1,1
+Appcelerator Studio__4623,1,1
+Appcelerator Studio__4624,1,1
+Appcelerator Studio__4625,1,0
+Appcelerator Studio__4626,1,1
+Appcelerator Studio__4627,1,1
+Appcelerator Studio__4628,1,1
+Appcelerator Studio__4629,1,1
+Appcelerator Studio__4630,1,1
+Appcelerator Studio__4631,1,1
+Appcelerator Studio__4632,1,1
+Appcelerator Studio__4633,1,0
+Appcelerator Studio__4634,1,1
+Appcelerator Studio__4635,1,0
+Appcelerator Studio__4636,1,1
+Appcelerator Studio__4637,1,0
+Appcelerator Studio__4638,1,1
+Appcelerator Studio__4639,1,1
+Appcelerator Studio__4640,1,1
+Appcelerator Studio__4641,1,1
+Appcelerator Studio__4642,1,1
+Appcelerator Studio__4643,1,1
+Appcelerator Studio__4644,1,1
+Appcelerator Studio__4645,1,1
+Appcelerator Studio__4646,1,0
+Appcelerator Studio__4648,1,1
+Appcelerator Studio__4649,1,0
+Appcelerator Studio__4651,1,1
+Appcelerator Studio__4652,1,1
+Appcelerator Studio__4653,1,1
+Appcelerator Studio__4654,1,1
+Appcelerator Studio__4655,1,1
+Appcelerator Studio__4656,1,1
+Appcelerator Studio__4657,1,1
+Appcelerator Studio__4658,1,0
+Appcelerator Studio__4659,0,0
+Appcelerator Studio__4661,0,0
+Appcelerator Studio__4662,0,0
+Appcelerator Studio__4663,0,0
+Appcelerator Studio__4664,1,0
+Appcelerator Studio__4666,0,0
+Atlassian Atlassian Software Server__1355,1,1
+Atlassian Atlassian Software Server__1358,0,0
+Atlassian Atlassian Software Server__1359,0,0
+Atlassian Atlassian Software Server__1360,1,1
+Atlassian Atlassian Software Server__1361,1,1
+Atlassian Atlassian Software Server__1363,1,1
+Atlassian Atlassian Software Server__1364,1,1
+Atlassian Atlassian Software Server__1365,1,1
+Atlassian Atlassian Software Server__1367,0,0
+Atlassian Atlassian Software Server__1368,1,1
+Atlassian Atlassian Software Server__1369,1,1
+Atlassian Atlassian Software Server__1371,1,1
+Atlassian Atlassian Software Server__1374,0,0
+Atlassian Atlassian Software Server__1376,1,1
+Atlassian Atlassian Software Server__1377,1,1
+Atlassian Atlassian Software Server__1380,1,0
+Atlassian Atlassian Software Server__1381,1,1
+Atlassian Atlassian Software Server__1385,1,1
+Atlassian Atlassian Software Server__1395,1,0
+Atlassian Atlassian Software Server__1396,1,1
+Atlassian Atlassian Software Server__1397,1,0
+Atlassian Atlassian Software Server__1399,1,1
+Atlassian Atlassian Software Server__1400,1,0
+Atlassian Atlassian Software Server__1401,1,0
+Atlassian Atlassian Software Server__1402,1,0
+Atlassian Atlassian Software Server__1403,0,0
+Atlassian Atlassian Software Server__1405,1,0
+Atlassian Atlassian Software Server__1411,1,0
+Atlassian Atlassian Software Server__1418,1,0
+Atlassian Atlassian Software Server__1419,1,0
+Atlassian Atlassian Software Server__1420,1,0
+Atlassian Clover__1077,1,1
+Atlassian Clover__1078,0,0
+Atlassian Clover__1079,0,0
+Atlassian Clover__1080,0,0
+Atlassian Clover__1081,1,1
+Atlassian Clover__1082,1,1
+Atlassian Clover__1084,1,1
+Atlassian Clover__1085,0,0
+Atlassian Clover__1086,1,1
+Atlassian Clover__1087,1,1
+Atlassian Clover__1089,1,1
+Atlassian Clover__1090,1,1
+Atlassian Clover__1092,1,1
+Atlassian Clover__1093,1,1
+Atlassian Clover__1094,1,1
+Atlassian Clover__1095,0,0
+Atlassian Clover__1096,1,1
+Atlassian Clover__1097,1,1
+Atlassian Clover__1098,1,1
+Atlassian Clover__1100,0,0
+Atlassian Clover__1101,1,1
+Atlassian Clover__1102,1,1
+Atlassian Clover__1104,0,0
+Atlassian Clover__1105,1,1
+Atlassian Clover__1106,1,1
+Atlassian Clover__1107,0,0
+Atlassian Clover__1108,0,0
+Atlassian Clover__1109,1,1
+Atlassian Clover__1110,0,0
+Atlassian Clover__1111,1,1
+Atlassian Clover__1112,1,1
+Atlassian Clover__1115,1,1
+Atlassian Clover__1116,1,1
+Atlassian Clover__1117,1,1
+Atlassian Clover__1119,1,1
+Atlassian Clover__1120,1,1
+Atlassian Clover__1121,1,1
+Atlassian Clover__1122,1,1
+Atlassian Confluence Server__1976,1,1
+Atlassian Confluence Server__1978,1,1
+Atlassian Confluence Server__1979,1,1
+Atlassian Confluence Server__1980,1,1
+Atlassian Confluence Server__1983,1,1
+Atlassian Confluence Server__1984,1,1
+Atlassian Confluence Server__1985,1,1
+Atlassian Confluence Server__1986,1,1
+Atlassian Confluence Server__1987,1,1
+Atlassian Confluence Server__1988,1,1
+Atlassian Confluence Server__1990,1,1
+Atlassian Confluence Server__1992,1,1
+Atlassian Confluence Server__1993,1,1
+Atlassian Confluence Server__1997,1,1
+Atlassian Confluence Server__1999,1,1
+Atlassian Confluence Server__2002,1,1
+Atlassian Confluence Server__2004,1,1
+Atlassian Confluence Server__2005,1,1
+Atlassian Confluence Server__2008,1,1
+Atlassian Confluence Server__2010,1,1
+Atlassian Confluence Server__2013,1,1
+Atlassian Confluence Server__2015,1,1
+Atlassian Confluence Server__2016,1,1
+Atlassian Confluence Server__2017,1,1
+Atlassian Confluence Server__2018,1,1
+Atlassian Confluence Server__2019,1,1
+Atlassian Confluence Server__2020,1,1
+Atlassian Confluence Server__2021,1,1
+Atlassian Confluence Server__2022,1,1
+Atlassian Confluence Server__2023,1,1
+Atlassian Confluence Server__2024,1,1
+Atlassian Confluence Server__2025,1,1
+Atlassian Confluence Server__2026,1,1
+Atlassian Confluence Server__2027,1,1
+Atlassian Confluence Server__2030,1,1
+Atlassian Confluence Server__2031,1,1
+Atlassian Confluence Server__2032,1,1
+Atlassian Confluence Server__2033,1,1
+Atlassian Confluence Server__2034,1,1
+Atlassian Confluence Server__2035,1,1
+Atlassian Confluence Server__2036,1,1
+Atlassian Confluence Server__2037,1,1
+Atlassian Confluence Server__2038,1,1
+Atlassian Confluence Server__2039,1,1
+Atlassian Confluence Server__2042,1,1
+Atlassian Confluence Server__2043,1,1
+Atlassian Confluence Server__2044,1,1
+Atlassian Confluence Server__2050,1,1
+Atlassian Confluence Server__2053,1,1
+Atlassian Confluence Server__2054,1,1
+Atlassian Confluence Server__2055,1,1
+Atlassian Confluence Server__2056,1,1
+Atlassian Confluence Server__2057,1,1
+Atlassian Confluence Server__2059,1,1
+Atlassian Confluence Server__2061,1,1
+Atlassian Confluence Server__2064,1,1
+Atlassian Confluence Server__2065,1,1
+Atlassian Confluence Server__2066,1,1
+Atlassian Confluence Server__2068,1,1
+Atlassian Confluence Server__2069,0,0
+Atlassian Confluence Server__2070,1,1
+Atlassian Confluence Server__2071,1,1
+Atlassian Confluence Server__2072,1,1
+Atlassian Confluence Server__2073,1,1
+Atlassian Confluence Server__2074,1,1
+Atlassian Confluence Server__2075,1,1
+Atlassian Confluence Server__2078,1,1
+Atlassian Confluence Server__2079,1,1
+Atlassian Confluence Server__2080,1,1
+Atlassian Confluence Server__2082,1,1
+Atlassian Confluence Server__2083,1,1
+Atlassian Confluence Server__2085,1,1
+Atlassian Confluence Server__2086,1,1
+Atlassian Confluence Server__2087,1,1
+Atlassian Confluence Server__2088,1,1
+Atlassian Confluence Server__2089,1,1
+Atlassian Confluence Server__2090,1,1
+Atlassian Confluence Server__2091,1,1
+Atlassian Confluence Server__2092,1,1
+Atlassian Confluence Server__2093,1,1
+Atlassian Confluence Server__2094,1,1
+Atlassian Confluence Server__2095,1,1
+Atlassian Confluence Server__2096,1,1
+Atlassian Confluence Server__2097,0,0
+Atlassian Confluence Server__2098,1,1
+Atlassian Confluence Server__2099,1,1
+Atlassian Confluence Server__2100,1,1
+Atlassian Confluence Server__2101,1,1
+Atlassian Confluence Server__2102,1,1
+Atlassian Confluence Server__2103,1,1
+Atlassian Confluence Server__2104,1,1
+Atlassian Confluence Server__2105,1,1
+Atlassian Confluence Server__2106,1,1
+Atlassian Confluence Server__2108,1,1
+Atlassian Confluence Server__2110,1,1
+Atlassian Confluence Server__2111,1,1
+Atlassian Confluence Server__2112,1,1
+Atlassian Confluence Server__2113,1,1
+Atlassian Confluence Server__2114,1,1
+Atlassian Confluence Server__2115,1,1
+Atlassian Confluence Server__2116,1,1
+Atlassian Confluence Server__2118,1,1
+Atlassian Confluence Server__2119,1,1
+Atlassian Confluence Server__2121,1,1
+Atlassian Confluence Server__2124,1,1
+Atlassian Confluence Server__2125,1,1
+Atlassian Confluence Server__2128,1,1
+Atlassian Confluence Server__2129,1,1
+Atlassian Confluence Server__2130,1,1
+Atlassian Confluence Server__2131,1,1
+Atlassian Confluence Server__2134,1,1
+Atlassian Confluence Server__2135,1,1
+Atlassian Confluence Server__2137,1,1
+Atlassian Confluence Server__2138,1,1
+Atlassian Confluence Server__2139,1,1
+Atlassian Confluence Server__2142,1,1
+Atlassian Confluence Server__2145,1,1
+Atlassian Confluence Server__2146,1,1
+Atlassian Confluence Server__2147,1,1
+Atlassian Confluence Server__2150,1,1
+Atlassian Confluence Server__2152,1,1
+Atlassian Confluence Server__2153,1,1
+Atlassian Confluence Server__2155,1,1
+Atlassian Confluence Server__2156,0,0
+Atlassian Confluence Server__2161,1,1
+Atlassian Confluence Server__2165,1,1
+Atlassian Confluence Server__2166,1,1
+Atlassian Confluence Server__2168,1,1
+Atlassian Confluence Server__2170,1,0
+Atlassian Confluence Server__2173,1,0
+Atlassian Confluence Server__2174,1,1
+Atlassian Confluence Server__2175,1,1
+Atlassian Confluence Server__2176,1,0
+Atlassian Confluence Server__2178,1,1
+Atlassian Confluence Server__2179,1,1
+Atlassian Confluence Server__2181,1,1
+Atlassian Confluence Server__2182,0,0
+Atlassian Confluence Server__2183,1,0
+Atlassian Confluence Server__2184,1,1
+Atlassian Confluence Server__2187,1,1
+Atlassian Confluence Server__2188,1,1
+Atlassian Confluence Server__2190,0,0
+Atlassian Confluence Server__2192,0,0
+Atlassian Confluence Server__2194,1,1
+Atlassian Confluence Server__2197,0,0
+Atlassian Confluence Server__2198,1,1
+Atlassian Confluence Server__2199,0,0
+Atlassian Confluence Server__2200,1,0
+Atlassian Confluence Server__2203,1,1
+Atlassian Confluence Server__2206,0,0
+Atlassian Confluence Server__2209,0,0
+Atlassian Confluence Server__2211,1,1
+Atlassian Confluence Server__2214,1,1
+Atlassian Confluence Server__2218,0,0
+Atlassian Confluence Server__2223,1,1
+Atlassian Confluence Server__2225,1,1
+Atlassian Confluence Server__2226,1,1
+Atlassian Confluence Server__2227,1,1
+Atlassian Confluence Server__2229,1,1
+Atlassian Confluence Server__2230,1,1
+Atlassian Confluence Server__2232,1,1
+Atlassian Confluence Server__2233,1,1
+Atlassian Confluence Server__2234,1,1
+Atlassian Confluence Server__2236,1,1
+Atlassian Confluence Server__2237,1,1
+Atlassian Confluence Server__2238,0,0
+Atlassian Confluence Server__2239,1,1
+Atlassian Confluence Server__2241,0,0
+Atlassian Confluence Server__2242,1,1
+Atlassian Confluence Server__2244,0,0
+Atlassian Confluence Server__2246,0,0
+Atlassian Confluence Server__2250,1,1
+Atlassian Confluence Server__2252,1,1
+Atlassian Confluence Server__2253,1,1
+Atlassian Confluence Server__2257,1,1
+Atlassian Confluence Server__2259,1,1
+Atlassian Confluence Server__2262,1,1
+Atlassian Confluence Server__2264,1,1
+Atlassian Confluence Server__2265,1,1
+Atlassian Confluence Server__2267,1,1
+Atlassian Confluence Server__2268,1,1
+Atlassian Confluence Server__2269,1,1
+Atlassian Confluence Server__2270,1,1
+Atlassian Confluence Server__2271,1,1
+Atlassian Confluence Server__2272,0,0
+Atlassian Confluence Server__2274,0,0
+Atlassian Confluence Server__2275,1,1
+Atlassian Confluence Server__2276,1,1
+Atlassian Confluence Server__2280,1,1
+Atlassian Confluence Server__2285,1,1
+Atlassian Confluence Server__2286,0,0
+Atlassian Confluence Server__2287,1,1
+Atlassian Confluence Server__2290,1,1
+Atlassian Confluence Server__2292,1,1
+Atlassian Confluence Server__2294,1,1
+Atlassian Confluence Server__2296,1,1
+Atlassian Confluence Server__2297,1,1
+Atlassian Confluence Server__2301,1,1
+Atlassian Confluence Server__2303,1,1
+Atlassian Confluence Server__2304,1,1
+Atlassian Confluence Server__2305,1,1
+Atlassian Confluence Server__2308,1,1
+Atlassian Confluence Server__2309,0,0
+Atlassian Confluence Server__2310,1,1
+Atlassian Confluence Server__2311,1,1
+Atlassian Confluence Server__2315,1,1
+Atlassian Confluence Server__2316,1,1
+Atlassian Confluence Server__2317,1,1
+Atlassian Confluence Server__2319,1,1
+Atlassian Confluence Server__2320,1,1
+Atlassian Confluence Server__2321,1,1
+Atlassian Confluence Server__2323,0,0
+Atlassian Confluence Server__2324,1,1
+Atlassian Confluence Server__2325,1,1
+Atlassian Confluence Server__2327,1,1
+Atlassian Confluence Server__2328,1,1
+Atlassian Confluence Server__2330,1,1
+Atlassian Confluence Server__2331,1,1
+Atlassian Confluence Server__2333,1,1
+Atlassian Confluence Server__2336,0,0
+Atlassian Confluence Server__2338,0,0
+Atlassian Confluence Server__2342,1,1
+Atlassian Confluence Server__2344,1,1
+Atlassian Confluence Server__2351,1,0
+Atlassian Confluence Server__2352,1,1
+Atlassian Confluence Server__2353,1,1
+Atlassian Confluence Server__2354,1,1
+Atlassian Confluence Server__2357,1,1
+Atlassian Confluence Server__2358,1,1
+Atlassian Confluence Server__2360,0,0
+Atlassian Confluence Server__2362,1,1
+Atlassian Confluence Server__2378,1,1
+Atlassian Confluence Server__2379,1,1
+Atlassian Confluence Server__2382,0,0
+Atlassian Confluence Server__2383,1,1
+Atlassian Confluence Server__2386,1,1
+Atlassian Confluence Server__2388,1,1
+Atlassian Confluence Server__2389,0,0
+Atlassian Confluence Server__2391,1,1
+Atlassian Confluence Server__2392,1,1
+Atlassian Confluence Server__2393,1,1
+Atlassian Confluence Server__2394,1,1
+Atlassian Confluence Server__2395,1,1
+Atlassian Confluence Server__2397,0,0
+Atlassian Confluence Server__2399,1,0
+Atlassian Confluence Server__2400,0,0
+Atlassian Confluence Server__2401,1,0
+Atlassian Confluence Server__2402,1,1
+Atlassian Confluence Server__2403,1,1
+Atlassian Confluence Server__2404,1,1
+Atlassian Confluence Server__2405,0,0
+Atlassian Confluence Server__2406,1,1
+Atlassian Confluence Server__2407,1,1
+Atlassian Confluence Server__2408,1,1
+Atlassian Confluence Server__2411,1,1
+Atlassian Confluence Server__2412,0,0
+Atlassian Confluence Server__2414,1,1
+Atlassian Confluence Server__2415,0,0
+Atlassian Confluence Server__2418,1,1
+Atlassian Confluence Server__2423,0,0
+Atlassian Confluence Server__2425,0,0
+Atlassian Confluence Server__2427,0,0
+Atlassian Confluence Server__2429,1,1
+Atlassian Confluence Server__2431,1,1
+Atlassian Confluence Server__2440,1,1
+Atlassian Confluence Server__2442,0,0
+Atlassian Confluence Server__2453,1,1
+Atlassian Confluence Server__2457,1,1
+Atlassian Confluence Server__2462,1,1
+Atlassian Confluence Server__2471,1,1
+Atlassian Confluence Server__2473,1,1
+Atlassian Confluence Server__2474,1,1
+Atlassian Confluence Server__2477,1,1
+Atlassian Confluence Server__2482,1,1
+Atlassian Confluence Server__2483,1,1
+Atlassian Confluence Server__2489,1,1
+Atlassian Confluence Server__2495,1,1
+Atlassian Confluence Server__2498,1,1
+Atlassian Confluence Server__2508,1,1
+Atlassian Confluence Server__2509,1,1
+Atlassian Confluence Server__2514,0,0
+Atlassian Confluence Server__2516,0,0
+Atlassian Confluence Server__2517,1,1
+Atlassian Confluence Server__2519,1,1
+Atlassian Confluence Server__2520,1,1
+Atlassian Confluence Server__2522,1,1
+Atlassian Confluence Server__2523,1,1
+Atlassian Confluence Server__2525,1,1
+Atlassian Confluence Server__2526,1,1
+Atlassian Crowd__1127,0,0
+Atlassian Crowd__1146,1,1
+Atlassian Crowd__1150,1,1
+Atlassian Crowd__1151,1,0
+Atlassian Crowd__1152,1,1
+Atlassian Crowd__1153,1,0
+Atlassian Crowd__1154,1,1
+Atlassian Crowd__1155,0,0
+Atlassian Crowd__1156,0,0
+Atlassian Crowd__1157,0,0
+Atlassian Crowd__1158,1,0
+Atlassian Crowd__1159,1,1
+Atlassian Crowd__1160,1,0
+Atlassian Crowd__1161,1,1
+Atlassian Crowd__1162,1,1
+Atlassian Crowd__1163,1,1
+Atlassian Crowd__1164,1,1
+Atlassian Crowd__1165,1,1
+Atlassian Crowd__1166,0,0
+Atlassian FishEye__1169,1,1
+Atlassian FishEye__1170,1,1
+Atlassian FishEye__1171,0,0
+Atlassian FishEye__1173,0,0
+Atlassian FishEye__1174,1,1
+Atlassian FishEye__1175,1,1
+Atlassian FishEye__1176,0,0
+Atlassian FishEye__1179,0,0
+Atlassian FishEye__1180,1,1
+Atlassian FishEye__1182,0,0
+Atlassian FishEye__1183,1,1
+Atlassian FishEye__1184,0,0
+Atlassian FishEye__1186,0,0
+Atlassian FishEye__1190,1,1
+Atlassian FishEye__1194,0,0
+Atlassian FishEye__1195,1,1
+Atlassian FishEye__1197,1,1
+Atlassian FishEye__1198,1,1
+Atlassian FishEye__1200,1,1
+Atlassian FishEye__1201,1,1
+Atlassian FishEye__1204,0,0
+Atlassian FishEye__1206,1,1
+Atlassian FishEye__1207,0,0
+Atlassian FishEye__1209,0,0
+Atlassian FishEye__1211,1,1
+Atlassian FishEye__1212,1,1
+Atlassian FishEye__1215,0,0
+Atlassian FishEye__1216,1,1
+Atlassian FishEye__1217,1,1
+Atlassian FishEye__1218,1,1
+Atlassian FishEye__1219,1,1
+Atlassian FishEye__1220,1,1
+Atlassian FishEye__1223,1,1
+Atlassian FishEye__1224,0,0
+Atlassian FishEye__1226,1,1
+Atlassian FishEye__1227,1,1
+Atlassian FishEye__1228,1,0
+Atlassian FishEye__1230,1,1
+Atlassian FishEye__1231,1,1
+Atlassian FishEye__1232,1,1
+Atlassian FishEye__1233,1,1
+Atlassian FishEye__1234,1,0
+Atlassian FishEye__1237,1,1
+Atlassian FishEye__1239,0,0
+Atlassian FishEye__1240,0,0
+Atlassian FishEye__1241,1,1
+Atlassian FishEye__1243,1,1
+Atlassian FishEye__1244,1,1
+Atlassian FishEye__1245,0,0
+Atlassian FishEye__1246,1,1
+Atlassian FishEye__1247,0,0
+Atlassian FishEye__1248,0,0
+Atlassian FishEye__1249,0,0
+Atlassian FishEye__1252,0,0
+Atlassian FishEye__1255,1,1
+Atlassian FishEye__1259,1,0
+Atlassian FishEye__1260,0,0
+Atlassian FishEye__1261,1,1
+Atlassian FishEye__1262,1,1
+Atlassian FishEye__1263,1,1
+Atlassian FishEye__1265,0,0
+Atlassian FishEye__1266,1,1
+Atlassian FishEye__1274,0,0
+Atlassian Jira Server__1422,1,1
+Atlassian Jira Server__1425,1,1
+Atlassian Jira Server__1426,1,1
+Atlassian Jira Server__1427,1,1
+Atlassian Jira Server__1428,1,1
+Atlassian Jira Server__1429,1,1
+Atlassian Jira Server__1430,1,1
+Atlassian Jira Server__1432,1,1
+Atlassian Jira Server__1433,1,1
+Atlassian Jira Server__1434,1,1
+Atlassian Jira Server__1436,1,1
+Atlassian Jira Server__1437,1,1
+Atlassian Jira Server__1448,1,1
+Atlassian Jira Server__1452,1,1
+Atlassian Jira Server__1453,1,1
+Atlassian Jira Server__1454,1,1
+Atlassian Jira Server__1455,1,1
+Atlassian Jira Server__1456,0,0
+Atlassian Jira Server__1457,1,1
+Atlassian Jira Server__1458,1,0
+Atlassian Jira Server__1459,1,0
+Atlassian Jira Server__1461,1,1
+Atlassian Jira Server__1463,1,1
+Atlassian Jira Server__1465,1,1
+Atlassian Jira Server__1466,1,1
+Atlassian Jira Server__1467,1,1
+Atlassian Jira Server__1468,1,1
+Atlassian Jira Server__1469,1,1
+Atlassian Software Cloud__1278,1,1
+Atlassian Software Cloud__1279,0,0
+Atlassian Software Cloud__1280,1,1
+Atlassian Software Cloud__1284,1,1
+Atlassian Software Cloud__1285,1,1
+Atlassian Software Cloud__1286,1,1
+Atlassian Software Cloud__1288,0,0
+Atlassian Software Cloud__1290,0,0
+Atlassian Software Cloud__1291,1,1
+Atlassian Software Cloud__1294,1,1
+Atlassian Software Cloud__1296,1,1
+Atlassian Software Cloud__1297,1,1
+Atlassian Software Cloud__1298,1,1
+Atlassian Software Cloud__1300,0,0
+Atlassian Software Cloud__1301,1,1
+Atlassian Software Cloud__1302,1,1
+Atlassian Software Cloud__1303,1,1
+Atlassian Software Cloud__1304,1,1
+Atlassian Software Cloud__1305,1,1
+Atlassian Software Cloud__1310,1,0
+Atlassian Software Cloud__1312,1,0
+Atlassian Software Cloud__1314,0,0
+Atlassian Software Cloud__1315,1,1
+Atlassian Software Cloud__1324,1,1
+Atlassian Software Cloud__1325,1,1
+Atlassian Software Cloud__1326,1,0
+Atlassian Software Cloud__1327,1,1
+Atlassian Software Cloud__1329,1,0
+Atlassian Software Cloud__1330,1,0
+Atlassian Software Cloud__1331,1,0
+Atlassian Software Cloud__1332,0,0
+Atlassian Software Cloud__1333,0,0
+Atlassian Software Cloud__1334,1,0
+Atlassian Software Cloud__1335,0,0
+Atlassian Software Cloud__1336,1,1
+Atlassian Software Cloud__1337,0,0
+Atlassian Software Cloud__1338,0,0
+Atlassian Software Cloud__1340,1,0
+Atlassian Software Cloud__1348,1,0
+Atlassian Software Cloud__1349,1,0
+Atlassian Software Cloud__1350,1,1
+Command-Line Interface__715,0,0
+Command-Line Interface__725,1,1
+Command-Line Interface__728,1,1
+Command-Line Interface__737,1,1
+Command-Line Interface__746,1,1
+Command-Line Interface__747,1,1
+Command-Line Interface__748,1,0
+Command-Line Interface__749,1,1
+Command-Line Interface__751,1,1
+Command-Line Interface__754,1,1
+Command-Line Interface__755,1,1
+Command-Line Interface__756,0,0
+Command-Line Interface__757,1,1
+Command-Line Interface__758,1,1
+Command-Line Interface__759,1,1
+Command-Line Interface__761,1,1
+Command-Line Interface__762,1,1
+Command-Line Interface__763,1,1
+Command-Line Interface__764,1,1
+Command-Line Interface__765,1,1
+Command-Line Interface__766,1,1
+Command-Line Interface__767,1,1
+Command-Line Interface__768,1,1
+Command-Line Interface__769,1,1
+Command-Line Interface__770,1,1
+Command-Line Interface__771,1,1
+Command-Line Interface__772,1,1
+Command-Line Interface__773,0,0
+Command-Line Interface__775,1,1
+Command-Line Interface__776,1,1
+Command-Line Interface__777,1,1
+Command-Line Interface__778,1,1
+Command-Line Interface__779,1,1
+Command-Line Interface__780,1,1
+Command-Line Interface__781,1,1
+Command-Line Interface__782,1,1
+Command-Line Interface__783,1,1
+Command-Line Interface__784,1,1
+Command-Line Interface__785,1,1
+Command-Line Interface__786,1,1
+Command-Line Interface__788,1,1
+Command-Line Interface__791,1,1
+Command-Line Interface__792,1,1
+Command-Line Interface__793,1,1
+Command-Line Interface__795,1,1
+Hyperledger Blockchain Explorer__2631,1,1
+Hyperledger Blockchain Explorer__2633,1,1
+Hyperledger Blockchain Explorer__2634,1,1
+Hyperledger Blockchain Explorer__2635,1,1
+Hyperledger Blockchain Explorer__2636,1,0
+Hyperledger Blockchain Explorer__2637,1,1
+Hyperledger Blockchain Explorer__2638,1,1
+Hyperledger Blockchain Explorer__2639,1,1
+Hyperledger Blockchain Explorer__2640,1,1
+Hyperledger Blockchain Explorer__2641,0,0
+Hyperledger Blockchain Explorer__2642,1,1
+Hyperledger Blockchain Explorer__2643,1,1
+Hyperledger Blockchain Explorer__2644,1,1
+Hyperledger Blockchain Explorer__2645,0,0
+Hyperledger Blockchain Explorer__2646,1,0
+Hyperledger Blockchain Explorer__2647,1,1
+Hyperledger Blockchain Explorer__2648,1,1
+Hyperledger Blockchain Explorer__2649,1,1
+Hyperledger Blockchain Explorer__2650,1,0
+Hyperledger Blockchain Explorer__2651,0,0
+Hyperledger Blockchain Explorer__2654,0,0
+Hyperledger Blockchain Explorer__2655,1,1
+Hyperledger Blockchain Explorer__2656,1,1
+Hyperledger Blockchain Explorer__2657,0,0
+Hyperledger Blockchain Explorer__2658,1,1
+Hyperledger Blockchain Explorer__2659,1,1
+Hyperledger Blockchain Explorer__2660,1,1
+Hyperledger Blockchain Explorer__2662,1,1
+Hyperledger Blockchain Explorer__2663,1,1
+Hyperledger Blockchain Explorer__2665,1,0
+Hyperledger Blockchain Explorer__2666,1,1
+Hyperledger Blockchain Explorer__2667,1,1
+Hyperledger Blockchain Explorer__2669,1,1
+Hyperledger Blockchain Explorer__2670,1,1
+Hyperledger Blockchain Explorer__2671,1,1
+Hyperledger Blockchain Explorer__2672,1,1
+Hyperledger Blockchain Explorer__2673,1,1
+Hyperledger Blockchain Explorer__2674,1,1
+Hyperledger Blockchain Explorer__2675,1,1
+Hyperledger Fabric__2759,1,1
+Hyperledger Fabric__2762,1,1
+Hyperledger Fabric__2763,1,1
+Hyperledger Fabric__2765,0,0
+Hyperledger Fabric__2769,1,1
+Hyperledger Fabric__2774,1,1
+Hyperledger Fabric__2775,1,1
+Hyperledger Fabric__2776,1,1
+Hyperledger Fabric__2777,1,1
+Hyperledger Fabric__2778,1,1
+Hyperledger Fabric__2781,1,1
+Hyperledger Fabric__2782,1,1
+Hyperledger Fabric__2785,1,1
+Hyperledger Fabric__2787,1,1
+Hyperledger Fabric__2788,1,0
+Hyperledger Fabric__2789,0,0
+Hyperledger Fabric__2790,1,1
+Hyperledger Fabric__2791,1,1
+Hyperledger Fabric__2794,1,1
+Hyperledger Fabric__2795,1,1
+Hyperledger Fabric__2801,1,1
+Hyperledger Fabric__2802,1,1
+Hyperledger Fabric__2807,1,1
+Hyperledger Fabric__2820,1,1
+Hyperledger Fabric__2822,1,1
+Hyperledger Fabric__2824,1,1
+Hyperledger Fabric__2826,1,1
+Hyperledger Fabric__2827,1,1
+Hyperledger Fabric__2829,1,1
+Hyperledger Fabric__2832,1,1
+Hyperledger Fabric__2835,1,1
+Hyperledger Fabric__2836,1,1
+Hyperledger Fabric__2839,1,1
+Hyperledger Fabric__2840,1,1
+Hyperledger Fabric__2844,1,0
+Hyperledger Fabric__2846,1,1
+Hyperledger Fabric__2847,1,1
+Hyperledger Fabric__2848,1,1
+Hyperledger Fabric__2849,1,1
+Hyperledger Fabric__2850,1,1
+Hyperledger Fabric__2851,1,1
+Hyperledger Fabric__2852,1,1
+Hyperledger Fabric__2854,1,1
+Hyperledger Fabric__2855,1,1
+Hyperledger Fabric__2856,1,1
+Hyperledger Fabric__2857,1,1
+Hyperledger Fabric__2858,1,1
+Hyperledger Fabric__2859,1,1
+Hyperledger Fabric__2860,1,1
+Hyperledger Fabric__2862,1,1
+Hyperledger Fabric__2863,1,1
+Hyperledger Fabric__2864,1,1
+Hyperledger Fabric__2867,1,1
+Hyperledger Fabric__2870,0,0
+Hyperledger Fabric__2871,1,1
+Hyperledger Fabric__2872,0,0
+Hyperledger Fabric__2873,1,1
+Hyperledger Fabric__2877,1,1
+Hyperledger Fabric__2879,1,1
+Hyperledger Fabric__2880,1,1
+Hyperledger Fabric__2881,1,1
+Hyperledger Fabric__2883,1,0
+Hyperledger Fabric__2885,1,1
+Hyperledger Fabric__2887,1,1
+Hyperledger Fabric__2888,1,1
+Hyperledger Fabric__2889,1,1
+Hyperledger Indy Node__2528,1,0
+Hyperledger Indy Node__2530,1,1
+Hyperledger Indy Node__2531,0,0
+Hyperledger Indy Node__2532,1,1
+Hyperledger Indy Node__2677,0,0
+Hyperledger Indy Node__2678,1,0
+Hyperledger Indy Node__2679,1,1
+Hyperledger Indy Node__2680,1,1
+Hyperledger Indy Node__2682,1,1
+Hyperledger Indy Node__2683,1,1
+Hyperledger Indy Node__2684,1,1
+Hyperledger Indy Node__2685,1,1
+Hyperledger Indy Node__2686,1,1
+Hyperledger Indy Node__2687,1,1
+Hyperledger Indy Node__2688,1,1
+Hyperledger Indy Node__2689,1,1
+Hyperledger Indy Node__2690,1,0
+Hyperledger Indy Node__2691,1,1
+Hyperledger Indy Node__2692,1,1
+Hyperledger Indy Node__2693,1,1
+Hyperledger Indy Node__2694,1,1
+Hyperledger Indy Node__2695,1,0
+Hyperledger Indy Node__2696,1,1
+Hyperledger Indy Node__2697,1,1
+Hyperledger Indy Node__2698,1,0
+Hyperledger Indy Node__2699,1,1
+Hyperledger Indy Node__2700,1,1
+Hyperledger Indy Node__2701,1,1
+Hyperledger Indy Node__2702,1,1
+Hyperledger Indy Node__2703,1,1
+Hyperledger Indy Node__2704,1,1
+Hyperledger Indy Node__2705,1,1
+Hyperledger Indy Node__2706,1,1
+Hyperledger Indy Node__2707,1,1
+Hyperledger Indy Node__2708,1,1
+Hyperledger Indy Node__2709,1,1
+Hyperledger Indy Node__2710,1,1
+Hyperledger Indy Node__2711,1,1
+Hyperledger Indy Node__2712,1,1
+Hyperledger Indy Node__2713,1,1
+Hyperledger Indy Node__2714,1,1
+Hyperledger Indy Node__2715,1,1
+Hyperledger Indy Node__2716,1,1
+Hyperledger Indy Node__2717,1,1
+Hyperledger Indy Node__2718,1,1
+Hyperledger Indy Node__2719,1,1
+Hyperledger Indy Node__2720,1,1
+Hyperledger Indy Node__2721,1,1
+Hyperledger Indy Node__2723,1,1
+Hyperledger Indy Node__2724,1,1
+Hyperledger Indy Node__2725,1,1
+Hyperledger Indy Node__2726,1,1
+Hyperledger Indy Node__2727,1,1
+Hyperledger Indy Node__2728,1,1
+Hyperledger Indy Node__2729,1,1
+Hyperledger Indy Node__2730,1,1
+Hyperledger Indy Node__2731,1,1
+Hyperledger Indy Node__2732,1,1
+Hyperledger Indy Node__2733,1,1
+Hyperledger Indy Node__2734,1,1
+Hyperledger Indy Node__2735,1,1
+Hyperledger Indy Node__2736,1,1
+Hyperledger Indy Node__2737,1,1
+Hyperledger Indy Node__2738,1,1
+Hyperledger Indy Node__2739,1,1
+Hyperledger Indy Node__2740,1,1
+Hyperledger Indy Node__2741,1,1
+Hyperledger Indy Node__2742,1,1
+Hyperledger Indy Node__2743,1,1
+Hyperledger Indy Node__2744,1,1
+Hyperledger Indy Node__2745,1,1
+Hyperledger Indy Node__2746,1,1
+Hyperledger Indy SDK__2556,1,1
+Hyperledger Indy SDK__2557,1,1
+Hyperledger Indy SDK__2558,1,1
+Hyperledger Indy SDK__2559,1,1
+Hyperledger Indy SDK__2561,1,1
+Hyperledger Indy SDK__2562,1,1
+Hyperledger Indy SDK__2563,1,1
+Hyperledger Indy SDK__2564,1,1
+Hyperledger Indy SDK__2565,1,1
+Hyperledger Indy SDK__2567,1,1
+Hyperledger Indy SDK__2568,1,1
+Hyperledger Indy SDK__2569,1,1
+Hyperledger Indy SDK__2570,1,0
+Hyperledger Indy SDK__2571,1,1
+Hyperledger Indy SDK__2572,1,0
+Hyperledger Indy SDK__2573,1,1
+Hyperledger Indy SDK__2574,1,1
+Hyperledger Indy SDK__2575,1,1
+Hyperledger Indy SDK__2577,1,0
+Hyperledger Indy SDK__2578,1,0
+Hyperledger Indy SDK__2579,0,0
+Hyperledger Indy SDK__2580,1,1
+Hyperledger Indy SDK__2581,0,0
+Hyperledger Indy SDK__2582,1,1
+Hyperledger Indy SDK__2583,1,0
+Hyperledger Indy SDK__2584,1,1
+Hyperledger Indy SDK__2585,1,1
+Hyperledger Indy SDK__2586,1,0
+Hyperledger Indy SDK__2587,1,1
+Hyperledger Indy SDK__2588,1,0
+Hyperledger Indy SDK__2589,1,0
+Hyperledger Indy SDK__2590,1,1
+Hyperledger Indy SDK__2591,1,0
+Hyperledger Indy SDK__2592,1,1
+Hyperledger Indy SDK__2593,1,0
+Hyperledger Indy SDK__2594,1,0
+Hyperledger Indy SDK__2596,1,1
+Hyperledger Indy SDK__2597,1,0
+Hyperledger Indy SDK__2598,0,0
+Hyperledger Indy SDK__2599,1,1
+Hyperledger Indy SDK__2600,1,0
+Hyperledger Indy SDK__2601,1,1
+Hyperledger Indy SDK__2602,1,1
+Hyperledger Indy SDK__2603,1,1
+Hyperledger Indy SDK__2604,1,1
+Hyperledger Indy SDK__2605,0,0
+Hyperledger Indy SDK__2606,1,1
+Hyperledger Indy SDK__2607,1,1
+Hyperledger Indy SDK__2608,1,1
+Hyperledger Indy SDK__2609,1,1
+Hyperledger Indy SDK__2610,1,1
+Hyperledger Indy SDK__2611,1,1
+Hyperledger Indy SDK__2612,1,1
+Hyperledger Indy SDK__2613,1,0
+Hyperledger Indy SDK__2614,1,1
+Hyperledger Indy SDK__2615,1,0
+Hyperledger Indy SDK__2616,1,1
+Hyperledger Indy SDK__2617,1,1
+Hyperledger Indy SDK__2618,1,1
+Hyperledger Indy SDK__2619,0,0
+Hyperledger Indy SDK__2620,1,1
+Hyperledger Indy SDK__2621,1,1
+Hyperledger Indy SDK__2622,1,0
+Hyperledger Indy SDK__2623,1,1
+Hyperledger Indy SDK__2624,1,1
+Hyperledger Indy SDK__2626,1,0
+Hyperledger Indy SDK__2627,1,1
+Hyperledger Indy SDK__2628,1,1
+Lsstcorp Data management__2895,1,1
+Lsstcorp Data management__2897,1,1
+Lsstcorp Data management__2898,1,1
+Lsstcorp Data management__2899,1,1
+Lsstcorp Data management__2901,1,1
+Lsstcorp Data management__2902,1,1
+Lsstcorp Data management__2903,1,1
+Lsstcorp Data management__2905,1,1
+Lsstcorp Data management__2906,1,1
+Lsstcorp Data management__2907,1,1
+Lsstcorp Data management__2909,1,1
+Lsstcorp Data management__2910,1,1
+Lsstcorp Data management__2911,1,1
+Lsstcorp Data management__2913,1,1
+Lsstcorp Data management__2915,1,1
+Lsstcorp Data management__2916,1,1
+Lsstcorp Data management__2917,1,0
+Lsstcorp Data management__2918,1,1
+Lsstcorp Data management__2920,1,1
+Lsstcorp Data management__2921,1,0
+Lsstcorp Data management__2922,1,1
+Lsstcorp Data management__2923,1,1
+Lsstcorp Data management__2924,1,1
+Lsstcorp Data management__2925,1,1
+Lsstcorp Data management__2926,1,1
+Lsstcorp Data management__2927,1,1
+Lsstcorp Data management__2928,1,1
+Lsstcorp Data management__2929,1,1
+Lsstcorp Data management__2930,1,1
+Lsstcorp Data management__2932,1,1
+Lsstcorp Data management__2934,1,1
+Lsstcorp Data management__2935,1,1
+Lsstcorp Data management__2936,1,1
+Lsstcorp Data management__2937,1,1
+Lsstcorp Data management__2939,1,1
+Lsstcorp Data management__2941,1,1
+Lsstcorp Data management__2943,1,1
+Lsstcorp Data management__2944,1,1
+Lsstcorp Data management__2947,1,1
+Lsstcorp Data management__2950,1,1
+Lsstcorp Data management__2952,1,1
+Lsstcorp Data management__2954,1,1
+Lsstcorp Data management__2955,1,1
+Lsstcorp Data management__2956,1,0
+Lsstcorp Data management__2957,1,1
+Lsstcorp Data management__2961,1,1
+Lsstcorp Data management__2966,1,1
+Lsstcorp Data management__2967,1,1
+Lsstcorp Data management__2969,1,1
+Lsstcorp Data management__2970,1,1
+Lsstcorp Data management__2971,1,1
+Lsstcorp Data management__2973,1,1
+Lsstcorp Data management__2976,0,0
+Lsstcorp Data management__2977,1,1
+Lsstcorp Data management__2981,1,1
+Lsstcorp Data management__2982,1,1
+Lsstcorp Data management__2983,1,1
+Lsstcorp Data management__2987,1,1
+Lsstcorp Data management__2988,1,1
+Lsstcorp Data management__2989,1,1
+Lsstcorp Data management__2990,1,1
+Lsstcorp Data management__2991,1,1
+Lsstcorp Data management__2993,1,1
+Lsstcorp Data management__2995,1,1
+Lsstcorp Data management__2997,1,1
+Lsstcorp Data management__2998,0,0
+Lsstcorp Data management__3000,1,0
+Lsstcorp Data management__3001,1,1
+Lsstcorp Data management__3002,1,1
+Lsstcorp Data management__3004,1,1
+Lsstcorp Data management__3005,0,0
+Lsstcorp Data management__3007,1,1
+Lsstcorp Data management__3008,1,1
+Lsstcorp Data management__3009,1,1
+Lsstcorp Data management__3010,1,1
+Lsstcorp Data management__3011,1,1
+Lsstcorp Data management__3012,1,1
+Lsstcorp Data management__3014,1,1
+Lsstcorp Data management__3015,1,1
+Lsstcorp Data management__3016,1,1
+Lsstcorp Data management__3017,1,1
+Lsstcorp Data management__3018,1,1
+Lsstcorp Data management__3020,1,1
+Lsstcorp Data management__3022,1,1
+Lsstcorp Data management__3024,1,1
+Lsstcorp Data management__3025,1,1
+Lsstcorp Data management__3026,1,1
+Lsstcorp Data management__3028,1,1
+Lsstcorp Data management__3029,1,1
+Lsstcorp Data management__3030,1,1
+Lsstcorp Data management__3031,1,1
+Lsstcorp Data management__3032,1,1
+Lsstcorp Data management__3033,1,1
+Lsstcorp Data management__3034,1,1
+Lsstcorp Data management__3035,1,1
+Lsstcorp Data management__3036,1,1
+Lsstcorp Data management__3037,1,1
+Lsstcorp Data management__3039,1,1
+Lsstcorp Data management__3040,1,1
+Lsstcorp Data management__3042,1,1
+Lsstcorp Data management__3043,1,1
+Lsstcorp Data management__3046,1,1
+Lsstcorp Data management__3047,1,1
+Lsstcorp Data management__3048,1,1
+Lsstcorp Data management__3050,1,1
+Lsstcorp Data management__3052,1,1
+Lsstcorp Data management__3053,1,1
+Lsstcorp Data management__3054,1,1
+Lsstcorp Data management__3055,1,1
+Lsstcorp Data management__3056,1,1
+Lsstcorp Data management__3057,1,1
+Lsstcorp Data management__3059,1,1
+Lsstcorp Data management__3060,1,1
+Lsstcorp Data management__3061,1,1
+Lsstcorp Data management__3064,1,1
+Lsstcorp Data management__3065,1,1
+Lsstcorp Data management__3066,1,1
+Lsstcorp Data management__3067,1,1
+Lsstcorp Data management__3068,1,1
+Lsstcorp Data management__3069,1,1
+Lsstcorp Data management__3071,1,1
+Lsstcorp Data management__3072,1,1
+Lsstcorp Data management__3074,1,1
+Lsstcorp Data management__3075,1,1
+Lsstcorp Data management__3076,1,1
+Lsstcorp Data management__3077,1,1
+Lsstcorp Data management__3078,1,1
+Lsstcorp Data management__3079,1,1
+Lsstcorp Data management__3081,1,1
+Lsstcorp Data management__3082,1,1
+Lsstcorp Data management__3083,1,1
+Lsstcorp Data management__3085,1,1
+Lsstcorp Data management__3086,1,1
+Lsstcorp Data management__3089,1,1
+Lsstcorp Data management__3090,1,1
+Lsstcorp Data management__3093,1,1
+Lsstcorp Data management__3094,1,1
+Lsstcorp Data management__3095,1,1
+Lsstcorp Data management__3096,1,1
+Lsstcorp Data management__3097,1,1
+Lsstcorp Data management__3098,1,1
+Lsstcorp Data management__3099,1,1
+Lsstcorp Data management__3100,1,1
+Lsstcorp Data management__3101,1,1
+Lsstcorp Data management__3102,1,1
+Lsstcorp Data management__3103,1,1
+Lsstcorp Data management__3104,1,1
+Lsstcorp Data management__3105,1,1
+Lsstcorp Data management__3106,1,1
+Lsstcorp Data management__3107,1,1
+Lsstcorp Data management__3108,1,1
+Lsstcorp Data management__3112,1,1
+Lsstcorp Data management__3113,1,1
+Lsstcorp Data management__3114,1,1
+Lsstcorp Data management__3115,1,1
+Lsstcorp Data management__3116,1,1
+Lsstcorp Data management__3118,1,1
+Lsstcorp Data management__3121,1,1
+Lsstcorp Data management__3122,1,1
+Lsstcorp Data management__3123,1,1
+Lsstcorp Data management__3124,1,1
+Lsstcorp Data management__3125,1,1
+Lsstcorp Data management__3126,1,1
+Lsstcorp Data management__3127,1,1
+Lsstcorp Data management__3128,1,1
+Lsstcorp Data management__3129,1,1
+Lsstcorp Data management__3130,1,1
+Lsstcorp Data management__3131,1,1
+Lsstcorp Data management__3132,1,1
+Lsstcorp Data management__3133,1,1
+Lsstcorp Data management__3134,1,1
+Lsstcorp Data management__3135,1,1
+Lsstcorp Data management__3136,1,1
+Lsstcorp Data management__3137,1,1
+Lsstcorp Data management__3138,1,1
+Lsstcorp Data management__3139,1,1
+Lsstcorp Data management__3140,1,1
+Lsstcorp Data management__3141,1,1
+Lsstcorp Data management__3143,1,1
+Lsstcorp Data management__3144,1,1
+Lsstcorp Data management__3145,1,1
+Lsstcorp Data management__3146,1,1
+Lsstcorp Data management__3147,1,1
+Lsstcorp Data management__3148,1,1
+Lsstcorp Data management__3149,1,1
+Lsstcorp Data management__3150,1,1
+Lsstcorp Data management__3151,1,1
+Lsstcorp Data management__3153,1,1
+Lsstcorp Data management__3154,1,1
+Lsstcorp Data management__3155,1,1
+Lsstcorp Data management__3156,1,1
+Lsstcorp Data management__3157,1,1
+Lsstcorp Data management__3158,1,1
+Lsstcorp Data management__3159,1,1
+Lsstcorp Data management__3160,1,1
+Lsstcorp Data management__3161,1,1
+Lsstcorp Data management__3162,1,1
+Lsstcorp Data management__3163,1,1
+Lsstcorp Data management__3164,1,1
+Lsstcorp Data management__3165,1,1
+Lsstcorp Data management__3166,1,1
+Lsstcorp Data management__3167,1,1
+Lsstcorp Data management__3168,1,1
+Lsstcorp Data management__3169,1,1
+Lsstcorp Data management__3170,1,1
+Lsstcorp Data management__3171,1,1
+Lsstcorp Data management__3173,1,1
+Lsstcorp Data management__3174,1,1
+Lsstcorp Data management__3175,1,1
+Lsstcorp Data management__3176,1,1
+Lsstcorp Data management__3177,1,1
+Lsstcorp Data management__3178,1,1
+Lsstcorp Data management__3179,1,1
+Lsstcorp Data management__3180,1,1
+Lsstcorp Data management__3181,1,1
+Lsstcorp Data management__3182,1,1
+Lsstcorp Data management__3183,1,1
+Lsstcorp Data management__3184,1,1
+Lsstcorp Data management__3185,1,1
+Lsstcorp Data management__3186,1,1
+Lsstcorp Data management__3187,1,1
+Lsstcorp Data management__3188,1,1
+Lsstcorp Data management__3189,1,1
+Lsstcorp Data management__3190,1,1
+Lsstcorp Data management__3191,1,1
+Lsstcorp Data management__3192,1,1
+Lsstcorp Data management__3193,1,1
+Lsstcorp Data management__3195,1,1
+Lsstcorp Data management__3196,1,1
+Lsstcorp Data management__3197,1,1
+Lsstcorp Data management__3198,1,1
+Lsstcorp Data management__3199,1,1
+Lsstcorp Data management__3200,1,0
+Lsstcorp Data management__3201,1,1
+Lsstcorp Data management__3202,1,1
+Lsstcorp Data management__3203,1,1
+Lsstcorp Data management__3204,1,1
+Lsstcorp Data management__3205,1,1
+Lsstcorp Data management__3206,1,1
+Lsstcorp Data management__3207,1,1
+Lsstcorp Data management__3208,1,1
+Lsstcorp Data management__3209,1,0
+Lsstcorp Data management__3210,1,1
+Lsstcorp Data management__3211,1,1
+Lsstcorp Data management__3212,1,1
+Lsstcorp Data management__3213,1,1
+Lsstcorp Data management__3214,1,1
+Lsstcorp Data management__3215,1,1
+Lsstcorp Data management__3216,1,1
+Lsstcorp Data management__3218,1,1
+Lsstcorp Data management__3219,1,1
+Lsstcorp Data management__3220,1,1
+Lsstcorp Data management__3221,1,1
+Lsstcorp Data management__3222,1,1
+Lsstcorp Data management__3223,1,1
+Lsstcorp Data management__3224,1,1
+Lsstcorp Data management__3225,1,0
+Lsstcorp Data management__3227,1,0
+Lsstcorp Data management__3228,1,1
+Lsstcorp Data management__3229,1,1
+Lsstcorp Data management__3230,1,1
+Lsstcorp Data management__3231,1,1
+Lsstcorp Data management__3232,1,1
+Lsstcorp Data management__3233,1,1
+Lsstcorp Data management__3234,1,1
+Lsstcorp Data management__3235,1,1
+Lsstcorp Data management__3236,1,1
+Lsstcorp Data management__3237,1,1
+Lsstcorp Data management__3239,1,1
+Lsstcorp Data management__3240,1,0
+Lsstcorp Data management__3241,1,1
+Lsstcorp Data management__3242,1,1
+Lsstcorp Data management__3243,1,1
+Lsstcorp Data management__3245,1,1
+Lsstcorp Data management__3247,1,1
+Lsstcorp Data management__3249,1,1
+Lsstcorp Data management__3250,1,1
+Lsstcorp Data management__3251,1,1
+Lsstcorp Data management__3252,1,1
+Lsstcorp Data management__3253,1,1
+Lsstcorp Data management__3254,1,0
+Lsstcorp Data management__3255,1,1
+Lsstcorp Data management__3257,1,1
+Lsstcorp Data management__3258,1,1
+Lsstcorp Data management__3259,1,1
+Lsstcorp Data management__3260,1,0
+Lsstcorp Data management__3261,1,1
+Lsstcorp Data management__3262,1,1
+Lsstcorp Data management__3263,1,1
+Lsstcorp Data management__3264,1,1
+Lsstcorp Data management__3265,1,1
+Lsstcorp Data management__3266,1,1
+Lsstcorp Data management__3267,1,1
+Lsstcorp Data management__3268,1,1
+Lsstcorp Data management__3270,1,1
+Lsstcorp Data management__3271,1,1
+Lsstcorp Data management__3272,1,1
+Lsstcorp Data management__3273,1,1
+Lsstcorp Data management__3274,1,1
+Lsstcorp Data management__3275,1,1
+Lsstcorp Data management__3276,1,1
+Lsstcorp Data management__3277,1,1
+Lsstcorp Data management__3278,0,0
+Lsstcorp Data management__3279,1,1
+Lsstcorp Data management__3280,0,0
+Lsstcorp Data management__3281,1,1
+Lsstcorp Data management__3282,1,1
+Lsstcorp Data management__3283,1,0
+Lsstcorp Data management__3285,1,1
+Moodle__3924,1,1
+Moodle__3926,1,1
+Moodle__3927,1,1
+Moodle__3928,1,1
+Moodle__3930,1,1
+Moodle__3931,1,1
+Moodle__3932,1,1
+Moodle__3935,0,0
+Moodle__3936,1,0
+Moodle__3938,1,1
+Moodle__3940,1,1
+Moodle__3941,1,1
+Moodle__3943,1,1
+Moodle__3944,1,1
+Moodle__3945,1,1
+Moodle__3946,1,1
+Moodle__3948,1,1
+Moodle__3949,1,1
+Moodle__3950,1,1
+Moodle__3951,1,1
+Moodle__3952,1,1
+Moodle__3953,1,1
+Moodle__3955,1,1
+Moodle__3956,1,1
+Moodle__3960,1,1
+Moodle__3965,1,1
+Moodle__3967,1,1
+Moodle__3968,1,1
+Moodle__3969,1,1
+Moodle__3977,1,1
+Moodle__3995,1,1
+Moodle__4007,0,0
+Moodle__4011,1,0
+Moodle__4012,0,0
+Moodle__4015,1,1
+Moodle__4017,1,1
+Moodle__4036,1,1
+Moodle__4037,1,1
+Moodle__4038,1,1
+Moodle__4040,1,0
+Moodle__4044,1,1
+Moodle__4045,1,0
+Moodle__4046,0,0
+Moodle__4047,1,1
+Moodle__4049,1,1
+Moodle__4050,0,0
+Moodle__4055,1,1
+Moodle__4059,1,1
+Moodle__4060,1,1
+Moodle__4061,1,1
+Moodle__4062,0,0
+Moodle__4064,1,1
+Moodle__4066,1,1
+Moodle__4067,1,1
+Moodle__4068,1,1
+Moodle__4070,1,1
+Mule APIkit__4073,1,1
+Mule APIkit__4074,1,0
+Mule APIkit__4075,1,1
+Mule APIkit__4076,1,1
+Mule APIkit__4077,1,1
+Mule APIkit__4078,1,1
+Mule APIkit__4079,1,1
+Mule APIkit__4080,1,1
+Mule APIkit__4081,1,1
+Mule APIkit__4082,1,0
+Mule APIkit__4083,1,1
+Mule APIkit__4084,1,1
+Mule APIkit__4085,1,1
+Mule APIkit__4086,1,1
+Mule APIkit__4087,1,1
+Mule APIkit__4088,1,1
+Mule APIkit__4089,1,1
+Mule APIkit__4090,1,0
+Mule APIkit__4091,1,0
+Mule APIkit__4092,1,1
+Mule APIkit__4093,1,1
+Mule APIkit__4094,1,1
+Mule APIkit__4095,1,1
+Mule APIkit__4096,1,1
+Mule APIkit__4097,1,1
+Mule APIkit__4098,1,1
+Mule APIkit__4099,1,1
+Mule APIkit__4100,1,1
+Mule APIkit__4101,1,1
+Mule APIkit__4103,1,1
+Mule APIkit__4104,1,1
+Mule APIkit__4105,1,1
+Mule APIkit__4107,0,0
+Mule APIkit__4108,1,1
+Mule APIkit__4110,1,1
+Mule APIkit__4111,1,1
+Mule APIkit__4112,1,1
+Mule APIkit__4113,1,1
+Mule APIkit__4114,1,1
+Mule APIkit__4115,1,1
+Mule APIkit__4116,1,1
+Mule APIkit__4117,1,1
+Mule APIkit__4118,1,1
+Mule APIkit__4119,0,0
+Mule APIkit__4120,0,0
+Mule APIkit__4121,1,1
+Mule APIkit__4122,1,1
+Mule APIkit__4123,0,0
+Mule APIkit__4124,1,0
+Mule APIkit__4126,1,1
+Mule APIkit__4128,1,1
+Mule APIkit__4130,1,1
+Mule APIkit__4131,1,1
+Mule APIkit__4133,1,1
+Mule APIkit__4134,1,1
+Mule APIkit__4136,1,1
+Mule APIkit__4138,0,0
+Mule APIkit__4139,0,0
+Mule APIkit__4144,1,1
+Mule APIkit__4145,1,1
+Mule APIkit__4146,1,1
+Mule APIkit__4147,1,1
+Mule APIkit__4148,1,1
+Mule APIkit__4149,1,1
+Mule APIkit__4152,1,1
+Mule APIkit__4159,1,1
+Mule APIkit__4160,0,0
+Mule APIkit__4162,1,1
+Mule APIkit__4163,1,1
+Mule APIkit__4164,0,0
+Mule APIkit__4165,0,0
+Mule APIkit__4166,1,1
+Mule APIkit__4167,1,1
+Mule APIkit__4168,1,1
+Mule APIkit__4170,0,0
+Mule APIkit__4172,0,0
+Mule APIkit__4173,0,0
+Mule APIkit__4175,0,0
+Mule APIkit__4180,0,0
+Mule APIkit__4181,1,1
+Mule APIkit__4182,1,1
+Mule APIkit__4185,0,0
+Mule APIkit__4186,0,0
+Mule__4197,0,0
+Mule__4201,0,0
+Mule__4202,0,0
+Mule__4203,1,1
+Mule__4204,1,1
+Mule__4205,0,0
+Mule__4206,1,1
+Mule__4208,0,0
+Mule__4209,1,1
+Mule__4211,1,1
+Mule__4213,1,0
+Mule__4214,1,1
+Mule__4215,1,1
+Mule__4216,1,0
+Mule__4218,1,1
+Mule__4219,1,0
+Mule__4220,1,1
+Mule__4222,1,1
+Mule__4223,1,1
+Mule__4224,1,1
+Mule__4225,1,1
+Mule__4226,0,0
+Mule__4227,1,1
+Mule__4228,1,1
+Mule__4229,1,1
+Mule__4230,0,0
+Mule__4232,0,0
+Mule__4233,1,0
+Mule__4235,1,0
+Mule__4236,1,1
+Mule__4238,1,1
+Mule__4240,1,1
+Mule__4241,1,1
+Mule__4243,1,0
+Mule__4244,1,1
+Mule__4245,1,1
+Mule__4246,1,1
+Mule__4249,1,1
+Mule__4250,1,1
+Mule__4251,1,1
+Mule__4252,1,1
+Mule__4253,1,1
+Mule__4254,1,0
+Mule__4255,1,1
+Mule__4258,1,1
+Mule__4259,1,0
+Mule__4260,1,1
+Mule__4264,1,0
+Mule__4265,1,0
+Mule__4267,1,1
+Mule__4268,1,0
+Mule__4269,1,1
+Mule__4270,0,0
+Mule__4271,1,0
+Mule__4272,1,0
+Mule__4273,1,1
+Mule__4277,1,1
+Mule__4278,1,1
+Mule__4279,1,0
+Mule__4280,1,1
+Mule__4282,1,1
+Mule__4283,1,0
+Mule__4284,1,1
+Mule__4285,1,0
+Mule__4287,1,1
+Mule__4289,0,0
+Mule__4290,1,1
+Mule__4292,1,1
+Mule__4293,1,1
+Mule__4294,0,0
+Mule__4295,1,1
+Mule__4296,1,1
+Mule__4298,1,1
+Mule__4302,0,0
+Mule__4303,1,1
+Mule__4304,1,1
+Mule__4305,1,1
+Mule__4306,1,1
+Mule__4307,1,1
+Mule__4308,1,1
+Mule__4309,1,1
+Mule__4310,1,0
+Mule__4311,1,1
+Mule__4313,1,0
+Mule__4314,1,1
+Mule__4315,1,1
+Mule__4316,1,1
+Mule__4317,1,0
+Mule__4318,1,1
+Mule__4319,1,1
+Mule__4320,1,0
+Mule__4321,1,1
+Mule__4323,1,1
+Mule__4324,1,0
+Mule__4325,1,1
+Mule__4326,0,0
+Mule__4327,1,1
+Mule__4328,0,0
+Mule__4329,1,0
+Mule__4330,1,0
+Mule__4331,1,1
+Mule__4332,1,1
+Mule__4336,1,1
+Mule__4338,1,0
+Mule__4339,1,1
+Mule__4340,1,1
+Mule__4341,1,1
+Mule__4342,1,0
+Mule__4343,1,1
+Mule__4345,1,1
+Mule__4346,1,1
+Mule__4347,0,0
+Mule__4348,1,0
+Mule__4349,1,1
+Mule__4350,0,0
+Mule__4351,1,0
+Mule__4352,1,0
+Mule__4353,1,1
+Mule__4355,1,1
+Mule__4356,1,1
+Mule__4357,1,1
+Mule__4358,1,1
+Mule__4359,1,1
+Mule__4360,1,1
+Mule__4361,1,1
+Mule__4362,1,1
+Mule__4363,1,1
+Mule__4364,1,0
+Mule__4365,1,1
+Mule__4366,1,1
+Mule__4368,1,1
+Mule__4369,1,0
+Mule__4371,1,1
+Mule__4372,1,1
+Mule__4373,1,1
+Mule__4374,1,1
+Mule__4375,0,0
+Mule__4377,0,0
+Mule__4378,1,1
+Mule__4379,1,1
+Mule__4380,1,1
+Mule__4381,1,0
+Mule__4382,1,1
+Mule__4383,1,1
+Mule__4384,1,1
+Mule__4385,1,1
+Mule__4386,1,1
+Mule__4387,1,1
+Mule__4388,1,1
+Mule__4389,1,1
+Mule__4390,1,1
+Mule__4391,1,1
+Mule__4392,1,1
+Mule__4393,1,1
+Mule__4395,1,1
+Mule__4396,1,0
+Mule__4397,1,0
+Mule__4398,1,1
+Mule__4399,0,0
+Mule__4400,1,1
+Mule__4401,1,1
+Mule__4403,1,1
+Mule__4404,1,1
+Mule__4405,1,1
+Mule__4406,1,0
+Mule__4407,0,0
+Mule__4408,1,1
+Mule__4409,1,1
+Mule__4410,1,1
+Mule__4411,1,1
+Mule__4412,1,1
+Mule__4413,0,0
+Mule__4414,1,1
+Mule__4415,1,0
+Mule__4416,0,0
+Mule__4417,1,1
+Mule__4419,1,1
+Mule__4420,1,1
+Mule__4421,0,0
+Mule__4422,0,0
+Mule__4423,0,0
+Mule__4424,1,1
+Mule__4425,1,1
+Mule__4427,1,1
+Mule__4428,1,0
+Mule__4429,1,1
+Mule__4430,1,1
+Mule__4432,1,1
+Mule__4433,1,1
+Mule__4434,1,0
+Mule__4435,1,1
+Mule__4436,1,1
+Mule__4437,1,0
+Mule__4438,1,0
+Mule__4439,0,0
+Mule__4440,1,0
+Mule__4441,1,1
+Mule__4442,1,1
+Mule__4443,1,1
+Mule__4444,1,1
+Mule__4445,1,1
+Mule__4446,1,0
+Mule__4447,1,0
+Mule__4448,0,0
+Mule__4449,1,1
+Mule__4450,1,1
+Mule__4452,0,0
+Mule__4453,1,1
+Mule__4454,1,0
+Mule__4465,0,0
+Mule__4466,1,1
+Mule__4467,1,0
+Mule__4468,0,0
+Mule__4470,1,1
+Mule__4472,1,0
+Mule__4473,1,1
+Mule__4474,0,0
+Mule__4475,1,0
+Mule__4477,0,0
+Mule__4478,1,1
+Mule__4479,1,1
+Mule__4480,0,0
+Mule__4481,1,1
+Mule__4500,0,0
+Mule__4501,1,1
+Mule__4502,1,1
+Mule__4503,1,1
+Mule__4505,1,1
+Sonatype Nexus__122,0,0
+Sonatype Nexus__123,0,0
+Sonatype Nexus__124,1,1
+Sonatype Nexus__125,0,0
+Sonatype Nexus__127,1,1
+Sonatype Nexus__128,1,1
+Sonatype Nexus__129,0,0
+Sonatype Nexus__130,0,0
+Sonatype Nexus__132,1,1
+Sonatype Nexus__133,1,0
+Sonatype Nexus__140,1,1
+Sonatype Nexus__148,1,1
+Sonatype Nexus__149,0,0
+Sonatype Nexus__150,1,1
+Sonatype Nexus__152,1,1
+Sonatype Nexus__154,1,1
+Sonatype Nexus__158,0,0
+Sonatype Nexus__159,0,0
+Sonatype Nexus__160,1,1
+Sonatype Nexus__161,1,1
+Sonatype Nexus__163,1,0
+Sonatype Nexus__165,1,1
+Sonatype Nexus__166,0,0
+Sonatype Nexus__167,0,0
+Sonatype Nexus__168,0,0
+Sonatype Nexus__169,1,1
+Sonatype Nexus__170,0,0
+Sonatype Nexus__171,1,0
+Sonatype Nexus__172,1,1
+Sonatype Nexus__174,1,1
+Sonatype Nexus__175,0,0
+Sonatype Nexus__176,1,1
+Sonatype Nexus__177,1,1
+Sonatype Nexus__178,1,1
+Sonatype Nexus__180,1,1
+Sonatype Nexus__181,1,1
+Sonatype Nexus__187,1,0
+Sonatype Nexus__188,1,1
+Sonatype Nexus__189,1,1
+Sonatype Nexus__190,1,1
+Sonatype Nexus__195,0,0
+Sonatype Nexus__196,0,0
+Sonatype Nexus__197,1,1
+Sonatype Nexus__198,1,1
+Sonatype Nexus__200,0,0
+Sonatype Nexus__201,0,0
+Sonatype Nexus__202,0,0
+Sonatype Nexus__203,1,1
+Sonatype Nexus__204,1,1
+Sonatype Nexus__205,1,1
+Sonatype Nexus__206,0,0
+Sonatype Nexus__207,0,0
+Sonatype Nexus__208,0,0
+Sonatype Nexus__209,0,0
+Sonatype Nexus__210,0,0
+Sonatype Nexus__212,1,1
+Sonatype Nexus__213,1,1
+Sonatype Nexus__214,1,1
+Sonatype Nexus__215,1,1
+Sonatype Nexus__216,0,0
+Sonatype Nexus__218,1,1
+Sonatype Nexus__219,0,0
+Sonatype Nexus__220,1,0
+Sonatype Nexus__221,1,0
+Sonatype Nexus__222,1,0
+Sonatype Nexus__223,0,0
+Sonatype Nexus__225,1,0
+Sonatype Nexus__226,1,0
+Sonatype Nexus__227,1,0
+Sonatype Nexus__228,1,0
+Sonatype Nexus__229,0,0
+Sonatype Nexus__230,1,0
+Sonatype Nexus__231,1,0
+Sonatype Nexus__232,1,1
+Sonatype Nexus__233,1,1
+Sonatype Nexus__234,1,1
+Sonatype Nexus__235,1,1
+Sonatype Nexus__236,0,0
+Sonatype Nexus__237,1,1
+Sonatype Nexus__239,1,0
+Sonatype Nexus__242,0,0
+Sonatype Nexus__243,0,0
+Sonatype Nexus__246,0,0
+Sonatype Nexus__248,1,0
+Sonatype Nexus__250,1,0
+Sonatype Nexus__251,1,1
+Sonatype Nexus__252,1,0
+Sonatype Nexus__253,1,0
+Sonatype Nexus__254,1,1
+Sonatype Nexus__255,1,1
+Sonatype Nexus__256,1,1
+Sonatype Nexus__257,1,1
+Sonatype Nexus__258,1,1
+Sonatype Nexus__259,0,0
+Sonatype Nexus__260,1,0
+Sonatype Nexus__261,1,0
+Sonatype Nexus__262,1,0
+Spring DataCass__116,1,1
+Spring DataCass__117,1,0
+Spring DataCass__118,1,1
+Spring DataCass__119,0,0
+Spring DataCass__69,1,1
+Spring DataCass__70,1,1
+Spring DataCass__71,1,1
+Spring DataCass__72,1,1
+Spring DataCass__79,1,1
+Spring DataCass__82,1,1
+Spring DataCass__86,1,1
+Spring DataCass__87,1,1
+Spring DataCass__88,1,1
+Spring DataCass__92,1,1
+Spring DataCass__93,1,1
+Spring DataCass__94,1,1
+Spring XD__1,0,0
+Spring XD__10,1,1
+Spring XD__11,1,1
+Spring XD__12,1,1
+Spring XD__13,1,1
+Spring XD__14,1,0
+Spring XD__15,1,1
+Spring XD__16,1,1
+Spring XD__17,1,1
+Spring XD__18,1,0
+Spring XD__19,1,1
+Spring XD__2,0,0
+Spring XD__20,1,0
+Spring XD__21,1,1
+Spring XD__22,1,1
+Spring XD__23,1,1
+Spring XD__24,1,0
+Spring XD__25,1,1
+Spring XD__26,1,1
+Spring XD__27,1,1
+Spring XD__28,1,1
+Spring XD__29,1,1
+Spring XD__3,1,1
+Spring XD__30,1,0
+Spring XD__31,1,0
+Spring XD__32,1,1
+Spring XD__33,1,1
+Spring XD__34,1,1
+Spring XD__35,1,0
+Spring XD__36,1,0
+Spring XD__37,1,0
+Spring XD__38,1,1
+Spring XD__39,1,1
+Spring XD__4,1,0
+Spring XD__40,1,1
+Spring XD__41,1,1
+Spring XD__42,1,0
+Spring XD__43,1,0
+Spring XD__44,1,0
+Spring XD__45,1,0
+Spring XD__46,1,1
+Spring XD__47,1,0
+Spring XD__48,1,1
+Spring XD__49,1,0
+Spring XD__5,1,0
+Spring XD__50,1,1
+Spring XD__51,1,0
+Spring XD__52,1,1
+Spring XD__53,1,0
+Spring XD__54,1,0
+Spring XD__55,1,1
+Spring XD__56,1,1
+Spring XD__57,1,1
+Spring XD__58,1,1
+Spring XD__59,1,1
+Spring XD__6,1,1
+Spring XD__60,1,1
+Spring XD__61,1,0
+Spring XD__62,1,1
+Spring XD__63,1,1
+Spring XD__64,1,1
+Spring XD__65,1,1
+Spring XD__7,1,1
+Spring XD__8,1,1
+Spring XD__9,1,1
+The Titanium SDK__4671,1,1
+The Titanium SDK__4673,1,1
+The Titanium SDK__4675,1,1
+The Titanium SDK__4676,1,1
+The Titanium SDK__4677,1,1
+The Titanium SDK__4678,1,1
+The Titanium SDK__4679,1,1
+The Titanium SDK__4680,0,0
+The Titanium SDK__4681,1,1
+The Titanium SDK__4682,0,0
+The Titanium SDK__4684,1,1
+The Titanium SDK__4686,1,1
+The Titanium SDK__4687,1,1
+The Titanium SDK__4688,1,1
+The Titanium SDK__4689,1,1
+The Titanium SDK__4690,1,1
+The Titanium SDK__4691,1,1
+The Titanium SDK__4692,1,1
+The Titanium SDK__4693,1,1
+The Titanium SDK__4694,1,1
+The Titanium SDK__4695,1,1
+The Titanium SDK__4696,1,1
+The Titanium SDK__4697,1,1
+The Titanium SDK__4698,1,1
+The Titanium SDK__4699,1,1
+The Titanium SDK__4701,1,1
+The Titanium SDK__4702,1,1
+The Titanium SDK__4704,1,1
+The Titanium SDK__4705,1,1
+The Titanium SDK__4706,0,0
+The Titanium SDK__4707,1,1
+The Titanium SDK__4709,1,1
+The Titanium SDK__4710,1,1
+The Titanium SDK__4711,1,1
+The Titanium SDK__4712,1,1
+The Titanium SDK__4713,1,1
+The Titanium SDK__4714,1,1
+The Titanium SDK__4715,1,1
+The Titanium SDK__4717,1,1
+The Titanium SDK__4718,1,1
+The Titanium SDK__4719,1,1
+The Titanium SDK__4720,1,1
+The Titanium SDK__4721,1,1
+The Titanium SDK__4722,1,1
+The Titanium SDK__4723,1,1
+The Titanium SDK__4724,1,1
+The Titanium SDK__4727,1,1
+The Titanium SDK__4728,1,1
+The Titanium SDK__4729,0,0
+The Titanium SDK__4730,1,1
+The Titanium SDK__4731,1,1
+The Titanium SDK__4732,1,1
+The Titanium SDK__4733,1,1
+The Titanium SDK__4734,1,1
+The Titanium SDK__4736,1,1
+The Titanium SDK__4737,1,1
+The Titanium SDK__4739,1,1
+The Titanium SDK__4740,1,1
+The Titanium SDK__4741,1,1
+The Titanium SDK__4742,1,1
+The Titanium SDK__4744,1,1
+The Titanium SDK__4745,1,1
+The Titanium SDK__4746,1,1
+The Titanium SDK__4749,1,1
+The Titanium SDK__4756,1,1
+The Titanium SDK__4757,1,1
+The Titanium SDK__4759,1,1
+The Titanium SDK__4760,1,1
+The Titanium SDK__4763,1,1
+The Titanium SDK__4764,1,1
+The Titanium SDK__4765,1,1
+The Titanium SDK__4766,1,1
+The Titanium SDK__4767,1,1
+The Titanium SDK__4768,1,1
+The Titanium SDK__4771,1,1
+The Titanium SDK__4772,1,1
+The Titanium SDK__4777,1,1
+The Titanium SDK__4778,1,1
+The Titanium SDK__4779,1,1
+The Titanium SDK__4780,1,1
+The Titanium SDK__4782,1,1
+The Titanium SDK__4783,1,1
+The Titanium SDK__4787,1,1
+The Titanium SDK__4789,1,1
+The Titanium SDK__4790,1,1
+The Titanium SDK__4791,1,1
+The Titanium SDK__4793,1,1
+The Titanium SDK__4794,1,1
+The Titanium SDK__4796,0,0
+The Titanium SDK__4797,1,1
+The Titanium SDK__4798,1,1
+The Titanium SDK__4799,1,1
+The Titanium SDK__4800,1,1
+The Titanium SDK__4801,1,1
+The Titanium SDK__4802,1,1
+The Titanium SDK__4804,1,1
+The Titanium SDK__4805,1,1
+The Titanium SDK__4806,0,0
+The Titanium SDK__4807,1,1
+The Titanium SDK__4808,1,1
+The Titanium SDK__4809,0,0
+The Titanium SDK__4810,1,1
+The Titanium SDK__4811,1,1
+The Titanium SDK__4812,1,1
+The Titanium SDK__4813,1,1
+The Titanium SDK__4814,1,1
+The Titanium SDK__4815,1,1
+The Titanium SDK__4816,1,1
+The Titanium SDK__4817,1,1
+The Titanium SDK__4818,1,1
+The Titanium SDK__4819,1,1
+The Titanium SDK__4820,1,1
+The Titanium SDK__4821,1,1
+The Titanium SDK__4822,1,1
+The Titanium SDK__4823,1,1
+The Titanium SDK__4824,1,1
+The Titanium SDK__4825,1,1
+The Titanium SDK__4827,1,1
+The Titanium SDK__4828,1,1
+The Titanium SDK__4829,1,1
+The Titanium SDK__4830,1,1
+The Titanium SDK__4831,1,1
+The Titanium SDK__4832,1,1
+The Titanium SDK__4833,1,1
+The Titanium SDK__4834,1,1
+The Titanium SDK__4835,1,1
+The Titanium SDK__4836,1,1
+The Titanium SDK__4837,1,1
+The Titanium SDK__4838,1,1
+The Titanium SDK__4839,1,1
+The Titanium SDK__4840,1,1
+The Titanium SDK__4842,1,1
+The Titanium SDK__4844,1,1
+The Titanium SDK__4846,1,1
+The Titanium SDK__4847,1,1
+The Titanium SDK__4848,1,1
+The Titanium SDK__4849,1,1
+The Titanium SDK__4850,1,1
+The Titanium SDK__4851,1,1
+The Titanium SDK__4852,1,1
+The Titanium SDK__4854,1,1
+The Titanium SDK__4855,1,0
+The Titanium SDK__4856,1,1
+The Titanium SDK__4857,1,1
+The Titanium SDK__4858,1,1
+The Titanium SDK__4859,1,1
+The Titanium SDK__4860,1,1
+The Titanium SDK__4862,0,0
+The Titanium SDK__4863,1,1
+The Titanium SDK__4864,1,1
+The Titanium SDK__4865,1,1
+The Titanium SDK__4866,1,1
+The Titanium SDK__4867,1,1
+The Titanium SDK__4868,1,1
+The Titanium SDK__4869,1,1
+The Titanium SDK__4870,1,0
+The Titanium SDK__4871,1,1
+The Titanium SDK__4872,1,1
+The Titanium SDK__4873,1,1
+The Titanium SDK__4874,1,1
+The Titanium SDK__4875,1,1
+The Titanium SDK__4876,1,0
+The Titanium SDK__4878,1,1
+The Titanium SDK__4879,1,1
+The Titanium SDK__4880,1,0
+The Titanium SDK__4881,1,1
+The Titanium SDK__4883,0,0
+The Titanium SDK__4884,1,0
+The Titanium SDK__4885,1,1
+The Titanium SDK__4886,1,1
+The Titanium SDK__4887,1,1
+The Titanium SDK__4888,1,1
+The Titanium SDK__4889,1,1
+The Titanium SDK__4890,1,1
+The Titanium SDK__4891,1,1
+The Titanium SDK__4894,1,1
+The Titanium SDK__4895,1,1
+The Titanium SDK__4896,1,1
+The Titanium SDK__4897,1,1
+The Titanium SDK__4898,0,0
+The Titanium SDK__4899,1,1
+The Titanium SDK__4900,1,1
+The Titanium SDK__4901,1,0
+The Titanium SDK__4902,1,1
+The Titanium SDK__4903,1,1
+The Titanium SDK__4904,0,0
+The Titanium SDK__4905,1,1
+The Titanium SDK__4906,1,1
+The Titanium SDK__4907,1,1
+The Titanium SDK__4908,1,1
+The Titanium SDK__4909,1,1
+The Titanium SDK__4910,1,1
+The Titanium SDK__4911,1,0
+The Titanium SDK__4913,0,0
+The Titanium SDK__4915,1,0
+The Titanium SDK__4916,1,1
+The Titanium SDK__4917,1,0
+The Titanium SDK__4918,1,1
+The Titanium SDK__4919,0,0
+The Titanium SDK__4920,1,1
+The Titanium SDK__4921,1,1
+The Titanium SDK__4922,1,1
+The Titanium SDK__4923,1,1
+The Titanium SDK__4924,1,1
+The Titanium SDK__4925,1,0
+The Titanium SDK__4927,1,1
+The Titanium SDK__4928,1,1
+The Titanium SDK__4929,1,1
+The Titanium SDK__4930,1,1
+The Titanium SDK__4931,1,0
+The Titanium SDK__4932,1,1
+The Titanium SDK__4933,1,1
+The Titanium SDK__4934,1,1
+The Titanium SDK__4935,1,1
+The Titanium SDK__4936,1,1
+The Titanium SDK__4937,1,1
+The Titanium SDK__4938,1,1
+The Titanium SDK__4939,1,1
+The Titanium SDK__4940,1,1
+The Titanium SDK__4941,1,1
+The Titanium SDK__4942,1,1
+The Titanium SDK__4943,1,1
+The Titanium SDK__4944,1,1
+The Titanium SDK__4945,1,1
+The Titanium SDK__4946,1,0
+The Titanium SDK__4947,1,1
+The Titanium SDK__4948,1,1
+The Titanium SDK__4949,1,1
+The Titanium SDK__4950,1,1
+The Titanium SDK__4952,1,1
+The Titanium SDK__4954,0,0
+The Titanium SDK__4956,1,1
+The Titanium SDK__4957,0,0
+The Titanium SDK__4958,1,0
+The Titanium SDK__4959,1,1
+The Titanium SDK__4962,1,1
+The Titanium SDK__4965,1,1
+The Titanium SDK__4967,1,1
+The Titanium SDK__4968,1,1
+The Titanium SDK__4969,1,1
+The Titanium SDK__4970,1,1
+Titanium Mobile Platform__1001,1,1
+Titanium Mobile Platform__1002,1,1
+Titanium Mobile Platform__1003,1,1
+Titanium Mobile Platform__1005,1,1
+Titanium Mobile Platform__1006,1,0
+Titanium Mobile Platform__1008,1,1
+Titanium Mobile Platform__1010,1,1
+Titanium Mobile Platform__1015,1,1
+Titanium Mobile Platform__1016,1,1
+Titanium Mobile Platform__1017,1,1
+Titanium Mobile Platform__1018,1,1
+Titanium Mobile Platform__1020,1,1
+Titanium Mobile Platform__1022,1,1
+Titanium Mobile Platform__1023,1,1
+Titanium Mobile Platform__1024,1,1
+Titanium Mobile Platform__1027,1,1
+Titanium Mobile Platform__1029,1,1
+Titanium Mobile Platform__1035,1,0
+Titanium Mobile Platform__1036,0,0
+Titanium Mobile Platform__1037,0,0
+Titanium Mobile Platform__1039,1,0
+Titanium Mobile Platform__1040,1,1
+Titanium Mobile Platform__1041,1,1
+Titanium Mobile Platform__1042,1,1
+Titanium Mobile Platform__1043,1,1
+Titanium Mobile Platform__1044,0,0
+Titanium Mobile Platform__1045,1,1
+Titanium Mobile Platform__1046,0,0
+Titanium Mobile Platform__1047,1,0
+Titanium Mobile Platform__1048,0,0
+Titanium Mobile Platform__1049,0,0
+Titanium Mobile Platform__1050,1,0
+Titanium Mobile Platform__1051,1,1
+Titanium Mobile Platform__1052,1,0
+Titanium Mobile Platform__1054,1,1
+Titanium Mobile Platform__1055,0,0
+Titanium Mobile Platform__1056,1,1
+Titanium Mobile Platform__1057,1,1
+Titanium Mobile Platform__1058,1,1
+Titanium Mobile Platform__1059,1,1
+Titanium Mobile Platform__1060,1,0
+Titanium Mobile Platform__1062,1,1
+Titanium Mobile Platform__1064,1,0
+Titanium Mobile Platform__1065,1,1
+Titanium Mobile Platform__1067,1,1
+Titanium Mobile Platform__1068,1,0
+Titanium Mobile Platform__1070,1,0
+Titanium Mobile Platform__1071,1,1
+Titanium Mobile Platform__1072,1,1
+Titanium Mobile Platform__1073,1,1
+Titanium Mobile Platform__863,1,1
+Titanium Mobile Platform__864,1,1
+Titanium Mobile Platform__865,1,1
+Titanium Mobile Platform__866,1,1
+Titanium Mobile Platform__867,1,1
+Titanium Mobile Platform__868,1,1
+Titanium Mobile Platform__870,1,1
+Titanium Mobile Platform__871,1,1
+Titanium Mobile Platform__873,1,1
+Titanium Mobile Platform__874,1,1
+Titanium Mobile Platform__876,1,1
+Titanium Mobile Platform__877,1,1
+Titanium Mobile Platform__878,1,1
+Titanium Mobile Platform__879,1,1
+Titanium Mobile Platform__880,1,1
+Titanium Mobile Platform__881,1,1
+Titanium Mobile Platform__882,1,1
+Titanium Mobile Platform__883,1,1
+Titanium Mobile Platform__884,1,1
+Titanium Mobile Platform__885,1,1
+Titanium Mobile Platform__886,1,1
+Titanium Mobile Platform__887,1,1
+Titanium Mobile Platform__888,0,0
+Titanium Mobile Platform__890,1,1
+Titanium Mobile Platform__891,1,1
+Titanium Mobile Platform__892,1,1
+Titanium Mobile Platform__893,1,1
+Titanium Mobile Platform__894,1,1
+Titanium Mobile Platform__895,1,1
+Titanium Mobile Platform__896,0,0
+Titanium Mobile Platform__897,1,1
+Titanium Mobile Platform__898,1,1
+Titanium Mobile Platform__899,1,1
+Titanium Mobile Platform__900,1,1
+Titanium Mobile Platform__902,1,1
+Titanium Mobile Platform__906,1,1
+Titanium Mobile Platform__907,1,1
+Titanium Mobile Platform__908,1,1
+Titanium Mobile Platform__909,1,1
+Titanium Mobile Platform__910,1,1
+Titanium Mobile Platform__911,1,1
+Titanium Mobile Platform__912,1,1
+Titanium Mobile Platform__915,1,1
+Titanium Mobile Platform__917,1,1
+Titanium Mobile Platform__918,1,1
+Titanium Mobile Platform__920,1,1
+Titanium Mobile Platform__921,1,1
+Titanium Mobile Platform__923,1,1
+Titanium Mobile Platform__924,1,1
+Titanium Mobile Platform__927,1,1
+Titanium Mobile Platform__929,1,1
+Titanium Mobile Platform__930,1,1
+Titanium Mobile Platform__931,1,1
+Titanium Mobile Platform__933,1,1
+Titanium Mobile Platform__934,1,1
+Titanium Mobile Platform__935,1,1
+Titanium Mobile Platform__936,1,1
+Titanium Mobile Platform__937,1,1
+Titanium Mobile Platform__938,1,1
+Titanium Mobile Platform__939,1,1
+Titanium Mobile Platform__940,1,1
+Titanium Mobile Platform__941,1,1
+Titanium Mobile Platform__942,1,1
+Titanium Mobile Platform__943,1,1
+Titanium Mobile Platform__944,1,1
+Titanium Mobile Platform__945,1,1
+Titanium Mobile Platform__946,1,1
+Titanium Mobile Platform__947,1,1
+Titanium Mobile Platform__948,0,0
+Titanium Mobile Platform__949,1,1
+Titanium Mobile Platform__950,1,1
+Titanium Mobile Platform__952,1,1
+Titanium Mobile Platform__953,1,1
+Titanium Mobile Platform__954,1,1
+Titanium Mobile Platform__955,0,0
+Titanium Mobile Platform__957,1,1
+Titanium Mobile Platform__958,1,1
+Titanium Mobile Platform__959,1,1
+Titanium Mobile Platform__960,1,1
+Titanium Mobile Platform__961,1,1
+Titanium Mobile Platform__962,1,1
+Titanium Mobile Platform__963,1,1
+Titanium Mobile Platform__964,1,1
+Titanium Mobile Platform__965,1,1
+Titanium Mobile Platform__967,1,1
+Titanium Mobile Platform__968,1,1
+Titanium Mobile Platform__969,1,1
+Titanium Mobile Platform__970,1,1
+Titanium Mobile Platform__971,1,1
+Titanium Mobile Platform__972,1,1
+Titanium Mobile Platform__973,0,0
+Titanium Mobile Platform__974,0,0
+Titanium Mobile Platform__975,1,1
+Titanium Mobile Platform__976,1,1
+Titanium Mobile Platform__978,1,1
+Titanium Mobile Platform__979,1,1
+Titanium Mobile Platform__980,1,1
+Titanium Mobile Platform__981,1,0
+Titanium Mobile Platform__982,1,0
+Titanium Mobile Platform__983,1,1
+Titanium Mobile Platform__984,1,0
+Titanium Mobile Platform__985,1,1
+Titanium Mobile Platform__986,1,1
+Titanium Mobile Platform__987,1,1
+Titanium Mobile Platform__988,1,1
+Titanium Mobile Platform__989,1,1
+Titanium Mobile Platform__991,1,1
+Titanium Mobile Platform__992,1,0
+Titanium Mobile Platform__993,1,1
+Titanium Mobile Platform__994,1,1
+Titanium Mobile Platform__995,1,1
+Titanium Mobile Platform__996,1,1
+Titanium Mobile Platform__997,1,1
+Titanium Mobile Platform__998,1,1
+Titanium Mobile Platform__999,0,0
