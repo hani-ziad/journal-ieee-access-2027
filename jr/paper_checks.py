@@ -406,7 +406,7 @@ check("The re-estimated share shows no clear gain on its own in either source",
       all(PF(s, o, ADD, "reestimated_share").lo <= 0 for s, o in (("TAWOS", "spillover"), ("TAWOS", "serious_spillover"), ("Red Hat", "spillover"), ("Red Hat", "serious_spillover"))))
 
 # abstract headline under the time-valid protocol (29 Nov 2026)
-check(r"The new features give AUC gains of \TvvdTNewSp{} for spillover on TAWOS (\TvvwTNewSp{} within projects) and \TvvdRNewSs{} for serious spillover on Red Hat (\TvvwRNewSs{} within)",
+check(r"give AUC gains of \TvvdTNewSp{} for spillover on TAWOS (\TvvwTNewSp{} within projects) and \TvvdRNewSs{} for serious spillover on Red Hat (\TvvwRNewSs{} within)",
       TV("T", "time-valid", "planning", "spillover", NS, "p_low") > 0 and TV("T", "time-valid", "planning", "spillover", NS, "w_low") > 0
       and TV("R", "time-valid", "planning", "serious_spillover", NS, "p_low") > 0 and TV("R", "time-valid", "planning", "serious_spillover", NS, "w_low") > 0
       and TV("T", "time-valid", "planning", "serious_spillover", NS, "w_low") <= 0 and TV("R", "time-valid", "planning", "spillover", NS, "w_low") <= 0)
