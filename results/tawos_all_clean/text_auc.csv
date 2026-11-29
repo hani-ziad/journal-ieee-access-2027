@@ -1,0 +1,13 @@
+stage,outcome,checkpoint,protocol,features,n,n_all,pooled,within,projects
+planning,spillover,,time-valid,strict,728,734,0.835154132791328,0.8098495212038304,21
+planning,spillover,,time-valid,strict+new,728,734,0.864795054200542,0.8549931600547196,21
+planning,spillover,,time-valid,strict+text,728,734,0.8128810975609755,0.8025535795713634,21
+planning,spillover,,time-valid,strict+new+text,728,734,0.8304327574525745,0.8235294117647058,21
+planning,serious_spillover,,time-valid,strict,728,734,0.746933646364772,0.6861022364217252,22
+planning,serious_spillover,,time-valid,strict+new,728,734,0.7744668683311512,0.6856230031948882,22
+planning,serious_spillover,,time-valid,strict+text,728,734,0.7312895992294611,0.6485623003194888,22
+planning,serious_spillover,,time-valid,strict+new+text,728,734,0.7516968410913961,0.670926517571885,22
+planning,late_closure,,time-valid,strict,1118,1118,0.7193625241695741,0.5932528798683488,26
+planning,late_closure,,time-valid,strict+new,1118,1118,0.7178566757512452,0.596509873834339,26
+planning,late_closure,,time-valid,strict+text,1118,1118,0.7060078403093706,0.6041895227646736,26
+planning,late_closure,,time-valid,strict+new+text,1118,1118,0.7047034786512406,0.6040866703236424,26
