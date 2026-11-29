@@ -269,3 +269,28 @@ to use TAWOS user ids already, the same as the issue table, so the planned key-t
 log change matches the final assignee for 96% of issues; the rest are data inconsistencies, not a different key).
 
 - **Result (29 Nov 2026).** Nothing met the rule. Time-valid, people set minus strict+new: spillover +0.003 [-0.012, +0.017], within -0.006 [-0.030, +0.007]; serious spillover +0.010 [-0.005, +0.026], within +0.023 [-0.000, +0.038]; late closure -0.006 [-0.014, +0.001], within -0.006 [-0.021, +0.005]. Of 15 single-feature comparisons one cleared zero pooled and within (issues per assignee, serious spillover, time-valid only; not under the per-project split). Team size added to strict or to choet: no clear gain. Red Hat not pulled, as planned. Coverage: 27,765 pairs, 14% unassigned at the start, 61% of assignees rebuilt from the history. Results: results/tawos_all_clean/people_diff.csv, people_auc.csv, people_coverage.json; paper: Appendix, "A fourth round: people".
+
+
+## 16. Fifth feature round: planning context (added 29 Nov 2026, written and pushed before any result of this analysis was computed)
+
+Why: Hani asked for further ideas. A Scopus search (29 Nov) found no study that uses release targets, last-minute
+re-ranking or stale work to predict sprint outcomes (searches: sprint/iteration + predict + release/fix version/
+deadline/due date; + reprioritisation/rank/churn/stale/inactive; agile/scrum/jira). Dependencies (Choetkiertikul et
+al., TSE 2018) and issue text (Sprint2Vec, TSE 2025) were found to be prior work and are not tested here.
+Export: data_export/05_context_events.sql. Code: jr/context_features.py; tests reuse jr/people_tests.py's protocol
+(jr/context_tests.py). Results: results/tawos_all_clean/context_*.csv.
+
+Features, over the committed issues of a sprint at its start t0, each rebuilt from the dated change log:
+- C1 fixversion_share: share of committed issues with a fix version at t0.
+- C2 target_by_end_share: share of committed issues whose "planned end" target, as set at t0, falls on or before
+  the sprint's planned end (missing when no committed issue has a target).
+- C3 rerank_share_3d: share of committed issues re-ranked in the 3 days before t0.
+- C4 priority_change_share_14d: share of committed issues whose priority changed in the 14 days before t0.
+- C5 stale_share_90d: share of committed issues with no change and no comment in the 90 days before t0.
+Value at t0 for C1/C2: the To value of the last change at or before t0; if none, the From value of the first later
+change; if the field never changed, the final value (C1, from the fix_version table) or no target (C2).
+Not used, and why: version release dates (the export holds only the final date, which already shows whether a
+release slipped, so it would leak the outcome); sprint date edits (the export keeps only final sprint dates).
+
+Tests, success rule and Red Hat rule exactly as in section 15 (group C1..C5 added to strict+new; singles reported;
+time-valid interval above zero pooled AND within projects; Red Hat only if TAWOS passes; everything reported).
