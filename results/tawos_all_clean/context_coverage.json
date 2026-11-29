@@ -1,0 +1,12 @@
+{
+  "pairs": 27765,
+  "with_fix_version": 7835,
+  "with_target": 14,
+  "target_by_end": 13,
+  "reranked_3d": 10483,
+  "priority_changed_14d": 2256,
+  "stale_90d": 285,
+  "sprints": 2409,
+  "sprints_with_target": 12,
+  "context_events": 641977
+}

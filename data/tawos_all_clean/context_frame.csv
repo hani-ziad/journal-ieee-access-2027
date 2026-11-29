@@ -1,0 +1,2410 @@
+sprint_id,fixversion_share,target_by_end_share,rerank_share_3d,priority_change_share_14d,stale_share_90d
+Alloy Framework__574,1.0,,1.0,0.0,0.0
+Alloy Framework__604,0.0,,0.0,0.0,0.0
+Alloy Framework__609,0.5,,1.0,0.0,0.0
+Alloy Framework__614,0.0,,0.0,0.0,0.0
+Alloy Framework__615,0.0,,0.0,1.0,0.0
+Alloy Framework__616,0.0,,0.0,1.0,0.0
+Alloy Framework__622,0.0,,0.0,0.0,0.0
+Alloy Framework__623,0.0,,0.0,0.0,0.0
+Alloy Framework__624,0.0,,0.0,0.5,0.0
+Alloy Framework__626,1.0,,0.0,0.0,0.0
+Alloy Framework__627,0.5,,0.5,0.5,0.0
+Alloy Framework__628,1.0,,0.0,0.0,0.0
+Alloy Framework__630,0.5,,0.0,0.5,0.0
+Alloy Framework__631,0.0,,0.0,0.0,0.0
+Alloy Framework__632,0.5,,0.0,1.0,0.0
+Alloy Framework__637,0.0,,0.0,0.0,0.0
+Alloy Framework__639,0.0,,0.0,0.0,0.0
+Alloy Framework__649,0.0,,0.0,0.0,0.0
+Alloy Framework__650,1.0,,1.0,0.0,0.0
+Alloy Framework__652,1.0,,0.0,1.0,0.0
+Alloy Framework__655,0.6666666666666666,,0.0,0.0,0.0
+Alloy Framework__656,1.0,,1.0,0.0,0.0
+Alloy Framework__663,1.0,,0.9285714285714286,0.7142857142857143,0.0
+Alloy Framework__664,1.0,,0.0,0.2857142857142857,0.0
+Alloy Framework__665,0.16666666666666666,,0.0,0.16666666666666666,0.0
+Alloy Framework__668,0.5,,0.0,0.5,0.0
+Alloy Framework__669,1.0,,0.0,0.0,0.0
+Alloy Framework__670,0.9166666666666666,,0.3333333333333333,0.16666666666666666,0.0
+Alloy Framework__671,1.0,,0.8,0.4,0.0
+Alloy Framework__672,1.0,,0.0,0.25,0.0
+Alloy Framework__673,0.75,,0.75,0.5,0.0
+Alloy Framework__674,1.0,,0.8666666666666667,0.2,0.0
+Alloy Framework__675,1.0,,0.0,0.5,0.0
+Alloy Framework__678,1.0,,0.9285714285714286,0.2857142857142857,0.0
+Alloy Framework__679,1.0,,1.0,1.0,0.0
+Alloy Framework__680,1.0,,1.0,1.0,0.0
+Alloy Framework__681,1.0,,0.0,0.5,0.0
+Alloy Framework__683,1.0,,1.0,0.75,0.0
+Apache Mesos__265,0.06666666666666667,,0.0,0.0,0.0
+Apache Mesos__267,0.06666666666666667,,0.0,0.0,0.0
+Apache Mesos__268,0.0,,0.0,0.0,0.0
+Apache Mesos__270,0.0,,0.0,0.0,0.0
+Apache Mesos__272,0.0,,0.0,0.0,0.0
+Apache Mesos__273,0.0,,0.0,0.0,0.0
+Apache Mesos__274,0.0,,0.0,0.0,0.0
+Apache Mesos__289,0.0,,0.0,0.0,0.0
+Apache Mesos__291,0.0,,0.0,0.3333333333333333,0.0
+Apache Mesos__314,0.0,,0.0,0.0,0.0
+Apache Mesos__318,0.0,,0.6,0.0,0.0
+Apache Mesos__320,0.0,,0.25,0.125,0.0
+Apache Mesos__321,0.0,,0.25,0.5,0.0
+Apache Mesos__322,0.0,,0.0,0.0,0.0
+Apache Mesos__323,0.0,,0.0,0.0,0.0
+Apache Mesos__324,0.0,,0.42857142857142855,0.0,0.0
+Apache Mesos__325,0.0,,0.0,0.0,0.0
+Apache Mesos__326,0.0,,0.6,0.2,0.0
+Apache Mesos__327,0.0,,0.3333333333333333,0.3333333333333333,0.0
+Apache Mesos__329,0.0,,0.0,0.0,0.0
+Apache Mesos__330,0.0,,0.6666666666666666,0.1111111111111111,0.0
+Apache Mesos__331,0.0,,0.75,0.0,0.25
+Apache Mesos__332,0.0,,0.0,0.4,0.0
+Apache Mesos__333,0.0,,0.8333333333333334,0.16666666666666666,0.0
+Apache Mesos__334,0.0,,0.0,0.5,0.0
+Apache Mesos__335,0.0,,0.0,0.0,0.0
+Apache Mesos__336,0.0,,0.07692307692307693,0.0,0.0
+Apache Mesos__337,0.0,,0.2857142857142857,0.0,0.0
+Apache Mesos__338,0.0,,0.0,0.0,0.0
+Apache Mesos__339,0.0,,0.6666666666666666,0.0,0.0
+Apache Mesos__340,0.2857142857142857,,0.2857142857142857,0.0,0.0
+Apache Mesos__341,0.14285714285714285,,0.0,0.14285714285714285,0.0
+Apache Mesos__342,0.5,,0.0,0.5,0.0
+Apache Mesos__343,0.0,,0.0,0.0,0.0
+Apache Mesos__344,0.0,,0.0,0.14285714285714285,0.0
+Apache Mesos__345,0.0,,0.0,0.0,0.0
+Apache Mesos__346,1.0,,1.0,0.0,0.0
+Apache Mesos__347,0.0,,0.75,0.125,0.0
+Apache Mesos__348,0.0,,0.0,0.14285714285714285,0.0
+Apache Mesos__349,0.0,,0.0,0.0,0.0
+Apache Mesos__350,0.25,,0.0,0.0,0.0
+Apache Mesos__351,0.0,,0.0,0.3333333333333333,0.0
+Apache Mesos__352,0.0,,0.42857142857142855,0.0,0.0
+Apache Mesos__353,0.0,,0.3333333333333333,0.0,0.0
+Apache Mesos__354,0.0,,0.375,0.125,0.0
+Apache Mesos__355,0.0,,0.0,0.0,0.0
+Apache Mesos__356,0.0,,1.0,0.0,0.0
+Apache Mesos__357,0.0,,1.0,0.0,0.3333333333333333
+Apache Mesos__358,0.0,,1.0,0.0,0.0
+Apache Mesos__359,0.0,,0.0,1.0,0.0
+Apache Mesos__360,0.0,,0.0,0.25,0.0
+Apache Mesos__361,0.0,,0.25,0.0,0.0
+Apache Mesos__362,0.0,,0.0,0.0,0.0
+Apache Mesos__364,0.0,,0.0,0.0,0.0
+Apache Mesos__367,0.16666666666666666,,0.16666666666666666,0.0,0.0
+Apache Mesos__368,0.0,,0.0,0.0,0.0
+Apache Mesos__369,0.0,,0.0,0.0,0.0
+Apache Mesos__370,0.0,,0.0,0.0,0.0
+Apache Mesos__377,0.03333333333333333,,0.0,0.03333333333333333,0.0
+Apache Mesos__378,0.030303030303030304,,0.0,0.030303030303030304,0.0
+Apache Mesos__379,0.0,,0.0,0.16666666666666666,0.0
+Apache Mesos__380,0.0,,0.0,0.0,0.0
+Apache Mesos__381,0.0,,0.0,0.0,0.0
+Apache Mesos__383,0.0,,0.0,0.2,0.0
+Apache Mesos__384,0.0,,0.0,0.0,0.0
+Apache Mesos__385,0.0,,0.0,0.0,0.0
+Apache Mesos__386,0.0,,0.0,0.0,0.0
+Apache Mesos__387,0.0,,0.5,0.0,0.0
+Apache Mesos__388,0.0,,0.0,0.2857142857142857,0.0
+Apache Mesos__391,0.0,,0.0,0.0,0.0
+Apache Mesos__392,0.0,,1.0,0.0,0.0
+Apache Mesos__393,0.0,,0.4444444444444444,0.1111111111111111,0.0
+Apache Mesos__396,0.0,,0.0,0.0,1.0
+Apache Mesos__398,0.0,,0.3333333333333333,0.0,0.0
+Apache Mesos__399,0.0,,0.0,0.0,0.0
+Apache Mesos__400,0.0,,0.0,0.0,0.0
+Apache Mesos__402,0.0,,0.0,0.0,0.0
+Apache Mesos__403,0.0,,0.5833333333333334,0.25,0.0
+Apache Mesos__404,0.03571428571428571,,0.75,0.14285714285714285,0.0
+Apache Mesos__405,0.047619047619047616,,0.7142857142857143,0.09523809523809523,0.0
+Apache Mesos__406,0.0,,0.9473684210526315,0.0,0.0
+Apache Mesos__407,0.0,,0.6666666666666666,0.0,0.0
+Apache Mesos__408,0.0,,1.0,0.0,0.0
+Apache Mesos__410,0.3333333333333333,,1.0,0.0,0.0
+Apache Mesos__411,0.0,,0.0,0.0,0.0
+Apache Mesos__412,0.0,,0.0,0.0,0.0
+Apache Mesos__414,0.0,,0.3333333333333333,0.0,0.0
+Apache Mesos__415,0.7142857142857143,,0.0,0.2857142857142857,0.0
+Apache Mesos__416,0.09090909090909091,,0.0,0.0,0.0
+Apache Mesos__417,1.0,,0.0,0.0,0.0
+Apache Mesos__418,0.3076923076923077,,0.0,0.0,0.0
+Apache Mesos__419,0.18181818181818182,,0.0,0.0,0.0
+Apache Mesos__420,0.4074074074074074,,0.3333333333333333,0.0,0.0
+Apache Mesos__421,0.2,,0.26666666666666666,0.06666666666666667,0.0
+Apache Mesos__422,0.017241379310344827,,0.6724137931034483,0.0,0.0
+Apache Mesos__423,0.0,,0.5510204081632653,0.0,0.0
+Apache Mesos__424,0.05357142857142857,,0.6071428571428571,0.03571428571428571,0.0
+Apache Mesos__425,0.015384615384615385,,0.6615384615384615,0.015384615384615385,0.0
+Apache Mesos__426,0.03614457831325301,,0.2891566265060241,0.08433734939759036,0.0
+Apache Mesos__427,0.015873015873015872,,0.38095238095238093,0.0,0.015873015873015872
+Apache Mesos__428,0.0,,0.42857142857142855,0.05714285714285714,0.05714285714285714
+Apache Mesos__429,0.0,,0.6,0.0,0.0
+Apache Mesos__430,0.0,,0.48936170212765956,0.0425531914893617,0.0
+Apache Mesos__432,0.0,,0.0,0.0,0.0
+Apache Mesos__442,0.0,,0.0,0.0,0.0
+Apache Mesos__443,0.0,,0.6666666666666666,0.0,0.0
+Apache Mesos__447,0.5,,0.0,0.0,0.0
+Apache Mesos__453,0.0,,0.3333333333333333,0.0,0.0
+Apache Mesos__455,0.0,,1.0,0.0,0.0
+Apache Mesos__456,0.0,,0.0,0.0,0.0
+Apache Mesos__457,0.0,,0.0,0.0,0.0
+Apache Mesos__459,0.25,,0.0,0.0,0.0
+Apache Mesos__461,0.0,,1.0,0.0,0.0
+Apache Mesos__463,0.0,,1.0,0.0,0.0
+Apache Mesos__464,0.125,,0.875,0.0,0.0
+Apache Mesos__465,0.03225806451612903,,1.0,0.0,0.0
+Apache Mesos__466,0.0,,1.0,0.0,0.0
+Apache Mesos__467,0.03333333333333333,,0.9666666666666667,0.0,0.0
+Apache Mesos__468,0.0,,0.9166666666666666,0.0,0.0
+Apache Mesos__469,0.0,,1.0,0.0,0.0
+Apache Mesos__470,0.0,,0.9130434782608695,0.0,0.0
+Apache Mesos__471,0.0,,0.8571428571428571,0.0,0.0
+Apache Mesos__472,0.0,,0.37037037037037035,0.0,0.0
+Apache Mesos__473,0.15384615384615385,,1.0,0.0,0.0
+Apache Mesos__474,0.038461538461538464,,0.2692307692307692,0.0,0.0
+Apache Mesos__475,0.0,,0.6666666666666666,0.0,0.0
+Apache Mesos__476,0.0,,0.9523809523809523,0.0,0.0
+Apache Mesos__477,0.0,,0.0,0.1,0.0
+Apache Mesos__478,0.05263157894736842,,1.0,0.0,0.0
+Apache Mesos__483,0.0,,1.0,0.0,0.0
+Apache Mesos__486,0.0,,0.0,0.0,0.0
+Apache Mesos__488,0.0,,1.0,0.0,0.0
+Apache Mesos__489,1.0,,0.7391304347826086,0.0,0.0
+Apache Usergrid__492,0.5,,0.0,0.0,0.0
+Apache Usergrid__494,0.4375,,0.25,0.0,0.0
+Apache Usergrid__495,0.0,,0.6470588235294118,0.17647058823529413,0.0
+Apache Usergrid__496,0.2222222222222222,,1.0,0.5555555555555556,0.0
+Apache Usergrid__497,0.0,,0.8333333333333334,0.0,0.0
+Apache Usergrid__498,0.2,,0.2,0.0,0.0
+Apache Usergrid__499,0.2857142857142857,,0.0,0.14285714285714285,0.0
+Apache Usergrid__500,0.2,,0.5,0.1,0.0
+Apache Usergrid__501,0.75,,0.0,0.0,0.0
+Apache Usergrid__502,0.8,,0.2,0.0,0.0
+Apache Usergrid__503,0.8125,,0.375,0.0,0.0
+Apache Usergrid__504,0.0,,0.0,0.0,0.0
+Apache Usergrid__505,0.0,,0.5384615384615384,0.0,0.0
+Apache Usergrid__506,0.0,,0.4,0.05,0.0
+Apache Usergrid__507,0.0,,0.3333333333333333,0.0,0.0
+Apache Usergrid__508,0.0,,1.0,0.0,0.0
+Apache Usergrid__509,0.0,,0.0,0.0,0.0
+Apache Usergrid__510,0.058823529411764705,,1.0,0.0,0.0
+Apache Usergrid__511,0.0,,1.0,0.0,0.0
+Apache Usergrid__512,0.0,,1.0,0.0,0.0
+Apache Usergrid__513,0.0,,1.0,0.0,0.0
+Apache Usergrid__514,0.0,,0.8,0.0,0.0
+Apache Usergrid__516,0.06666666666666667,,0.9333333333333333,0.06666666666666667,0.0
+Apache Usergrid__517,0.2222222222222222,,1.0,0.0,0.0
+Apache Usergrid__518,0.0,,1.0,0.0,0.0
+Apache Usergrid__519,0.05263157894736842,,1.0,0.0,0.0
+Apache Usergrid__520,0.07142857142857142,,0.9285714285714286,0.0,0.0
+Apache Usergrid__521,0.05555555555555555,,0.9444444444444444,0.0,0.0
+Apache Usergrid__522,0.058823529411764705,,1.0,0.0,0.0
+Apache Usergrid__523,0.13333333333333333,,1.0,0.0,0.0
+Apache Usergrid__524,0.2631578947368421,,0.631578947368421,0.0,0.0
+Apache Usergrid__525,0.08333333333333333,,0.9166666666666666,0.0,0.0
+Apache Usergrid__526,0.125,,1.0,0.0,0.0
+Apache Usergrid__527,0.1111111111111111,,1.0,0.0,0.0
+Appcelerator Daemon__801,0.8333333333333334,,0.0,0.5,0.0
+Appcelerator Daemon__826,0.5,,0.0,0.0,0.0
+Appcelerator Daemon__828,1.0,,0.0,0.0,0.0
+Appcelerator Daemon__829,1.0,,0.0,0.0,0.0
+Appcelerator Daemon__832,1.0,,0.0,0.0,0.0
+Appcelerator Daemon__833,1.0,,0.0,0.0,0.0
+Appcelerator Daemon__835,1.0,,0.0,0.0,0.0
+Appcelerator Daemon__837,1.0,,0.0,0.0,0.0
+Appcelerator Daemon__842,1.0,,0.0,0.0,0.0
+Appcelerator Daemon__843,0.3333333333333333,,0.0,0.0,0.3333333333333333
+Appcelerator Daemon__847,1.0,,0.0,0.0,0.0
+Appcelerator Daemon__848,1.0,,0.0,0.0,0.0
+Appcelerator Daemon__850,1.0,,0.0,0.0,0.0
+Appcelerator Daemon__855,0.0,,0.0,0.0,0.0
+Appcelerator Daemon__856,0.0,,0.0,0.0,0.0
+Appcelerator Daemon__857,0.0,,0.0,0.0,0.0
+Appcelerator Studio__4508,0.6666666666666666,,0.16666666666666666,0.16666666666666666,0.16666666666666666
+Appcelerator Studio__4509,0.0,,1.0,0.0,0.0
+Appcelerator Studio__4510,1.0,,0.0,0.0,0.0
+Appcelerator Studio__4519,0.0,,0.0,1.0,0.0
+Appcelerator Studio__4520,1.0,,0.0,0.0,0.0
+Appcelerator Studio__4521,0.8,,0.0,0.0,0.0
+Appcelerator Studio__4522,0.6666666666666666,,0.0,0.16666666666666666,0.0
+Appcelerator Studio__4524,0.0,,0.0,0.0,0.0
+Appcelerator Studio__4525,0.5,,0.0,0.5,0.0
+Appcelerator Studio__4526,0.5,,0.0,0.16666666666666666,0.0
+Appcelerator Studio__4528,0.5,,0.0,0.75,0.0
+Appcelerator Studio__4530,0.3333333333333333,,0.0,0.0,0.0
+Appcelerator Studio__4531,0.0,,0.0,1.0,0.0
+Appcelerator Studio__4533,0.6666666666666666,,0.0,0.0,0.0
+Appcelerator Studio__4534,0.0,,0.0,0.0,0.0
+Appcelerator Studio__4536,0.5714285714285714,,0.0,0.14285714285714285,0.0
+Appcelerator Studio__4537,0.0,,0.0,0.0,0.0
+Appcelerator Studio__4539,0.6,,0.0,0.4,0.0
+Appcelerator Studio__4540,0.625,,0.0,0.125,0.0
+Appcelerator Studio__4541,1.0,,0.0,1.0,0.0
+Appcelerator Studio__4542,0.42857142857142855,,0.0,0.42857142857142855,0.0
+Appcelerator Studio__4543,0.7142857142857143,,0.0,0.42857142857142855,0.0
+Appcelerator Studio__4546,0.8333333333333334,,0.0,0.3333333333333333,0.0
+Appcelerator Studio__4547,1.0,,0.0,0.5,0.0
+Appcelerator Studio__4548,0.8,,0.0,0.2,0.0
+Appcelerator Studio__4549,1.0,,0.0,0.2222222222222222,0.0
+Appcelerator Studio__4550,1.0,,0.0,0.6666666666666666,0.0
+Appcelerator Studio__4551,0.8571428571428571,,0.0,0.2857142857142857,0.0
+Appcelerator Studio__4552,0.6,,0.0,0.2,0.0
+Appcelerator Studio__4553,1.0,,0.0,0.0,0.0
+Appcelerator Studio__4554,1.0,,0.0,0.0,0.0
+Appcelerator Studio__4555,1.0,,0.0,0.42857142857142855,0.0
+Appcelerator Studio__4556,1.0,,0.0,0.45454545454545453,0.0
+Appcelerator Studio__4557,0.6666666666666666,,0.3333333333333333,0.3333333333333333,0.0
+Appcelerator Studio__4558,0.8,,0.0,0.2,0.0
+Appcelerator Studio__4559,0.0,,0.0,0.625,0.0
+Appcelerator Studio__4561,0.5,,0.0,0.16666666666666666,0.0
+Appcelerator Studio__4562,1.0,,1.0,0.0,0.0
+Appcelerator Studio__4563,0.8333333333333334,,0.0,0.16666666666666666,0.0
+Appcelerator Studio__4565,0.625,,0.0,0.5,0.0
+Appcelerator Studio__4566,0.0,,0.0,0.0,0.0
+Appcelerator Studio__4567,0.7142857142857143,,0.0,0.42857142857142855,0.0
+Appcelerator Studio__4568,0.625,,0.0,0.125,0.0
+Appcelerator Studio__4569,0.42857142857142855,,0.0,0.14285714285714285,0.0
+Appcelerator Studio__4570,0.4,,0.0,0.13333333333333333,0.0
+Appcelerator Studio__4571,0.23076923076923078,,0.0,0.07692307692307693,0.0
+Appcelerator Studio__4572,0.14285714285714285,,0.0,0.7142857142857143,0.0
+Appcelerator Studio__4573,0.5,,0.0,0.25,0.0
+Appcelerator Studio__4575,0.6,,0.0,0.2,0.0
+Appcelerator Studio__4576,1.0,,0.0,0.2727272727272727,0.0
+Appcelerator Studio__4577,0.6,,0.0,0.0,0.0
+Appcelerator Studio__4578,0.9090909090909091,,0.0,0.0,0.0
+Appcelerator Studio__4579,0.625,,0.0,0.0,0.0
+Appcelerator Studio__4581,0.6363636363636364,,0.0,0.18181818181818182,0.0
+Appcelerator Studio__4582,0.5,,0.0,0.375,0.0
+Appcelerator Studio__4583,0.6363636363636364,,0.0,0.36363636363636365,0.0
+Appcelerator Studio__4584,0.2777777777777778,,0.0,0.4444444444444444,0.0
+Appcelerator Studio__4585,1.0,,0.0,1.0,0.0
+Appcelerator Studio__4586,0.5555555555555556,,0.0,0.2222222222222222,0.0
+Appcelerator Studio__4587,1.0,,0.0,0.6666666666666666,0.0
+Appcelerator Studio__4588,0.5,,0.0,0.0,0.0
+Appcelerator Studio__4589,1.0,,0.0,0.375,0.0
+Appcelerator Studio__4591,1.0,,0.0,0.0,0.0
+Appcelerator Studio__4592,1.0,,0.0,0.0,0.0
+Appcelerator Studio__4593,0.8571428571428571,,0.35714285714285715,0.14285714285714285,0.0
+Appcelerator Studio__4594,1.0,,0.0,0.0,0.0
+Appcelerator Studio__4595,1.0,,0.0,0.0,0.0
+Appcelerator Studio__4596,0.5,,0.0,0.16666666666666666,0.0
+Appcelerator Studio__4598,0.8571428571428571,,0.0,0.42857142857142855,0.0
+Appcelerator Studio__4599,0.4090909090909091,,0.0,0.0,0.7727272727272727
+Appcelerator Studio__4600,1.0,,0.0,0.25,0.0
+Appcelerator Studio__4602,0.875,1.0,0.0,0.125,0.0
+Appcelerator Studio__4603,1.0,1.0,0.0,0.0,0.0
+Appcelerator Studio__4604,0.75,1.0,0.4166666666666667,0.0,0.0
+Appcelerator Studio__4605,1.0,1.0,0.0,0.08333333333333333,0.0
+Appcelerator Studio__4606,1.0,,0.2727272727272727,0.18181818181818182,0.0
+Appcelerator Studio__4607,0.9,1.0,0.5,0.0,0.0
+Appcelerator Studio__4609,0.8666666666666667,,0.2,0.13333333333333333,0.0
+Appcelerator Studio__4610,0.0,,0.0,0.5,0.0
+Appcelerator Studio__4611,0.6,,0.0,0.6,0.0
+Appcelerator Studio__4613,0.5,,0.0,0.0,0.0
+Appcelerator Studio__4614,0.9166666666666666,,0.0,0.0,0.0
+Appcelerator Studio__4615,0.5,,0.0,0.0,1.0
+Appcelerator Studio__4616,0.7777777777777778,,0.0,0.2222222222222222,0.0
+Appcelerator Studio__4618,1.0,,0.0,0.0,0.0
+Appcelerator Studio__4619,1.0,,0.3076923076923077,0.07692307692307693,0.0
+Appcelerator Studio__4620,1.0,,0.0,0.0,0.0
+Appcelerator Studio__4621,0.75,,0.875,0.375,0.0
+Appcelerator Studio__4622,0.9166666666666666,,0.0,0.3333333333333333,0.0
+Appcelerator Studio__4623,1.0,,0.0,0.14285714285714285,0.0
+Appcelerator Studio__4624,0.8823529411764706,,0.9411764705882353,0.17647058823529413,0.0
+Appcelerator Studio__4625,1.0,,0.125,0.6875,0.0
+Appcelerator Studio__4626,0.75,,0.625,0.125,0.0
+Appcelerator Studio__4627,1.0,,0.5,0.25,0.0
+Appcelerator Studio__4628,1.0,,0.2222222222222222,0.0,0.0
+Appcelerator Studio__4629,1.0,,0.3333333333333333,0.0,0.0
+Appcelerator Studio__4630,1.0,,0.0,0.16666666666666666,0.0
+Appcelerator Studio__4631,1.0,,0.8,0.0,0.0
+Appcelerator Studio__4632,1.0,,0.2857142857142857,0.2857142857142857,0.0
+Appcelerator Studio__4633,1.0,,0.0,0.0,0.0
+Appcelerator Studio__4634,1.0,,0.0,0.10714285714285714,0.0
+Appcelerator Studio__4635,1.0,,0.11764705882352941,0.058823529411764705,0.0
+Appcelerator Studio__4636,1.0,,0.35294117647058826,0.058823529411764705,0.0
+Appcelerator Studio__4637,1.0,,0.2,0.2,0.0
+Appcelerator Studio__4638,0.9166666666666666,,0.0,0.25,0.0
+Appcelerator Studio__4639,0.9545454545454546,,0.13636363636363635,0.09090909090909091,0.0
+Appcelerator Studio__4640,1.0,,0.25,0.0,0.0
+Appcelerator Studio__4641,1.0,,0.26666666666666666,0.06666666666666667,0.0
+Appcelerator Studio__4642,1.0,,0.0,0.23076923076923078,0.0
+Appcelerator Studio__4643,0.9,,0.6,0.3,0.0
+Appcelerator Studio__4644,1.0,,0.047619047619047616,0.38095238095238093,0.0
+Appcelerator Studio__4645,1.0,,0.0,0.07142857142857142,0.0
+Appcelerator Studio__4646,1.0,,0.08333333333333333,0.375,0.0
+Appcelerator Studio__4648,1.0,,0.0,0.09090909090909091,0.0
+Appcelerator Studio__4649,1.0,,0.875,0.3125,0.0
+Appcelerator Studio__4651,1.0,,1.0,0.043478260869565216,0.0
+Appcelerator Studio__4652,1.0,,1.0,0.04,0.0
+Appcelerator Studio__4653,1.0,0.5,1.0,0.4,0.0
+Appcelerator Studio__4654,1.0,,0.41935483870967744,0.2903225806451613,0.0
+Appcelerator Studio__4655,1.0,,0.9444444444444444,0.6111111111111112,0.0
+Appcelerator Studio__4656,1.0,,0.29411764705882354,0.35294117647058826,0.0
+Appcelerator Studio__4657,1.0,,1.0,0.46153846153846156,0.0
+Appcelerator Studio__4658,1.0,,0.24242424242424243,0.45454545454545453,0.0
+Appcelerator Studio__4659,1.0,,0.0,1.0,0.0
+Appcelerator Studio__4661,1.0,,0.0,0.0,0.0
+Appcelerator Studio__4662,1.0,,0.0,1.0,0.0
+Appcelerator Studio__4663,0.8333333333333334,,0.0,0.16666666666666666,0.0
+Appcelerator Studio__4664,1.0,,0.2,0.15,0.0
+Appcelerator Studio__4666,1.0,1.0,0.0,0.0,0.0
+Atlassian Atlassian Software Server__1355,0.0,,1.0,0.0,0.0
+Atlassian Atlassian Software Server__1358,0.0,,0.0,0.0,0.0
+Atlassian Atlassian Software Server__1359,0.0,,1.0,0.0,1.0
+Atlassian Atlassian Software Server__1360,0.0,,1.0,0.0,0.0
+Atlassian Atlassian Software Server__1361,0.0,,1.0,0.0,0.0
+Atlassian Atlassian Software Server__1363,0.0,,1.0,0.0,0.0
+Atlassian Atlassian Software Server__1364,0.5,,1.0,0.0,0.0
+Atlassian Atlassian Software Server__1365,0.5,,1.0,0.0,0.0
+Atlassian Atlassian Software Server__1367,0.0,,1.0,0.0,0.0
+Atlassian Atlassian Software Server__1368,0.0,,1.0,0.0,0.0
+Atlassian Atlassian Software Server__1369,0.0,,1.0,0.0,0.0
+Atlassian Atlassian Software Server__1371,0.0,,1.0,0.0,0.0
+Atlassian Atlassian Software Server__1374,0.0,,0.0,0.0,0.0
+Atlassian Atlassian Software Server__1376,0.0,,1.0,0.0,0.0
+Atlassian Atlassian Software Server__1377,0.0,,0.3333333333333333,0.6666666666666666,0.0
+Atlassian Atlassian Software Server__1380,0.0,,0.8,0.0,0.0
+Atlassian Atlassian Software Server__1381,0.0,,0.0,0.0,0.0
+Atlassian Atlassian Software Server__1385,0.0,,1.0,0.0,0.0
+Atlassian Atlassian Software Server__1395,0.14285714285714285,,0.5,0.14285714285714285,0.0
+Atlassian Atlassian Software Server__1396,0.0,,0.8333333333333334,0.08333333333333333,0.0
+Atlassian Atlassian Software Server__1397,0.0,,0.8387096774193549,0.12903225806451613,0.0
+Atlassian Atlassian Software Server__1399,0.0,,0.35714285714285715,0.07142857142857142,0.0
+Atlassian Atlassian Software Server__1400,0.0,,1.0,0.045454545454545456,0.0
+Atlassian Atlassian Software Server__1401,0.0,,0.5,0.0,0.0
+Atlassian Atlassian Software Server__1402,0.0,,0.6428571428571429,0.0,0.0
+Atlassian Atlassian Software Server__1403,0.05263157894736842,,1.0,0.05263157894736842,0.0
+Atlassian Atlassian Software Server__1405,0.0,,0.4444444444444444,0.0,0.0
+Atlassian Atlassian Software Server__1411,0.0,,0.0,0.0,0.0
+Atlassian Atlassian Software Server__1418,0.0,,0.0,0.2857142857142857,0.0
+Atlassian Atlassian Software Server__1419,0.0,,0.0,0.2857142857142857,0.0
+Atlassian Atlassian Software Server__1420,0.0,,0.0,0.08333333333333333,0.0
+Atlassian Clover__1077,0.0,,1.0,1.0,0.0
+Atlassian Clover__1078,0.0,,0.5,0.5,0.0
+Atlassian Clover__1079,1.0,,0.0,0.0,0.0
+Atlassian Clover__1080,1.0,,1.0,0.0,0.0
+Atlassian Clover__1081,1.0,,0.0,0.0,0.0
+Atlassian Clover__1082,1.0,,1.0,0.0,0.0
+Atlassian Clover__1084,1.0,,0.0,0.0,0.0
+Atlassian Clover__1085,1.0,,0.0,0.0,0.0
+Atlassian Clover__1086,1.0,,0.5,0.0,0.0
+Atlassian Clover__1087,1.0,,1.0,0.0,0.0
+Atlassian Clover__1089,1.0,,0.0,0.0,0.0
+Atlassian Clover__1090,1.0,,0.0,0.0,0.0
+Atlassian Clover__1092,1.0,,0.0,0.0,0.0
+Atlassian Clover__1093,1.0,,0.0,0.0,0.0
+Atlassian Clover__1094,1.0,,1.0,0.5,0.0
+Atlassian Clover__1095,1.0,,0.0,0.0,0.0
+Atlassian Clover__1096,1.0,,0.0,0.0,0.0
+Atlassian Clover__1097,1.0,,0.0,0.0,0.0
+Atlassian Clover__1098,1.0,,0.0,0.0,0.0
+Atlassian Clover__1100,1.0,,0.0,0.0,0.0
+Atlassian Clover__1101,0.5,,0.0,0.0,0.0
+Atlassian Clover__1102,1.0,,0.0,0.0,0.0
+Atlassian Clover__1104,1.0,,0.0,1.0,0.0
+Atlassian Clover__1105,1.0,,0.0,0.0,0.0
+Atlassian Clover__1106,1.0,,1.0,0.0,0.0
+Atlassian Clover__1107,1.0,,0.0,0.0,0.0
+Atlassian Clover__1108,1.0,,0.6666666666666666,0.0,0.0
+Atlassian Clover__1109,1.0,,0.0,0.0,0.0
+Atlassian Clover__1110,1.0,,0.0,0.0,0.0
+Atlassian Clover__1111,0.5,,0.0,0.0,0.0
+Atlassian Clover__1112,1.0,,0.0,0.0,0.0
+Atlassian Clover__1115,1.0,,0.0,0.0,0.0
+Atlassian Clover__1116,1.0,,0.0,0.0,0.0
+Atlassian Clover__1117,1.0,,0.16666666666666666,0.0,0.0
+Atlassian Clover__1119,1.0,,0.25,0.0,0.0
+Atlassian Clover__1120,1.0,,1.0,0.0,0.0
+Atlassian Clover__1121,1.0,,0.0,0.0,0.0
+Atlassian Clover__1122,1.0,,0.3333333333333333,0.0,0.0
+Atlassian Confluence Server__1976,1.0,,0.0,0.0,0.0
+Atlassian Confluence Server__1978,0.16666666666666666,,0.3333333333333333,0.0,0.0
+Atlassian Confluence Server__1979,0.2,,0.2,0.0,0.0
+Atlassian Confluence Server__1980,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__1983,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__1984,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__1985,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__1986,0.0,,0.3333333333333333,0.16666666666666666,0.0
+Atlassian Confluence Server__1987,0.0,,0.42857142857142855,0.0,0.0
+Atlassian Confluence Server__1988,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__1990,0.2,,0.2,0.0,0.0
+Atlassian Confluence Server__1992,0.0,,0.5,0.0,0.0
+Atlassian Confluence Server__1993,0.5,,0.0,0.0,0.0
+Atlassian Confluence Server__1997,1.0,,0.0,0.0,0.0
+Atlassian Confluence Server__1999,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2002,0.0,,0.5,0.0,0.0
+Atlassian Confluence Server__2004,0.25,,1.0,0.0,0.0
+Atlassian Confluence Server__2005,0.5,,1.0,0.5,0.0
+Atlassian Confluence Server__2008,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2010,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2013,0.2,,0.0,0.0,0.0
+Atlassian Confluence Server__2015,0.16666666666666666,,0.3333333333333333,0.0,0.0
+Atlassian Confluence Server__2016,0.2,,0.0,0.0,0.0
+Atlassian Confluence Server__2017,0.25,,0.0,0.0,0.0
+Atlassian Confluence Server__2018,0.6666666666666666,,0.0,0.3333333333333333,0.0
+Atlassian Confluence Server__2019,0.25,,0.125,0.0,0.0
+Atlassian Confluence Server__2020,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2021,0.18181818181818182,,0.36363636363636365,0.0,0.0
+Atlassian Confluence Server__2022,0.14285714285714285,,0.0,0.2857142857142857,0.0
+Atlassian Confluence Server__2023,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2024,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2025,0.4,,0.3,0.0,0.0
+Atlassian Confluence Server__2026,0.3,,0.2,0.0,0.0
+Atlassian Confluence Server__2027,0.5,,0.0,0.0,0.0
+Atlassian Confluence Server__2030,0.0,,0.0,0.0,0.2857142857142857
+Atlassian Confluence Server__2031,0.3333333333333333,,0.6666666666666666,0.3333333333333333,0.0
+Atlassian Confluence Server__2032,0.16666666666666666,,0.16666666666666666,0.0,0.0
+Atlassian Confluence Server__2033,0.3,,0.1,0.1,0.0
+Atlassian Confluence Server__2034,0.0,,1.0,1.0,0.0
+Atlassian Confluence Server__2035,0.4,,0.0,0.0,0.0
+Atlassian Confluence Server__2036,0.3333333333333333,,0.3333333333333333,0.0,0.0
+Atlassian Confluence Server__2037,0.5,,0.0,0.0,0.0
+Atlassian Confluence Server__2038,0.2,,0.6,0.0,0.0
+Atlassian Confluence Server__2039,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2042,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2043,0.0,,0.0,1.0,0.0
+Atlassian Confluence Server__2044,0.5,,1.0,0.0,0.0
+Atlassian Confluence Server__2050,0.5,,0.25,0.0,0.0
+Atlassian Confluence Server__2053,0.5,,1.0,0.0,0.0
+Atlassian Confluence Server__2054,0.0,,0.0,0.5,0.0
+Atlassian Confluence Server__2055,0.4,,0.6,0.0,0.0
+Atlassian Confluence Server__2056,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2057,0.0,,0.5,0.5,0.0
+Atlassian Confluence Server__2059,0.3333333333333333,,0.0,0.6666666666666666,0.0
+Atlassian Confluence Server__2061,0.0,,0.0,0.4,0.0
+Atlassian Confluence Server__2064,0.0,,1.0,1.0,0.0
+Atlassian Confluence Server__2065,0.0,,0.0,0.5,0.0
+Atlassian Confluence Server__2066,0.4,,0.0,0.0,0.0
+Atlassian Confluence Server__2068,0.0,,0.5,0.5,0.0
+Atlassian Confluence Server__2069,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2070,0.25,,0.25,0.25,0.0
+Atlassian Confluence Server__2071,0.16666666666666666,,0.5,0.16666666666666666,0.16666666666666666
+Atlassian Confluence Server__2072,0.0,,0.8,0.0,0.0
+Atlassian Confluence Server__2073,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2074,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2075,0.0,,0.5,0.0,0.0
+Atlassian Confluence Server__2078,0.0,,0.0,0.5,0.0
+Atlassian Confluence Server__2079,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2080,0.4,,0.0,0.2,0.0
+Atlassian Confluence Server__2082,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2083,0.4,,0.6,0.0,0.0
+Atlassian Confluence Server__2085,0.2,,0.4,0.0,0.0
+Atlassian Confluence Server__2086,0.6666666666666666,,0.0,0.3333333333333333,0.0
+Atlassian Confluence Server__2087,0.0,,0.5,0.5,0.0
+Atlassian Confluence Server__2088,0.14285714285714285,,0.8571428571428571,0.42857142857142855,0.0
+Atlassian Confluence Server__2089,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2090,0.0,,0.0,1.0,0.0
+Atlassian Confluence Server__2091,0.16666666666666666,,0.0,0.16666666666666666,0.0
+Atlassian Confluence Server__2092,0.25,,0.25,0.25,0.0
+Atlassian Confluence Server__2093,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2094,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2095,0.0,,0.16666666666666666,0.16666666666666666,0.0
+Atlassian Confluence Server__2096,0.0,,1.0,0.4,0.0
+Atlassian Confluence Server__2097,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2098,0.0,,0.2857142857142857,0.0,0.0
+Atlassian Confluence Server__2099,0.25,,0.0,0.25,0.0
+Atlassian Confluence Server__2100,0.0,,0.875,0.375,0.0
+Atlassian Confluence Server__2101,0.0,,0.16666666666666666,0.5,0.0
+Atlassian Confluence Server__2102,0.0,,0.3333333333333333,0.0,0.0
+Atlassian Confluence Server__2103,0.16666666666666666,,0.0,0.16666666666666666,0.0
+Atlassian Confluence Server__2104,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2105,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2106,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2108,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2110,0.25,,0.0,0.0,0.0
+Atlassian Confluence Server__2111,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2112,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2113,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2114,0.0,,0.7,0.3,0.0
+Atlassian Confluence Server__2115,0.0,,0.4,0.2,0.0
+Atlassian Confluence Server__2116,0.0,,0.3333333333333333,0.0,0.0
+Atlassian Confluence Server__2118,0.0,,0.0,1.0,0.0
+Atlassian Confluence Server__2119,0.14285714285714285,,0.7142857142857143,0.14285714285714285,0.0
+Atlassian Confluence Server__2121,0.0,,0.5,0.0,0.0
+Atlassian Confluence Server__2124,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2125,0.16666666666666666,,0.3333333333333333,0.0,0.0
+Atlassian Confluence Server__2128,0.0,,1.0,0.5,0.0
+Atlassian Confluence Server__2129,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2130,0.0,,0.2857142857142857,0.14285714285714285,0.0
+Atlassian Confluence Server__2131,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2134,0.0,,0.5,0.5,0.0
+Atlassian Confluence Server__2135,0.0,,1.0,0.3333333333333333,0.0
+Atlassian Confluence Server__2137,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2138,0.0,,0.2222222222222222,0.1111111111111111,0.0
+Atlassian Confluence Server__2139,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2142,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2145,0.45454545454545453,,0.09090909090909091,0.0,0.0
+Atlassian Confluence Server__2146,0.0,,0.5,0.0,0.0
+Atlassian Confluence Server__2147,0.0,,0.3333333333333333,0.6666666666666666,0.0
+Atlassian Confluence Server__2150,0.42857142857142855,,0.5714285714285714,0.0,0.0
+Atlassian Confluence Server__2152,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2153,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2155,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2156,0.0,,1.0,0.25,0.0
+Atlassian Confluence Server__2161,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2165,0.3333333333333333,,0.0,0.0,0.0
+Atlassian Confluence Server__2166,0.08333333333333333,,0.5,0.0,0.16666666666666666
+Atlassian Confluence Server__2168,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2170,0.0,,0.2,0.0,0.0
+Atlassian Confluence Server__2173,0.16666666666666666,,0.0,0.16666666666666666,0.0
+Atlassian Confluence Server__2174,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2175,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2176,0.6428571428571429,,0.0,0.0,0.0
+Atlassian Confluence Server__2178,0.16666666666666666,,0.8333333333333334,0.3333333333333333,0.0
+Atlassian Confluence Server__2179,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2181,0.5,,0.5,0.5,0.0
+Atlassian Confluence Server__2182,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2183,0.0,,0.6,0.2,0.0
+Atlassian Confluence Server__2184,0.25,,1.0,0.0,0.0
+Atlassian Confluence Server__2187,0.07142857142857142,,0.0,0.07142857142857142,0.0
+Atlassian Confluence Server__2188,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2190,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2192,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2194,0.0,,1.0,0.125,0.0
+Atlassian Confluence Server__2197,0.0,,1.0,0.5,0.0
+Atlassian Confluence Server__2198,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2199,0.5,,1.0,0.0,0.0
+Atlassian Confluence Server__2200,0.0,,1.0,1.0,0.0
+Atlassian Confluence Server__2203,0.0,,1.0,0.5,0.0
+Atlassian Confluence Server__2206,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2209,0.0,,1.0,1.0,0.0
+Atlassian Confluence Server__2211,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2214,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2218,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2223,0.0,,0.25,0.25,0.0
+Atlassian Confluence Server__2225,0.3333333333333333,,0.3333333333333333,0.16666666666666666,0.0
+Atlassian Confluence Server__2226,0.0,,0.25,0.0,0.0
+Atlassian Confluence Server__2227,0.25,,1.0,0.25,0.0
+Atlassian Confluence Server__2229,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2230,0.0,,0.0,0.3333333333333333,0.0
+Atlassian Confluence Server__2232,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2233,0.0,,0.3333333333333333,0.6666666666666666,0.0
+Atlassian Confluence Server__2234,0.0,,0.0,0.7142857142857143,0.0
+Atlassian Confluence Server__2236,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2237,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2238,0.0,,0.5,0.0,0.0
+Atlassian Confluence Server__2239,0.0,,0.3333333333333333,0.0,0.0
+Atlassian Confluence Server__2241,0.0,,0.3333333333333333,0.6666666666666666,0.0
+Atlassian Confluence Server__2242,0.0,,1.0,1.0,0.0
+Atlassian Confluence Server__2244,0.0,,0.3333333333333333,0.6666666666666666,0.0
+Atlassian Confluence Server__2246,0.0,,0.0,1.0,0.0
+Atlassian Confluence Server__2250,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2252,0.0,,1.0,1.0,0.0
+Atlassian Confluence Server__2253,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2257,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2259,0.5,,0.0,0.5,0.0
+Atlassian Confluence Server__2262,0.0,,0.5714285714285714,0.14285714285714285,0.0
+Atlassian Confluence Server__2264,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2265,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2267,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2268,1.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2269,0.0,,0.5,0.0,0.0
+Atlassian Confluence Server__2270,0.0,,0.5,0.5,0.0
+Atlassian Confluence Server__2271,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2272,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2274,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2275,0.0,,0.0,0.0,0.6
+Atlassian Confluence Server__2276,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2280,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2285,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2286,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2287,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2290,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2292,0.0,,0.6,0.0,0.0
+Atlassian Confluence Server__2294,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2296,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2297,0.0,,0.5,0.0,0.0
+Atlassian Confluence Server__2301,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2303,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2304,0.0,,0.5,0.0,0.0
+Atlassian Confluence Server__2305,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2308,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2309,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2310,0.4,,0.0,0.4,0.0
+Atlassian Confluence Server__2311,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2315,0.0,,0.75,0.0,0.0
+Atlassian Confluence Server__2316,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2317,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2319,0.0,,0.5,0.0,0.0
+Atlassian Confluence Server__2320,0.0,,0.6666666666666666,0.6666666666666666,0.0
+Atlassian Confluence Server__2321,0.3333333333333333,,0.6666666666666666,0.3333333333333333,0.0
+Atlassian Confluence Server__2323,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2324,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2325,0.1111111111111111,,1.0,0.0,0.0
+Atlassian Confluence Server__2327,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2328,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2330,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2331,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2333,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2336,1.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2338,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2342,0.0,,0.0,1.0,0.0
+Atlassian Confluence Server__2344,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2351,0.5,,0.25,0.0,0.0
+Atlassian Confluence Server__2352,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2353,0.0,,1.0,0.0,0.25
+Atlassian Confluence Server__2354,0.0,,0.5,0.0,0.0
+Atlassian Confluence Server__2357,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2358,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2360,0.0,,0.0,1.0,0.0
+Atlassian Confluence Server__2362,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2378,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2379,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2382,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2383,0.0,,1.0,0.5,0.0
+Atlassian Confluence Server__2386,0.0,,0.5,0.5,0.0
+Atlassian Confluence Server__2388,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2389,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2391,0.0,,1.0,0.3333333333333333,0.0
+Atlassian Confluence Server__2392,0.0,,1.0,0.5,0.0
+Atlassian Confluence Server__2393,0.0,,1.0,0.3333333333333333,0.0
+Atlassian Confluence Server__2394,0.0,,1.0,0.14285714285714285,0.0
+Atlassian Confluence Server__2395,0.0,,0.8,1.0,0.0
+Atlassian Confluence Server__2397,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2399,0.0,,0.14285714285714285,0.0,0.0
+Atlassian Confluence Server__2400,0.0,,1.0,1.0,0.0
+Atlassian Confluence Server__2401,0.25,,1.0,0.0,0.0
+Atlassian Confluence Server__2402,0.14285714285714285,,1.0,0.0,0.0
+Atlassian Confluence Server__2403,0.2,,1.0,0.0,0.2
+Atlassian Confluence Server__2404,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2405,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2406,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2407,0.16666666666666666,,1.0,0.0,0.0
+Atlassian Confluence Server__2408,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2411,0.0,,0.6,0.0,0.0
+Atlassian Confluence Server__2412,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2414,0.2,,1.0,0.0,0.0
+Atlassian Confluence Server__2415,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2418,0.0,,0.5,0.0,0.0
+Atlassian Confluence Server__2423,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2425,0.0,,1.0,0.5,0.0
+Atlassian Confluence Server__2427,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2429,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2431,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2440,0.0,,0.5,0.0,0.0
+Atlassian Confluence Server__2442,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2453,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2457,0.0,,0.6666666666666666,0.0,0.0
+Atlassian Confluence Server__2462,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2471,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2473,1.0,,1.0,0.5,0.0
+Atlassian Confluence Server__2474,0.1111111111111111,,1.0,0.0,0.0
+Atlassian Confluence Server__2477,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2482,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2483,0.46153846153846156,,0.0,0.0,0.0
+Atlassian Confluence Server__2489,0.5555555555555556,,0.0,0.0,0.0
+Atlassian Confluence Server__2495,1.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2498,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2508,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2509,1.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2514,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2516,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2517,1.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2519,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2520,0.0,,1.0,0.0,0.0
+Atlassian Confluence Server__2522,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2523,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2525,0.0,,0.0,0.0,0.0
+Atlassian Confluence Server__2526,0.0,,1.0,0.0,0.0
+Atlassian Crowd__1127,0.0,,0.0,0.0,0.0
+Atlassian Crowd__1146,0.0,,1.0,0.0,0.0
+Atlassian Crowd__1150,0.0,,0.75,0.0,0.0
+Atlassian Crowd__1151,0.0,,1.0,0.0,0.0
+Atlassian Crowd__1152,0.0,,1.0,0.0,0.0
+Atlassian Crowd__1153,0.0,,1.0,0.16666666666666666,0.0
+Atlassian Crowd__1154,0.0,,1.0,0.0,0.0
+Atlassian Crowd__1155,0.0,,0.0,0.0,0.0
+Atlassian Crowd__1156,0.0,,1.0,0.0,0.0
+Atlassian Crowd__1157,0.0,,1.0,0.0,0.0
+Atlassian Crowd__1158,0.5,,0.75,0.25,0.0
+Atlassian Crowd__1159,0.0,,0.2,0.0,0.0
+Atlassian Crowd__1160,0.0,,0.25,0.25,0.0
+Atlassian Crowd__1161,0.0,,1.0,0.2,0.0
+Atlassian Crowd__1162,0.3333333333333333,,0.6666666666666666,0.0,0.0
+Atlassian Crowd__1163,0.2,,1.0,0.0,0.0
+Atlassian Crowd__1164,0.375,,1.0,0.0,0.0
+Atlassian Crowd__1165,0.0,,0.5,0.0,0.0
+Atlassian Crowd__1166,0.0,,1.0,0.0,0.0
+Atlassian FishEye__1169,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1170,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1171,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1173,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1174,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1175,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1176,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1179,0.16666666666666666,,0.0,0.0,0.0
+Atlassian FishEye__1180,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1182,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1183,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1184,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1186,0.3333333333333333,,0.0,0.0,0.0
+Atlassian FishEye__1190,0.5,,0.0,0.0,0.0
+Atlassian FishEye__1194,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1195,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1197,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1198,0.0,,0.0,0.5,0.0
+Atlassian FishEye__1200,0.0,,0.0,0.3333333333333333,0.0
+Atlassian FishEye__1201,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1204,0.0,,0.0,0.5,0.0
+Atlassian FishEye__1206,0.0,,0.0,1.0,0.0
+Atlassian FishEye__1207,0.0,,0.0,1.0,0.0
+Atlassian FishEye__1209,1.0,,0.0,0.0,0.0
+Atlassian FishEye__1211,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1212,0.0,,0.0,0.16666666666666666,0.0
+Atlassian FishEye__1215,0.0,,0.0,0.0,1.0
+Atlassian FishEye__1216,0.3333333333333333,,0.0,0.0,0.0
+Atlassian FishEye__1217,0.0,,0.0,0.0,0.4
+Atlassian FishEye__1218,0.0,,0.0,0.08333333333333333,0.0
+Atlassian FishEye__1219,0.0,,0.0,0.5,0.0
+Atlassian FishEye__1220,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1223,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1224,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1226,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1227,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1228,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1230,0.0,,0.0,1.0,0.0
+Atlassian FishEye__1231,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1232,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1233,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1234,0.5,,0.0,0.0,0.0
+Atlassian FishEye__1237,0.5,,0.0,0.0,0.0
+Atlassian FishEye__1239,0.0,,0.0,0.0,0.0
+Atlassian FishEye__1240,1.0,,0.0,0.0,0.0
+Atlassian FishEye__1241,1.0,,0.0,0.0,0.0
+Atlassian FishEye__1243,1.0,,0.0,0.0,0.0
+Atlassian FishEye__1244,1.0,,0.0,0.0,0.0
+Atlassian FishEye__1245,1.0,,0.0,0.0,0.0
+Atlassian FishEye__1246,1.0,,0.0,0.0,0.0
+Atlassian FishEye__1247,1.0,,0.0,0.0,0.0
+Atlassian FishEye__1248,1.0,,0.0,0.5,0.0
+Atlassian FishEye__1249,1.0,,0.0,0.0,0.0
+Atlassian FishEye__1252,1.0,,0.0,0.0,0.0
+Atlassian FishEye__1255,1.0,,0.0,0.0,0.0
+Atlassian FishEye__1259,1.0,,0.0,0.25,0.0
+Atlassian FishEye__1260,1.0,,0.0,0.0,0.0
+Atlassian FishEye__1261,1.0,,0.0,0.0,0.0
+Atlassian FishEye__1262,1.0,,0.0,0.0,0.0
+Atlassian FishEye__1263,1.0,,0.0,0.0,0.0
+Atlassian FishEye__1265,1.0,,0.0,0.0,0.0
+Atlassian FishEye__1266,1.0,,0.0,0.0,0.0
+Atlassian FishEye__1274,1.0,,0.0,0.0,0.0
+Atlassian Jira Server__1422,0.0,,1.0,0.0,0.0
+Atlassian Jira Server__1425,0.0,,1.0,0.0,0.0
+Atlassian Jira Server__1426,0.0,,0.9090909090909091,0.0,0.0
+Atlassian Jira Server__1427,0.0,,0.5714285714285714,0.0,0.0
+Atlassian Jira Server__1428,0.0,,1.0,0.0,0.0
+Atlassian Jira Server__1429,0.0,,1.0,0.0,0.17647058823529413
+Atlassian Jira Server__1430,0.0,,0.6923076923076923,0.0,0.0
+Atlassian Jira Server__1432,0.0,,0.9090909090909091,0.0,0.09090909090909091
+Atlassian Jira Server__1433,0.0,,0.8,0.0,0.2
+Atlassian Jira Server__1434,0.0,,1.0,0.0,0.0
+Atlassian Jira Server__1436,0.0,,1.0,0.0,0.3
+Atlassian Jira Server__1437,0.0,,0.875,0.0,0.0
+Atlassian Jira Server__1448,0.0,,0.5,0.0,0.0
+Atlassian Jira Server__1452,0.0,,0.8571428571428571,0.0,0.14285714285714285
+Atlassian Jira Server__1453,0.0,,0.9,0.0,0.1
+Atlassian Jira Server__1454,0.0,,0.9,0.0,0.3
+Atlassian Jira Server__1455,0.0,,1.0,0.0,0.125
+Atlassian Jira Server__1456,0.0,,1.0,0.0,0.0
+Atlassian Jira Server__1457,0.0,,0.6,0.0,0.0
+Atlassian Jira Server__1458,0.0,,0.3333333333333333,0.0,0.08333333333333333
+Atlassian Jira Server__1459,0.0,,0.6666666666666666,0.0,0.0
+Atlassian Jira Server__1461,0.0,,0.6875,0.0,0.0
+Atlassian Jira Server__1463,0.0,,0.6666666666666666,0.0,0.1111111111111111
+Atlassian Jira Server__1465,0.125,,0.75,0.0,0.0
+Atlassian Jira Server__1466,0.0,,1.0,0.0,0.0
+Atlassian Jira Server__1467,0.25,,0.0,0.0,0.0
+Atlassian Jira Server__1468,0.0,,0.0,0.0,0.0
+Atlassian Jira Server__1469,0.0,,0.0,0.0,0.0
+Atlassian Software Cloud__1278,0.0,,1.0,0.0,0.0
+Atlassian Software Cloud__1279,0.0,,1.0,0.0,0.0
+Atlassian Software Cloud__1280,0.0,,1.0,0.0,1.0
+Atlassian Software Cloud__1284,0.0,,0.0,0.0,0.0
+Atlassian Software Cloud__1285,0.0,,0.0,0.0,0.0
+Atlassian Software Cloud__1286,0.0,,1.0,0.0,0.0
+Atlassian Software Cloud__1288,0.0,,0.0,0.0,0.0
+Atlassian Software Cloud__1290,0.0,,1.0,0.0,1.0
+Atlassian Software Cloud__1291,0.0,,0.0,0.0,1.0
+Atlassian Software Cloud__1294,0.0,,0.0,0.0,1.0
+Atlassian Software Cloud__1296,0.0,,1.0,0.0,0.3333333333333333
+Atlassian Software Cloud__1297,0.5,,1.0,0.0,0.0
+Atlassian Software Cloud__1298,0.5,,1.0,0.0,0.0
+Atlassian Software Cloud__1300,0.0,,1.0,0.0,0.0
+Atlassian Software Cloud__1301,0.0,,1.0,0.0,0.0
+Atlassian Software Cloud__1302,0.0,,1.0,0.0,0.0
+Atlassian Software Cloud__1303,0.0,,1.0,0.0,0.0
+Atlassian Software Cloud__1304,0.0,,1.0,0.0,0.0
+Atlassian Software Cloud__1305,0.0,,0.0,1.0,0.0
+Atlassian Software Cloud__1310,0.0,,0.8,0.0,0.0
+Atlassian Software Cloud__1312,0.0,,1.0,0.041666666666666664,0.0
+Atlassian Software Cloud__1314,0.0,,1.0,0.0,0.0
+Atlassian Software Cloud__1315,0.0,,0.0,0.0,0.0
+Atlassian Software Cloud__1324,0.0,,0.8181818181818182,0.0,0.0
+Atlassian Software Cloud__1325,0.0,,0.4166666666666667,0.0,0.0
+Atlassian Software Cloud__1326,0.0,,0.5862068965517241,0.10344827586206896,0.0
+Atlassian Software Cloud__1327,0.0,,0.3076923076923077,0.0,0.0
+Atlassian Software Cloud__1329,0.0,,1.0,0.0,0.0
+Atlassian Software Cloud__1330,0.0,,0.5333333333333333,0.0,0.0
+Atlassian Software Cloud__1331,0.0,,0.6923076923076923,0.0,0.0
+Atlassian Software Cloud__1332,0.0,,0.0,0.0,0.0
+Atlassian Software Cloud__1333,0.0,,0.9285714285714286,0.0,0.0
+Atlassian Software Cloud__1334,0.0,,0.4375,0.0,0.0
+Atlassian Software Cloud__1335,0.0,,0.0,0.0,0.0
+Atlassian Software Cloud__1336,0.0,,0.0,0.0,0.0
+Atlassian Software Cloud__1337,0.0,,0.0,0.0,0.0
+Atlassian Software Cloud__1338,0.0,,0.0,0.0,0.0
+Atlassian Software Cloud__1340,0.0,,0.0,0.0,0.0
+Atlassian Software Cloud__1348,0.0,,0.0,0.1,0.0
+Atlassian Software Cloud__1349,0.0,,0.0,0.1,0.0
+Atlassian Software Cloud__1350,0.0,,0.0,0.1111111111111111,0.0
+Command-Line Interface__715,1.0,,0.0,0.0,0.0
+Command-Line Interface__725,0.0,,0.0,0.0,0.0
+Command-Line Interface__728,0.0,,0.0,0.0,0.0
+Command-Line Interface__737,0.0,,0.0,0.043478260869565216,0.0
+Command-Line Interface__746,0.0,,0.0,0.0,0.0
+Command-Line Interface__747,0.3333333333333333,,0.0,0.0,0.0
+Command-Line Interface__748,0.25,,0.25,0.0,0.0
+Command-Line Interface__749,1.0,,0.0,0.0,0.0
+Command-Line Interface__751,0.25,,0.75,0.0,0.0
+Command-Line Interface__754,0.3333333333333333,,0.3333333333333333,0.0,0.0
+Command-Line Interface__755,0.5,,0.0,0.5,0.0
+Command-Line Interface__756,1.0,,1.0,1.0,0.0
+Command-Line Interface__757,0.16666666666666666,,0.0,0.16666666666666666,0.0
+Command-Line Interface__758,0.0,,0.0,0.0,0.0
+Command-Line Interface__759,0.3333333333333333,,0.6666666666666666,0.3333333333333333,0.0
+Command-Line Interface__761,0.0,,0.0,0.4,0.0
+Command-Line Interface__762,0.0,,0.5,0.0,0.0
+Command-Line Interface__763,0.4,,0.6,0.4,0.0
+Command-Line Interface__764,0.36363636363636365,,0.0,0.18181818181818182,0.0
+Command-Line Interface__765,0.5,,0.0,0.0,0.0
+Command-Line Interface__766,0.25,,0.0,0.5,0.0
+Command-Line Interface__767,1.0,,0.0,0.6666666666666666,0.0
+Command-Line Interface__768,0.2,,0.2,0.4,0.0
+Command-Line Interface__769,1.0,,0.0,0.3333333333333333,0.0
+Command-Line Interface__770,0.3333333333333333,,0.0,0.0,0.0
+Command-Line Interface__771,1.0,,0.0,1.0,0.0
+Command-Line Interface__772,0.3333333333333333,,0.6666666666666666,0.0,0.0
+Command-Line Interface__773,1.0,,1.0,1.0,0.0
+Command-Line Interface__775,0.14285714285714285,,0.0,0.0,0.0
+Command-Line Interface__776,0.0,,0.0,0.2,0.0
+Command-Line Interface__777,1.0,,1.0,0.0,0.0
+Command-Line Interface__778,0.6428571428571429,,0.42857142857142855,0.07142857142857142,0.0
+Command-Line Interface__779,0.875,,0.75,0.0,0.0
+Command-Line Interface__780,1.0,,0.14285714285714285,0.0,0.0
+Command-Line Interface__781,1.0,,0.75,0.5,0.0
+Command-Line Interface__782,0.75,,0.0,0.5,0.0
+Command-Line Interface__783,0.0,,0.0,0.0,0.0
+Command-Line Interface__784,0.0,,0.0,0.0,1.0
+Command-Line Interface__785,0.0,,0.0,0.0,0.0
+Command-Line Interface__786,0.0,,0.0,0.4,0.0
+Command-Line Interface__788,0.0,,0.5,0.0,0.0
+Command-Line Interface__791,0.8571428571428571,,0.0,0.2857142857142857,0.0
+Command-Line Interface__792,0.8,,0.9,0.5,0.0
+Command-Line Interface__793,0.6666666666666666,,0.3333333333333333,0.3333333333333333,0.0
+Command-Line Interface__795,0.75,,0.0,1.0,0.0
+Hyperledger Blockchain Explorer__2631,0.0,,0.25,0.125,0.0
+Hyperledger Blockchain Explorer__2633,0.0,,0.4,0.0,0.0
+Hyperledger Blockchain Explorer__2634,0.0,,0.6666666666666666,0.0,0.0
+Hyperledger Blockchain Explorer__2635,0.0,,0.875,0.0,0.0
+Hyperledger Blockchain Explorer__2636,0.0,,0.8333333333333334,0.0,0.6666666666666666
+Hyperledger Blockchain Explorer__2637,0.0,,0.0,0.0,0.0
+Hyperledger Blockchain Explorer__2638,0.0,,0.0,0.0,0.0
+Hyperledger Blockchain Explorer__2639,0.0,,1.0,0.0,0.0
+Hyperledger Blockchain Explorer__2640,0.0,,0.6666666666666666,0.0,0.0
+Hyperledger Blockchain Explorer__2641,0.0,,0.6666666666666666,0.0,0.0
+Hyperledger Blockchain Explorer__2642,0.0,,0.6,0.0,0.0
+Hyperledger Blockchain Explorer__2643,0.0,,0.9230769230769231,0.0,0.0
+Hyperledger Blockchain Explorer__2644,0.0,,0.38461538461538464,0.07692307692307693,0.0
+Hyperledger Blockchain Explorer__2645,0.0,,0.0,0.0,1.0
+Hyperledger Blockchain Explorer__2646,0.0,,0.8571428571428571,0.0,0.0
+Hyperledger Blockchain Explorer__2647,0.0,,0.6,0.0,0.0
+Hyperledger Blockchain Explorer__2648,0.0,,0.8823529411764706,0.23529411764705882,0.0
+Hyperledger Blockchain Explorer__2649,0.0,,0.5,0.0,0.0
+Hyperledger Blockchain Explorer__2650,0.0,,0.5555555555555556,0.0,0.0
+Hyperledger Blockchain Explorer__2651,0.0,,0.0,0.0,0.0
+Hyperledger Blockchain Explorer__2654,0.0,,0.5,0.0,0.0
+Hyperledger Blockchain Explorer__2655,0.0,,0.0,0.0,0.0
+Hyperledger Blockchain Explorer__2656,0.0,,0.0,0.0,0.0
+Hyperledger Blockchain Explorer__2657,0.0,,0.0,0.0,0.0
+Hyperledger Blockchain Explorer__2658,0.0,,0.0,0.0,0.0
+Hyperledger Blockchain Explorer__2659,0.0,,0.0,0.0,0.0
+Hyperledger Blockchain Explorer__2660,0.0,,0.5,0.16666666666666666,0.0
+Hyperledger Blockchain Explorer__2662,0.0,,1.0,0.1111111111111111,0.0
+Hyperledger Blockchain Explorer__2663,0.0,,0.6666666666666666,0.09523809523809523,0.0
+Hyperledger Blockchain Explorer__2665,0.0,,1.0,0.04,0.0
+Hyperledger Blockchain Explorer__2666,0.0,,1.0,0.0625,0.0
+Hyperledger Blockchain Explorer__2667,0.0,,0.95,0.05,0.0
+Hyperledger Blockchain Explorer__2669,0.0,,1.0,0.0,0.0
+Hyperledger Blockchain Explorer__2670,0.0,,0.46153846153846156,0.0,0.0
+Hyperledger Blockchain Explorer__2671,0.0,,0.5714285714285714,0.0,0.0
+Hyperledger Blockchain Explorer__2672,0.0,,0.7,0.0,0.0
+Hyperledger Blockchain Explorer__2673,0.0,,0.8,0.0,0.0
+Hyperledger Blockchain Explorer__2674,0.0,,0.9166666666666666,0.08333333333333333,0.0
+Hyperledger Blockchain Explorer__2675,0.0,,0.4375,0.0,0.0
+Hyperledger Fabric__2759,1.0,,0.5,0.16666666666666666,0.0
+Hyperledger Fabric__2762,0.75,,0.75,0.625,0.25
+Hyperledger Fabric__2763,1.0,,0.4375,0.0625,0.0
+Hyperledger Fabric__2765,0.5714285714285714,,0.0,0.0,0.0
+Hyperledger Fabric__2769,0.5714285714285714,,0.42857142857142855,0.0,0.0
+Hyperledger Fabric__2774,1.0,,1.0,0.0,0.0
+Hyperledger Fabric__2775,0.0,,1.0,0.0,0.0
+Hyperledger Fabric__2776,0.0,,0.07142857142857142,0.0,0.0
+Hyperledger Fabric__2777,0.6153846153846154,,0.34615384615384615,0.038461538461538464,0.0
+Hyperledger Fabric__2778,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2781,0.0,,0.2,0.0,0.0
+Hyperledger Fabric__2782,0.0,,0.8333333333333334,0.0,0.0
+Hyperledger Fabric__2785,0.08333333333333333,,0.0,0.0,0.0
+Hyperledger Fabric__2787,0.07142857142857142,,0.0,0.0,0.0
+Hyperledger Fabric__2788,0.1111111111111111,,0.2222222222222222,0.0,0.0
+Hyperledger Fabric__2789,1.0,,0.0,0.0,0.0
+Hyperledger Fabric__2790,0.0,,1.0,0.0,0.0
+Hyperledger Fabric__2791,0.12,,1.0,0.0,0.0
+Hyperledger Fabric__2794,0.0,,1.0,0.0,0.0
+Hyperledger Fabric__2795,0.21739130434782608,,1.0,0.0,0.0
+Hyperledger Fabric__2801,0.2,,0.75,0.0,0.0
+Hyperledger Fabric__2802,0.1,,0.0,0.0,0.0
+Hyperledger Fabric__2807,0.0,,0.5294117647058824,0.0,0.0
+Hyperledger Fabric__2820,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2822,0.0625,,0.9375,0.0,0.0
+Hyperledger Fabric__2824,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2826,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2827,0.5,,0.0,0.0,0.0
+Hyperledger Fabric__2829,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2832,0.0,,1.0,0.0,0.0
+Hyperledger Fabric__2835,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2836,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2839,0.14285714285714285,,0.0,0.0,0.0
+Hyperledger Fabric__2840,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2844,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2846,0.0,,1.0,0.0,0.0
+Hyperledger Fabric__2847,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2848,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2849,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2850,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2851,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2852,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2854,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2855,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2856,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2857,0.0,,0.14285714285714285,0.0,0.0
+Hyperledger Fabric__2858,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2859,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2860,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2862,1.0,,0.0,0.0,0.0
+Hyperledger Fabric__2863,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2864,0.0,,0.25,0.0,0.0
+Hyperledger Fabric__2867,0.0,,0.3333333333333333,0.16666666666666666,0.0
+Hyperledger Fabric__2870,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2871,0.0,,0.25,0.0,0.0
+Hyperledger Fabric__2872,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2873,0.0,,1.0,0.0,0.0
+Hyperledger Fabric__2877,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2879,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2880,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2881,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2883,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2885,0.0,,0.4,0.0,0.0
+Hyperledger Fabric__2887,0.05263157894736842,,0.8947368421052632,0.10526315789473684,0.0
+Hyperledger Fabric__2888,0.0,,0.0,0.0,0.0
+Hyperledger Fabric__2889,0.0,,0.8,0.0,0.0
+Hyperledger Indy Node__2528,0.42857142857142855,,0.7142857142857143,0.0,0.0
+Hyperledger Indy Node__2530,0.0,,0.8,0.0,0.0
+Hyperledger Indy Node__2531,0.0,,0.3333333333333333,0.0,0.0
+Hyperledger Indy Node__2532,0.3333333333333333,,0.5,0.0,0.0
+Hyperledger Indy Node__2677,0.4,,0.4,0.0,0.0
+Hyperledger Indy Node__2678,1.0,,0.3333333333333333,0.0,0.0
+Hyperledger Indy Node__2679,1.0,,0.2222222222222222,0.0,0.0
+Hyperledger Indy Node__2680,1.0,,0.875,0.0,0.0
+Hyperledger Indy Node__2682,0.8333333333333334,,0.5,0.0,0.0
+Hyperledger Indy Node__2683,1.0,,0.5714285714285714,0.14285714285714285,0.0
+Hyperledger Indy Node__2684,0.8,,0.6,0.0,0.0
+Hyperledger Indy Node__2685,1.0,,1.0,0.0,0.0
+Hyperledger Indy Node__2686,1.0,,0.8,0.2,0.0
+Hyperledger Indy Node__2687,1.0,,0.0,0.0,0.0
+Hyperledger Indy Node__2688,0.8888888888888888,,1.0,0.0,0.0
+Hyperledger Indy Node__2689,1.0,,1.0,0.0,0.0
+Hyperledger Indy Node__2690,0.875,,0.5,0.0,0.0
+Hyperledger Indy Node__2691,1.0,,0.0,0.0,0.0
+Hyperledger Indy Node__2692,1.0,,0.5,0.0,0.0
+Hyperledger Indy Node__2693,1.0,,0.75,0.0,0.0
+Hyperledger Indy Node__2694,0.8666666666666667,,0.8,0.0,0.0
+Hyperledger Indy Node__2695,1.0,,0.0,0.0,0.0
+Hyperledger Indy Node__2696,1.0,,1.0,0.0,0.0
+Hyperledger Indy Node__2697,1.0,,0.8333333333333334,0.0,0.0
+Hyperledger Indy Node__2698,0.875,,0.625,0.0,0.0
+Hyperledger Indy Node__2699,0.8571428571428571,,0.42857142857142855,0.0,0.0
+Hyperledger Indy Node__2700,0.8,,0.6,0.0,0.0
+Hyperledger Indy Node__2701,0.7142857142857143,,0.42857142857142855,0.0,0.0
+Hyperledger Indy Node__2702,0.9090909090909091,,0.6363636363636364,0.0,0.0
+Hyperledger Indy Node__2703,0.9,,0.8,0.2,0.0
+Hyperledger Indy Node__2704,0.9090909090909091,,1.0,0.0,0.0
+Hyperledger Indy Node__2705,0.7,,0.65,0.2,0.0
+Hyperledger Indy Node__2706,0.25,,0.6,0.05,0.0
+Hyperledger Indy Node__2707,0.4444444444444444,,0.8888888888888888,0.16666666666666666,0.1111111111111111
+Hyperledger Indy Node__2708,0.5384615384615384,,1.0,0.0,0.0
+Hyperledger Indy Node__2709,0.5,,1.0,0.5,0.0
+Hyperledger Indy Node__2710,0.6923076923076923,,0.9230769230769231,0.07692307692307693,0.0
+Hyperledger Indy Node__2711,0.75,,0.3125,0.25,0.0
+Hyperledger Indy Node__2712,0.5555555555555556,,0.5555555555555556,0.2222222222222222,0.0
+Hyperledger Indy Node__2713,1.0,,0.6,0.2,0.05
+Hyperledger Indy Node__2714,0.6666666666666666,,0.6666666666666666,0.0,0.0
+Hyperledger Indy Node__2715,0.875,,0.4166666666666667,0.0,0.0
+Hyperledger Indy Node__2716,0.8461538461538461,,0.15384615384615385,0.0,0.0
+Hyperledger Indy Node__2717,0.875,,0.375,0.0,0.0
+Hyperledger Indy Node__2718,0.8333333333333334,,0.6666666666666666,0.0,0.0
+Hyperledger Indy Node__2719,0.6111111111111112,,0.2222222222222222,0.05555555555555555,0.0
+Hyperledger Indy Node__2720,0.0,,0.4,0.0,0.0
+Hyperledger Indy Node__2721,0.0,,0.7692307692307693,0.15384615384615385,0.0
+Hyperledger Indy Node__2723,0.0,,0.5,0.08333333333333333,0.0
+Hyperledger Indy Node__2724,0.0,,0.5882352941176471,0.0,0.0
+Hyperledger Indy Node__2725,0.0,,0.5757575757575758,0.06060606060606061,0.0
+Hyperledger Indy Node__2726,0.0,,0.5357142857142857,0.0,0.0
+Hyperledger Indy Node__2727,0.0,,0.4166666666666667,0.08333333333333333,0.0
+Hyperledger Indy Node__2728,0.0,,0.6666666666666666,0.06060606060606061,0.0
+Hyperledger Indy Node__2729,0.0,,0.631578947368421,0.0,0.0
+Hyperledger Indy Node__2730,0.0,,0.38461538461538464,0.07692307692307693,0.0
+Hyperledger Indy Node__2731,0.0,,0.4,0.0,0.0
+Hyperledger Indy Node__2732,0.0,,0.5714285714285714,0.07142857142857142,0.0
+Hyperledger Indy Node__2733,0.0,,0.6,0.0,0.0
+Hyperledger Indy Node__2734,0.0,,1.0,0.16666666666666666,0.0
+Hyperledger Indy Node__2735,0.0,,1.0,0.03225806451612903,0.0
+Hyperledger Indy Node__2736,0.0,,0.3888888888888889,0.0,0.0
+Hyperledger Indy Node__2737,0.0,,0.0,0.0,0.68
+Hyperledger Indy Node__2738,0.0,,0.7692307692307693,0.0,0.0
+Hyperledger Indy Node__2739,0.0,,0.23529411764705882,0.0392156862745098,0.0
+Hyperledger Indy Node__2740,0.0,,0.375,0.0,0.0
+Hyperledger Indy Node__2741,0.0,,0.9,0.0,0.0
+Hyperledger Indy Node__2742,0.05555555555555555,,0.7222222222222222,0.05555555555555555,0.0
+Hyperledger Indy Node__2743,0.038461538461538464,,0.3076923076923077,0.0,0.0
+Hyperledger Indy Node__2744,0.05263157894736842,,0.5526315789473685,0.02631578947368421,0.0
+Hyperledger Indy Node__2745,0.06,,0.38,0.02,0.0
+Hyperledger Indy Node__2746,0.10869565217391304,,0.9565217391304348,0.0,0.0
+Hyperledger Indy SDK__2556,0.06666666666666667,,0.26666666666666666,0.06666666666666667,0.0
+Hyperledger Indy SDK__2557,0.07692307692307693,,0.7692307692307693,0.15384615384615385,0.0
+Hyperledger Indy SDK__2558,0.08333333333333333,,0.16666666666666666,0.0,0.0
+Hyperledger Indy SDK__2559,0.0,,0.5,0.0,0.0
+Hyperledger Indy SDK__2561,0.09090909090909091,,0.2727272727272727,0.0,0.0
+Hyperledger Indy SDK__2562,0.16666666666666666,,0.8333333333333334,0.0,0.0
+Hyperledger Indy SDK__2563,0.2857142857142857,,0.2857142857142857,0.0,0.0
+Hyperledger Indy SDK__2564,0.2,,1.0,0.0,0.0
+Hyperledger Indy SDK__2565,1.0,,0.2,0.0,0.0
+Hyperledger Indy SDK__2567,1.0,,0.4,0.0,0.0
+Hyperledger Indy SDK__2568,0.5,,0.0,0.0,0.0
+Hyperledger Indy SDK__2569,0.25,,0.5,0.0,0.0
+Hyperledger Indy SDK__2570,0.0,,0.0,0.0,0.0
+Hyperledger Indy SDK__2571,0.0,,0.8888888888888888,0.0,0.0
+Hyperledger Indy SDK__2572,0.058823529411764705,,0.29411764705882354,0.0,0.0
+Hyperledger Indy SDK__2573,0.5555555555555556,,0.0,0.0,0.0
+Hyperledger Indy SDK__2574,0.5,,0.5,0.0,0.0
+Hyperledger Indy SDK__2575,0.16666666666666666,,0.0,0.0,0.0
+Hyperledger Indy SDK__2577,0.8571428571428571,,0.2857142857142857,0.0,0.0
+Hyperledger Indy SDK__2578,1.0,,0.0,0.25,0.0
+Hyperledger Indy SDK__2579,1.0,,1.0,0.0,0.0
+Hyperledger Indy SDK__2580,0.5,,1.0,0.0,0.0
+Hyperledger Indy SDK__2581,0.0,,0.3333333333333333,0.0,0.0
+Hyperledger Indy SDK__2582,0.125,,0.875,0.0,0.0
+Hyperledger Indy SDK__2583,0.14285714285714285,,0.8571428571428571,0.0,0.0
+Hyperledger Indy SDK__2584,0.2857142857142857,,0.5714285714285714,0.0,0.0
+Hyperledger Indy SDK__2585,0.42857142857142855,,0.42857142857142855,0.0,0.0
+Hyperledger Indy SDK__2586,0.9090909090909091,,0.36363636363636365,0.0,0.0
+Hyperledger Indy SDK__2587,0.2857142857142857,,1.0,0.0,0.0
+Hyperledger Indy SDK__2588,0.2,,0.8666666666666667,0.0,0.0
+Hyperledger Indy SDK__2589,0.3333333333333333,,0.3333333333333333,0.0,0.0
+Hyperledger Indy SDK__2590,0.0,,0.6,0.06666666666666667,0.0
+Hyperledger Indy SDK__2591,0.0,,0.13333333333333333,0.0,0.0
+Hyperledger Indy SDK__2592,0.0,,1.0,0.0,0.0
+Hyperledger Indy SDK__2593,0.0,,0.875,0.0,0.0
+Hyperledger Indy SDK__2594,0.09090909090909091,,0.3333333333333333,0.0,0.0
+Hyperledger Indy SDK__2596,0.0,,0.75,0.0,0.0
+Hyperledger Indy SDK__2597,0.8461538461538461,,1.0,0.23076923076923078,0.0
+Hyperledger Indy SDK__2598,1.0,,0.2,0.2,0.0
+Hyperledger Indy SDK__2599,0.5714285714285714,,0.2857142857142857,0.0,0.0
+Hyperledger Indy SDK__2600,0.2857142857142857,,0.03571428571428571,0.0,0.0
+Hyperledger Indy SDK__2601,0.2,,0.8,0.0,0.0
+Hyperledger Indy SDK__2602,0.0,,1.0,0.0,0.0
+Hyperledger Indy SDK__2603,0.5,,0.14285714285714285,0.0,0.0
+Hyperledger Indy SDK__2604,0.0,,0.8620689655172413,0.0,0.0
+Hyperledger Indy SDK__2605,0.0,,0.0,0.0,0.0
+Hyperledger Indy SDK__2606,0.0,,0.25,0.0,0.0
+Hyperledger Indy SDK__2607,0.0,,0.0,0.0,0.0
+Hyperledger Indy SDK__2608,0.0,,0.0,0.0,0.0
+Hyperledger Indy SDK__2609,0.0,,1.0,0.0,0.0
+Hyperledger Indy SDK__2610,0.0,,0.3333333333333333,0.0,0.0
+Hyperledger Indy SDK__2611,0.0,,0.043478260869565216,0.043478260869565216,0.0
+Hyperledger Indy SDK__2612,0.0,,0.08571428571428572,0.0,0.0
+Hyperledger Indy SDK__2613,0.0,,0.375,0.075,0.0
+Hyperledger Indy SDK__2614,0.0,,0.875,0.041666666666666664,0.0
+Hyperledger Indy SDK__2615,0.0,,0.13333333333333333,0.03333333333333333,0.0
+Hyperledger Indy SDK__2616,0.0,,0.35294117647058826,0.0,0.0
+Hyperledger Indy SDK__2617,0.0,,0.5294117647058824,0.0,0.0
+Hyperledger Indy SDK__2618,0.0,,0.84,0.0,0.0
+Hyperledger Indy SDK__2619,0.0,,1.0,0.0,0.0
+Hyperledger Indy SDK__2620,0.0,,0.0,0.0,0.0
+Hyperledger Indy SDK__2621,0.0,,0.2,0.0,0.0
+Hyperledger Indy SDK__2622,0.0,,0.75,0.75,0.0
+Hyperledger Indy SDK__2623,0.0,,0.9166666666666666,0.0,0.0
+Hyperledger Indy SDK__2624,0.0,,0.0,0.0,0.0
+Hyperledger Indy SDK__2626,0.0,,0.8571428571428571,0.0,0.0
+Hyperledger Indy SDK__2627,0.0,,0.5,0.0,0.0
+Hyperledger Indy SDK__2628,0.0,,0.8,0.08,0.0
+Lsstcorp Data management__2895,0.0,,0.5833333333333334,0.0,0.0
+Lsstcorp Data management__2897,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2898,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2899,0.0,,0.06896551724137931,0.0,0.0
+Lsstcorp Data management__2901,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2902,0.0,,0.4166666666666667,0.0,0.0
+Lsstcorp Data management__2903,0.0,,0.06666666666666667,0.0,0.0
+Lsstcorp Data management__2905,0.0,,0.2,0.0,0.0
+Lsstcorp Data management__2906,0.0,,0.08928571428571429,0.0,0.0
+Lsstcorp Data management__2907,0.0,,0.022727272727272728,0.0,0.0
+Lsstcorp Data management__2909,0.0,,0.2,0.0,0.0
+Lsstcorp Data management__2910,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2911,0.0,,0.038461538461538464,0.0,0.0
+Lsstcorp Data management__2913,0.0,,0.10416666666666667,0.0,0.0
+Lsstcorp Data management__2915,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2916,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2917,0.0,,0.4117647058823529,0.0,0.0
+Lsstcorp Data management__2918,0.0,,0.045454545454545456,0.0,0.0
+Lsstcorp Data management__2920,0.0,,0.030303030303030304,0.0,0.06060606060606061
+Lsstcorp Data management__2921,0.0,,0.2,0.0,0.0
+Lsstcorp Data management__2922,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2923,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2924,0.0,,0.07692307692307693,0.0,0.0
+Lsstcorp Data management__2925,0.0,,0.07692307692307693,0.0,0.0
+Lsstcorp Data management__2926,0.0,,0.07142857142857142,0.0,0.0
+Lsstcorp Data management__2927,0.0,,0.1875,0.0,0.0
+Lsstcorp Data management__2928,0.0,,0.26666666666666666,0.0,0.0
+Lsstcorp Data management__2929,0.0,,0.25,0.0,0.0
+Lsstcorp Data management__2930,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2932,0.0,,0.02564102564102564,0.0,0.0
+Lsstcorp Data management__2934,0.0,,0.075,0.0,0.0
+Lsstcorp Data management__2935,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2936,0.0,,0.06451612903225806,0.0,0.0
+Lsstcorp Data management__2937,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2939,0.0,,0.15151515151515152,0.0,0.0
+Lsstcorp Data management__2941,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2943,0.0,,0.07692307692307693,0.0,0.0
+Lsstcorp Data management__2944,0.0,,0.10638297872340426,0.0,0.0
+Lsstcorp Data management__2947,0.0,,0.08771929824561403,0.0,0.0
+Lsstcorp Data management__2950,0.0,,0.022727272727272728,0.0,0.0
+Lsstcorp Data management__2952,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2954,0.0,,0.16666666666666666,0.0,0.0
+Lsstcorp Data management__2955,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2956,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2957,0.0,,0.16666666666666666,0.0,0.0
+Lsstcorp Data management__2961,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2966,0.0,,0.5,0.0,0.0
+Lsstcorp Data management__2967,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2969,0.0,,0.5714285714285714,0.0,0.0
+Lsstcorp Data management__2970,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2971,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2973,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2976,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2977,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2981,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2982,0.0,,0.45454545454545453,0.0,0.0
+Lsstcorp Data management__2983,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2987,0.0,,1.0,0.0,0.0
+Lsstcorp Data management__2988,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2989,0.0,,0.16666666666666666,0.0,0.0
+Lsstcorp Data management__2990,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2991,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2993,0.0,,0.1111111111111111,0.0,0.0
+Lsstcorp Data management__2995,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__2997,0.0,,0.3333333333333333,0.0,0.0
+Lsstcorp Data management__2998,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3000,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3001,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3002,0.0,,0.0,0.06,0.0
+Lsstcorp Data management__3004,0.0,,0.125,0.0,0.0
+Lsstcorp Data management__3005,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3007,0.0,,0.0,0.17647058823529413,0.0
+Lsstcorp Data management__3008,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3009,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3010,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3011,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3012,0.0,,0.2647058823529412,0.08823529411764706,0.0
+Lsstcorp Data management__3014,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3015,0.0,,0.10526315789473684,0.0,0.02631578947368421
+Lsstcorp Data management__3016,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3017,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3018,0.0,,0.0,0.125,0.0
+Lsstcorp Data management__3020,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3022,0.0,,1.0,0.0,0.0
+Lsstcorp Data management__3024,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3025,0.0,,1.0,0.0,0.0
+Lsstcorp Data management__3026,0.0,,1.0,0.0,0.0
+Lsstcorp Data management__3028,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3029,0.0,,0.1111111111111111,0.1111111111111111,0.0
+Lsstcorp Data management__3030,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3031,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3032,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3033,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3034,0.0,,0.0,0.037037037037037035,0.0
+Lsstcorp Data management__3035,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3036,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3037,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3039,0.0,,0.2,0.0,0.0
+Lsstcorp Data management__3040,0.0,,0.07142857142857142,0.42857142857142855,0.0
+Lsstcorp Data management__3042,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3043,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3046,0.0,,0.3333333333333333,0.0,0.0
+Lsstcorp Data management__3047,0.0,,0.024390243902439025,0.0,0.0
+Lsstcorp Data management__3048,0.0,,0.1,0.0,0.0
+Lsstcorp Data management__3050,0.0,,0.029411764705882353,0.0,0.0
+Lsstcorp Data management__3052,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3053,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3054,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3055,0.0,,0.7857142857142857,0.0,0.0
+Lsstcorp Data management__3056,0.0,,0.02040816326530612,0.0,0.0
+Lsstcorp Data management__3057,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3059,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3060,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3061,0.0,,0.0,0.0,0.018867924528301886
+Lsstcorp Data management__3064,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3065,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3066,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3067,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3068,0.0,,0.0,0.1276595744680851,0.0
+Lsstcorp Data management__3069,0.0,,0.0,0.02,0.02
+Lsstcorp Data management__3071,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3072,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3074,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3075,0.0,,0.0,0.022222222222222223,0.0
+Lsstcorp Data management__3076,0.0,,0.07142857142857142,0.0,0.0
+Lsstcorp Data management__3077,0.0,,0.3333333333333333,0.0,0.0
+Lsstcorp Data management__3078,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3079,0.0,,0.9,0.0,0.0
+Lsstcorp Data management__3081,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3082,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3083,0.0,,0.02,0.0,0.0
+Lsstcorp Data management__3085,0.0,,0.041666666666666664,0.041666666666666664,0.0
+Lsstcorp Data management__3086,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3089,0.0,,0.0,0.022222222222222223,0.0
+Lsstcorp Data management__3090,0.0,,0.0196078431372549,0.0,0.0
+Lsstcorp Data management__3093,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3094,0.0,,0.04878048780487805,0.0,0.0
+Lsstcorp Data management__3095,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3096,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3097,0.0,,0.0,0.038461538461538464,0.0
+Lsstcorp Data management__3098,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3099,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3100,0.0,,0.0,0.018867924528301886,0.018867924528301886
+Lsstcorp Data management__3101,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3102,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3103,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3104,0.0,,0.8181818181818182,0.0,0.0
+Lsstcorp Data management__3105,0.0,,0.02040816326530612,0.0,0.0
+Lsstcorp Data management__3106,0.0,,0.0,0.0,0.027777777777777776
+Lsstcorp Data management__3107,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3108,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3112,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3113,0.0,,0.02127659574468085,0.02127659574468085,0.0
+Lsstcorp Data management__3114,0.0,,0.02857142857142857,0.05714285714285714,0.0
+Lsstcorp Data management__3115,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3116,0.0,,0.8085106382978723,0.0,0.0
+Lsstcorp Data management__3118,0.0,,0.5,0.0,0.0
+Lsstcorp Data management__3121,0.0,,0.024390243902439025,0.024390243902439025,0.0
+Lsstcorp Data management__3122,0.0,,0.8823529411764706,0.0,0.0
+Lsstcorp Data management__3123,0.0,,0.7727272727272727,0.0,0.045454545454545456
+Lsstcorp Data management__3124,0.0,,0.6190476190476191,0.09523809523809523,0.0
+Lsstcorp Data management__3125,0.0,,0.6075949367088608,0.0,0.0379746835443038
+Lsstcorp Data management__3126,0.0,,0.7878787878787878,0.0,0.0
+Lsstcorp Data management__3127,0.0,,0.8387096774193549,0.0,0.04838709677419355
+Lsstcorp Data management__3128,0.0,,0.043478260869565216,0.021739130434782608,0.0
+Lsstcorp Data management__3129,0.0,,0.578125,0.0,0.0
+Lsstcorp Data management__3130,0.0,,0.5625,0.0,0.0
+Lsstcorp Data management__3131,0.0,,0.5454545454545454,0.0,0.0
+Lsstcorp Data management__3132,0.0,,0.6470588235294118,0.0,0.0
+Lsstcorp Data management__3133,0.0,,0.1590909090909091,0.045454545454545456,0.0
+Lsstcorp Data management__3134,0.0,,0.96875,0.0,0.0
+Lsstcorp Data management__3135,0.0,,0.4222222222222222,0.0,0.0
+Lsstcorp Data management__3136,0.0,,0.5,0.0,0.0
+Lsstcorp Data management__3137,0.0,,0.5384615384615384,0.02564102564102564,0.0
+Lsstcorp Data management__3138,0.0,,0.8918918918918919,0.02702702702702703,0.0
+Lsstcorp Data management__3139,0.0,,0.5294117647058824,0.058823529411764705,0.0
+Lsstcorp Data management__3140,0.0,,0.7674418604651163,0.0,0.0
+Lsstcorp Data management__3141,0.0,,0.4,0.0,0.0
+Lsstcorp Data management__3143,0.0,,0.2826086956521739,0.0,0.0
+Lsstcorp Data management__3144,0.0,,0.35714285714285715,0.0,0.0
+Lsstcorp Data management__3145,0.0,,0.6097560975609756,0.024390243902439025,0.0
+Lsstcorp Data management__3146,0.0,,0.52,0.0,0.0
+Lsstcorp Data management__3147,0.0,,0.5,0.0,0.0
+Lsstcorp Data management__3148,0.0,,0.05405405405405406,0.0,0.0
+Lsstcorp Data management__3149,0.0,,0.7959183673469388,0.08163265306122448,0.0
+Lsstcorp Data management__3150,0.0,,0.58,0.0,0.0
+Lsstcorp Data management__3151,0.0,,0.5686274509803921,0.0,0.0
+Lsstcorp Data management__3153,0.0,,0.43333333333333335,0.0,0.0
+Lsstcorp Data management__3154,0.0,,0.46153846153846156,0.0,0.0
+Lsstcorp Data management__3155,0.0,,0.9782608695652174,0.0,0.0
+Lsstcorp Data management__3156,0.0,,0.5161290322580645,0.016129032258064516,0.0
+Lsstcorp Data management__3157,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3158,0.0,,0.7878787878787878,0.0,0.0
+Lsstcorp Data management__3159,0.0,,0.2835820895522388,0.0,0.0
+Lsstcorp Data management__3160,0.0,,0.49122807017543857,0.0,0.0
+Lsstcorp Data management__3161,0.0,,0.42857142857142855,0.0,0.02857142857142857
+Lsstcorp Data management__3162,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3163,0.0,,0.7419354838709677,0.0,0.0
+Lsstcorp Data management__3164,0.0,,0.6410256410256411,0.0,0.0
+Lsstcorp Data management__3165,0.0,,0.5,0.0,0.0
+Lsstcorp Data management__3166,0.0,,0.6764705882352942,0.0,0.0
+Lsstcorp Data management__3167,0.0,,0.43137254901960786,0.0,0.0
+Lsstcorp Data management__3168,0.0,,0.5142857142857142,0.0,0.0
+Lsstcorp Data management__3169,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3170,0.0,,0.6470588235294118,0.0,0.0
+Lsstcorp Data management__3171,0.0,,0.6046511627906976,0.0,0.0
+Lsstcorp Data management__3173,0.0,,1.0,0.0,0.0
+Lsstcorp Data management__3174,0.0,,0.3333333333333333,0.0,0.0
+Lsstcorp Data management__3175,0.0,,1.0,0.0,0.0
+Lsstcorp Data management__3176,0.0,,0.17073170731707318,0.0,0.04878048780487805
+Lsstcorp Data management__3177,0.0,,0.8297872340425532,0.0,0.0
+Lsstcorp Data management__3178,0.0,,0.71875,0.0,0.0
+Lsstcorp Data management__3179,0.0,,0.25,0.0,0.0
+Lsstcorp Data management__3180,0.0,,0.6,0.0,0.0
+Lsstcorp Data management__3181,0.0,,0.6829268292682927,0.0,0.0
+Lsstcorp Data management__3182,0.0,,0.5769230769230769,0.0,0.0
+Lsstcorp Data management__3183,0.0,,0.5897435897435898,0.0,0.02564102564102564
+Lsstcorp Data management__3184,0.0,,0.7,0.0,0.0
+Lsstcorp Data management__3185,0.0,,0.75,0.0,0.0
+Lsstcorp Data management__3186,0.0,,0.7619047619047619,0.0,0.0
+Lsstcorp Data management__3187,0.0,,0.5405405405405406,0.0,0.0
+Lsstcorp Data management__3188,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3189,0.0,,0.5757575757575758,0.0,0.0
+Lsstcorp Data management__3190,0.0,,0.37037037037037035,0.0,0.0
+Lsstcorp Data management__3191,0.0,,0.5,0.0,0.0
+Lsstcorp Data management__3192,0.0,,0.48717948717948717,0.0,0.0
+Lsstcorp Data management__3193,0.0,,0.75,0.0,0.0
+Lsstcorp Data management__3195,0.0,,0.14285714285714285,0.0,0.0
+Lsstcorp Data management__3196,0.0,,0.3728813559322034,0.01694915254237288,0.0
+Lsstcorp Data management__3197,0.0,,0.4,0.0,0.0
+Lsstcorp Data management__3198,0.0,,0.35,0.0,0.0
+Lsstcorp Data management__3199,0.0,,0.3333333333333333,0.0,0.0
+Lsstcorp Data management__3200,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3201,0.0,,0.2978723404255319,0.02127659574468085,0.0
+Lsstcorp Data management__3202,0.0,,0.5517241379310345,0.0,0.0
+Lsstcorp Data management__3203,0.0,,0.6086956521739131,0.0,0.0
+Lsstcorp Data management__3204,0.0,,0.3448275862068966,0.0,0.0
+Lsstcorp Data management__3205,0.0,,0.23809523809523808,0.0,0.0
+Lsstcorp Data management__3206,0.0,,0.98,0.0,0.0
+Lsstcorp Data management__3207,0.0,,0.7777777777777778,0.0,0.0
+Lsstcorp Data management__3208,0.0,,0.4482758620689655,0.0,0.0
+Lsstcorp Data management__3209,0.0,,0.9259259259259259,0.0,0.037037037037037035
+Lsstcorp Data management__3210,0.0,,0.09090909090909091,0.0,0.0
+Lsstcorp Data management__3211,0.0,,0.8157894736842105,0.0,0.0
+Lsstcorp Data management__3212,0.0,,0.7105263157894737,0.0,0.02631578947368421
+Lsstcorp Data management__3213,0.0,,0.034482758620689655,0.0,0.0
+Lsstcorp Data management__3214,0.0,,0.3333333333333333,0.0,0.0
+Lsstcorp Data management__3215,0.0,,1.0,0.0,0.0
+Lsstcorp Data management__3216,0.0,,0.6875,0.0,0.020833333333333332
+Lsstcorp Data management__3218,0.0,,1.0,0.0,0.0
+Lsstcorp Data management__3219,0.0,,0.41025641025641024,0.0,0.0
+Lsstcorp Data management__3220,0.0,,0.68,0.0,0.0
+Lsstcorp Data management__3221,0.0,,0.4411764705882353,0.0,0.029411764705882353
+Lsstcorp Data management__3222,0.0,,0.7333333333333333,0.0,0.0
+Lsstcorp Data management__3223,0.0,,0.2962962962962963,0.0,0.0
+Lsstcorp Data management__3224,0.0,,0.9259259259259259,0.037037037037037035,0.0
+Lsstcorp Data management__3225,0.0,,0.24,0.0,0.0
+Lsstcorp Data management__3227,0.0,,0.6666666666666666,0.0,0.0
+Lsstcorp Data management__3228,0.0,,0.75,0.0,0.0
+Lsstcorp Data management__3229,0.0,,0.6153846153846154,0.0,0.0
+Lsstcorp Data management__3230,0.0,,0.5806451612903226,0.0,0.0
+Lsstcorp Data management__3231,0.0,,0.4666666666666667,0.0,0.0
+Lsstcorp Data management__3232,0.0,,0.7,0.0,0.06666666666666667
+Lsstcorp Data management__3233,0.0,,0.2727272727272727,0.0,0.0
+Lsstcorp Data management__3234,0.0,,0.3076923076923077,0.0,0.0
+Lsstcorp Data management__3235,0.0,,0.7222222222222222,0.0,0.0
+Lsstcorp Data management__3236,0.0,,0.38235294117647056,0.0,0.0
+Lsstcorp Data management__3237,0.0,,0.13157894736842105,0.0,0.0
+Lsstcorp Data management__3239,0.0,,0.4117647058823529,0.0,0.0
+Lsstcorp Data management__3240,0.0,,0.4864864864864865,0.05405405405405406,0.0
+Lsstcorp Data management__3241,0.0,,1.0,0.0,0.0
+Lsstcorp Data management__3242,0.0,,0.75,0.0,0.0
+Lsstcorp Data management__3243,0.0,,0.35,0.0,0.0
+Lsstcorp Data management__3245,0.0,,0.25,0.0,0.0
+Lsstcorp Data management__3247,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3249,0.0,,0.35294117647058826,0.0,0.0
+Lsstcorp Data management__3250,0.0,,1.0,0.0,0.0
+Lsstcorp Data management__3251,0.0,,0.3181818181818182,0.0,0.0
+Lsstcorp Data management__3252,0.0,,0.8235294117647058,0.0,0.0
+Lsstcorp Data management__3253,0.0,,0.9090909090909091,0.0,0.0
+Lsstcorp Data management__3254,0.0,,0.5333333333333333,0.0,0.0
+Lsstcorp Data management__3255,0.0,,0.4166666666666667,0.0,0.0
+Lsstcorp Data management__3257,0.0,,0.5652173913043478,0.0,0.0
+Lsstcorp Data management__3258,0.08333333333333333,,0.5,0.0,0.0
+Lsstcorp Data management__3259,0.0,,0.14814814814814814,0.0,0.07407407407407407
+Lsstcorp Data management__3260,0.0,,0.058823529411764705,0.0,0.0
+Lsstcorp Data management__3261,0.0,,0.5121951219512195,0.024390243902439025,0.0
+Lsstcorp Data management__3262,0.0,,0.7,0.0,0.2
+Lsstcorp Data management__3263,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3264,0.0,,0.8888888888888888,0.0,0.0
+Lsstcorp Data management__3265,0.0,,0.5714285714285714,0.0,0.0
+Lsstcorp Data management__3266,0.0,,1.0,0.0,0.0
+Lsstcorp Data management__3267,0.0,,0.5094339622641509,0.0,0.018867924528301886
+Lsstcorp Data management__3268,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3270,0.0,,0.9090909090909091,0.0,0.0
+Lsstcorp Data management__3271,0.0,,0.625,0.0,0.0
+Lsstcorp Data management__3272,0.0,,0.7,0.0,0.2
+Lsstcorp Data management__3273,0.0,,0.7857142857142857,0.07142857142857142,0.0
+Lsstcorp Data management__3274,0.0,,0.0,0.0,0.0
+Lsstcorp Data management__3275,0.0,,0.6666666666666666,0.0,0.0
+Lsstcorp Data management__3276,0.0,,1.0,0.0,0.0
+Lsstcorp Data management__3277,0.0,,0.6363636363636364,0.0,0.0
+Lsstcorp Data management__3278,0.0,,0.3333333333333333,0.0,0.0
+Lsstcorp Data management__3279,0.0,,0.0,0.14285714285714285,0.0
+Lsstcorp Data management__3280,0.0,,0.16666666666666666,0.0,0.0
+Lsstcorp Data management__3281,0.0,,1.0,0.0,0.0
+Lsstcorp Data management__3282,0.0,,1.0,0.0,0.16666666666666666
+Lsstcorp Data management__3283,0.0,,0.3333333333333333,0.0,0.0
+Lsstcorp Data management__3285,0.0,,0.9230769230769231,0.0,0.0
+Moodle__3924,0.0,,0.0,0.0,0.0
+Moodle__3926,0.05263157894736842,,0.3684210526315789,0.0,0.0
+Moodle__3927,0.0,,0.9333333333333333,0.0,0.0
+Moodle__3928,0.0625,,0.4375,0.0,0.0
+Moodle__3930,0.0,,0.0,0.0,0.0
+Moodle__3931,0.0,,0.45454545454545453,0.09090909090909091,0.0
+Moodle__3932,0.0,,0.38461538461538464,0.0,0.0
+Moodle__3935,0.7,,0.9,0.1,0.0
+Moodle__3936,1.0,,0.5555555555555556,0.0,0.0
+Moodle__3938,0.13333333333333333,,0.3333333333333333,0.0,0.0
+Moodle__3940,0.0,,0.25,0.0,0.0
+Moodle__3941,0.0,,0.4117647058823529,0.0,0.0
+Moodle__3943,0.0,,0.06666666666666667,0.0,0.0
+Moodle__3944,0.0,,0.6428571428571429,0.0,0.0
+Moodle__3945,0.05555555555555555,,0.05555555555555555,0.05555555555555555,0.0
+Moodle__3946,0.0,,0.3333333333333333,0.0,0.0
+Moodle__3948,0.0,,0.5833333333333334,0.0,0.0
+Moodle__3949,0.13333333333333333,,0.7333333333333333,0.06666666666666667,0.06666666666666667
+Moodle__3950,0.0,,0.0,0.0,0.0
+Moodle__3951,0.09090909090909091,,0.9090909090909091,0.0,0.0
+Moodle__3952,0.0,,0.8333333333333334,0.0,0.16666666666666666
+Moodle__3953,0.13333333333333333,,0.26666666666666666,0.06666666666666667,0.0
+Moodle__3955,0.0,,0.0,0.0,0.0
+Moodle__3956,0.0,,1.0,0.0,0.0
+Moodle__3960,0.0,,0.38095238095238093,0.047619047619047616,0.0
+Moodle__3965,0.0,,0.5,0.0,0.0
+Moodle__3967,0.0,,0.0,0.0,0.0
+Moodle__3968,0.0,,0.0,0.06666666666666667,0.0
+Moodle__3969,0.041666666666666664,,0.0,0.0,0.0
+Moodle__3977,0.0,,0.0,0.0,0.0
+Moodle__3995,0.0,,0.0,0.0,0.0
+Moodle__4007,0.0,,1.0,0.0,0.0
+Moodle__4011,0.8333333333333334,,0.0,0.0,0.16666666666666666
+Moodle__4012,0.0,,0.0,0.0,0.0
+Moodle__4015,0.42857142857142855,,1.0,0.0,0.0
+Moodle__4017,0.0,,0.0,0.0,0.0
+Moodle__4036,0.7727272727272727,,0.6818181818181818,0.09090909090909091,0.0
+Moodle__4037,0.9615384615384616,,0.46153846153846156,0.038461538461538464,0.0
+Moodle__4038,0.8846153846153846,,0.5384615384615384,0.11538461538461539,0.0
+Moodle__4040,1.0,,0.0,0.0,0.0
+Moodle__4044,1.0,,0.47619047619047616,0.09523809523809523,0.0
+Moodle__4045,1.0,,0.8636363636363636,0.0,0.0
+Moodle__4046,1.0,,0.0,0.0,0.0
+Moodle__4047,1.0,,0.0,0.0,0.0
+Moodle__4049,1.0,,0.0,0.125,0.0
+Moodle__4050,1.0,,0.0,0.5,0.0
+Moodle__4055,1.0,,0.0,0.0,0.0
+Moodle__4059,1.0,,1.0,0.0,0.0
+Moodle__4060,1.0,,0.3,0.2,0.1
+Moodle__4061,1.0,,0.76,0.12,0.16
+Moodle__4062,0.6666666666666666,,0.0,0.0,0.0
+Moodle__4064,1.0,,0.0,0.0,0.0
+Moodle__4066,1.0,,0.0,0.0,0.0
+Moodle__4067,1.0,,0.06666666666666667,0.0,0.0
+Moodle__4068,0.75,,0.0,0.0,0.0
+Moodle__4070,1.0,,0.4,0.2,0.0
+Mule APIkit__4073,0.6666666666666666,,0.26666666666666666,0.06666666666666667,0.0
+Mule APIkit__4074,0.8,,1.0,0.0,0.0
+Mule APIkit__4075,0.8333333333333334,,0.8333333333333334,0.0,0.0
+Mule APIkit__4076,0.0,,0.0,0.0,0.0
+Mule APIkit__4077,1.0,,0.6666666666666666,0.0,0.0
+Mule APIkit__4078,0.0,,0.25,0.0,0.0
+Mule APIkit__4079,0.125,,0.5,0.0,0.0
+Mule APIkit__4080,0.0,,0.25,0.0,0.0
+Mule APIkit__4081,0.2,,0.6,0.0,0.0
+Mule APIkit__4082,0.1,,0.2,0.0,0.0
+Mule APIkit__4083,1.0,,0.8571428571428571,0.2857142857142857,0.0
+Mule APIkit__4084,0.0,,0.5,0.0,0.0
+Mule APIkit__4085,0.3333333333333333,,0.3333333333333333,0.0,0.0
+Mule APIkit__4086,0.0,,0.6666666666666666,0.0,0.0
+Mule APIkit__4087,0.0,,0.0,0.0,0.0
+Mule APIkit__4088,0.6153846153846154,,0.5384615384615384,0.0,0.0
+Mule APIkit__4089,0.0,,0.0,0.0,0.0
+Mule APIkit__4090,1.0,,0.0,0.0,0.0
+Mule APIkit__4091,0.8181818181818182,,0.36363636363636365,0.09090909090909091,0.0
+Mule APIkit__4092,0.2,,0.0,0.0,0.0
+Mule APIkit__4093,1.0,,0.6666666666666666,0.4444444444444444,0.0
+Mule APIkit__4094,0.0,,0.3333333333333333,0.0,0.0
+Mule APIkit__4095,1.0,,0.6,0.0,0.0
+Mule APIkit__4096,0.0,,0.625,0.0,0.0
+Mule APIkit__4097,0.6666666666666666,,0.13333333333333333,0.13333333333333333,0.0
+Mule APIkit__4098,0.2857142857142857,,0.2857142857142857,0.0,0.0
+Mule APIkit__4099,0.7,,0.6,0.1,0.0
+Mule APIkit__4100,0.1,,0.6,0.0,0.0
+Mule APIkit__4101,0.6,,0.0,0.0,0.0
+Mule APIkit__4103,0.5,,0.16666666666666666,0.16666666666666666,0.0
+Mule APIkit__4104,0.6,,0.6,0.2,0.0
+Mule APIkit__4105,0.6666666666666666,,0.0,0.3333333333333333,0.0
+Mule APIkit__4107,0.5,,0.75,0.0,0.0
+Mule APIkit__4108,0.0,,0.5,0.0,0.0
+Mule APIkit__4110,0.4,,0.0,0.0,0.0
+Mule APIkit__4111,1.0,,0.0,0.0,0.0
+Mule APIkit__4112,0.4166666666666667,,0.5,0.0,0.0
+Mule APIkit__4113,0.0,,1.0,0.3333333333333333,0.0
+Mule APIkit__4114,0.6363636363636364,,0.0,0.36363636363636365,0.0
+Mule APIkit__4115,1.0,,0.0,0.0,0.0
+Mule APIkit__4116,0.0,,1.0,0.0,0.0
+Mule APIkit__4117,0.6111111111111112,,0.1111111111111111,0.0,0.0
+Mule APIkit__4118,1.0,,0.4444444444444444,0.2222222222222222,0.0
+Mule APIkit__4119,0.0,,1.0,0.0,0.0
+Mule APIkit__4120,0.0,,0.0,0.0,0.0
+Mule APIkit__4121,0.4,,0.0,0.0,0.0
+Mule APIkit__4122,0.0,,0.0,0.0,0.0
+Mule APIkit__4123,0.0,,1.0,0.0,0.0
+Mule APIkit__4124,0.6,,0.6,0.0,0.0
+Mule APIkit__4126,0.0,,1.0,0.0,0.0
+Mule APIkit__4128,0.5,,0.0,0.0,0.0
+Mule APIkit__4130,0.0,,1.0,0.0,0.0
+Mule APIkit__4131,0.0,,0.0,0.0,0.0
+Mule APIkit__4133,0.42857142857142855,,0.2857142857142857,0.0,0.0
+Mule APIkit__4134,0.25,,0.0,0.0,0.0
+Mule APIkit__4136,0.2,,0.0,0.0,0.0
+Mule APIkit__4138,0.0,,0.6666666666666666,0.0,0.0
+Mule APIkit__4139,1.0,,1.0,0.0,0.0
+Mule APIkit__4144,0.0,,0.0,0.0,0.0
+Mule APIkit__4145,0.4,,0.4,0.2,0.0
+Mule APIkit__4146,0.0,,0.4,0.0,0.0
+Mule APIkit__4147,0.0,,0.6666666666666666,1.0,0.0
+Mule APIkit__4148,0.5,,1.0,0.16666666666666666,0.0
+Mule APIkit__4149,0.0,,1.0,1.0,0.0
+Mule APIkit__4152,0.0,,1.0,0.0,0.0
+Mule APIkit__4159,1.0,,1.0,0.0,0.0
+Mule APIkit__4160,1.0,,0.0,0.0,0.0
+Mule APIkit__4162,0.0,,1.0,1.0,0.0
+Mule APIkit__4163,0.0,,1.0,1.0,0.0
+Mule APIkit__4164,0.0,,1.0,0.0,0.0
+Mule APIkit__4165,1.0,,1.0,0.0,0.0
+Mule APIkit__4166,0.0,,0.0,0.0,0.0
+Mule APIkit__4167,0.0,,1.0,1.0,0.0
+Mule APIkit__4168,0.0,,0.5,0.2,0.1
+Mule APIkit__4170,1.0,,0.0,1.0,0.0
+Mule APIkit__4172,0.0,,1.0,0.0,0.0
+Mule APIkit__4173,0.5,,1.0,0.0,0.0
+Mule APIkit__4175,0.0,,1.0,0.0,0.0
+Mule APIkit__4180,0.0,,0.0,0.0,0.0
+Mule APIkit__4181,0.2,,1.0,0.2,0.2
+Mule APIkit__4182,0.0,,1.0,0.0,0.0
+Mule APIkit__4185,0.0,,1.0,0.0,0.0
+Mule APIkit__4186,0.0,,1.0,0.0,0.0
+Mule__4197,0.0,,0.0,0.0,0.0
+Mule__4201,1.0,,0.5,0.0,0.0
+Mule__4202,0.0,,1.0,0.0,0.0
+Mule__4203,0.2,,0.0,0.0,0.2
+Mule__4204,0.5833333333333334,,0.08333333333333333,0.16666666666666666,0.0
+Mule__4205,0.3333333333333333,,0.0,0.0,0.0
+Mule__4206,0.45454545454545453,,0.0,0.0,0.0
+Mule__4208,0.0,,1.0,0.0,0.0
+Mule__4209,0.375,,0.0,0.125,0.0
+Mule__4211,0.0,,1.0,0.0,0.0
+Mule__4213,0.4166666666666667,,0.20833333333333334,0.0,0.08333333333333333
+Mule__4214,0.0,,0.0,0.0,0.0
+Mule__4215,0.6,,0.0,0.0,0.0
+Mule__4216,0.0,,0.5,0.16666666666666666,0.0
+Mule__4218,0.5,,0.25,0.0,0.25
+Mule__4219,0.21428571428571427,,0.42857142857142855,0.0,0.0
+Mule__4220,0.0,,0.5,0.0,0.0
+Mule__4222,0.5,,0.5,0.5,0.0
+Mule__4223,1.0,,0.5,0.0,0.0
+Mule__4224,1.0,,0.5,0.0,0.0
+Mule__4225,0.2,,0.0,0.1,0.0
+Mule__4226,1.0,,0.0,0.0,0.0
+Mule__4227,0.4,,0.2,0.0,0.0
+Mule__4228,1.0,,1.0,0.0,0.0
+Mule__4229,0.21052631578947367,,0.21052631578947367,0.05263157894736842,0.0
+Mule__4230,0.6,,0.6,0.0,0.0
+Mule__4232,0.0,,1.0,0.0,0.0
+Mule__4233,0.7777777777777778,,0.16666666666666666,0.2222222222222222,0.0
+Mule__4235,0.85,,0.15,0.15,0.0
+Mule__4236,1.0,,0.0,0.0,0.0
+Mule__4238,1.0,,0.0,1.0,0.0
+Mule__4240,0.7368421052631579,,0.2631578947368421,0.21052631578947367,0.0
+Mule__4241,0.8181818181818182,,0.22727272727272727,0.18181818181818182,0.0
+Mule__4243,0.6923076923076923,,0.15384615384615385,0.15384615384615385,0.0
+Mule__4244,0.0,,0.0,0.0,0.0
+Mule__4245,0.0,,0.0,0.0,0.0
+Mule__4246,0.6666666666666666,,0.0,0.0,0.0
+Mule__4249,0.3333333333333333,,0.0,0.0,0.0
+Mule__4250,1.0,,0.0,0.0,0.0
+Mule__4251,0.9166666666666666,,0.75,0.041666666666666664,0.0
+Mule__4252,0.5,,1.0,0.0,0.0
+Mule__4253,0.9166666666666666,,0.0,0.16666666666666666,0.0
+Mule__4254,0.7391304347826086,,0.391304347826087,0.0,0.0
+Mule__4255,0.8181818181818182,,0.6363636363636364,0.0,0.09090909090909091
+Mule__4258,0.5,,0.0,0.0,0.0
+Mule__4259,0.7777777777777778,,0.2222222222222222,0.2222222222222222,0.0
+Mule__4260,1.0,,0.0,0.0,0.0
+Mule__4264,0.75,,0.0,0.0,0.0
+Mule__4265,0.7096774193548387,,0.0967741935483871,0.03225806451612903,0.0
+Mule__4267,0.6666666666666666,,0.16666666666666666,0.0,0.0
+Mule__4268,0.9285714285714286,,0.5952380952380952,0.047619047619047616,0.0
+Mule__4269,0.75,,0.125,0.375,0.0
+Mule__4270,1.0,,1.0,0.0,0.0
+Mule__4271,0.5555555555555556,,0.18518518518518517,0.1111111111111111,0.0
+Mule__4272,1.0,,0.0,0.0,0.0
+Mule__4273,0.782608695652174,,0.043478260869565216,0.021739130434782608,0.0
+Mule__4277,0.5,,0.25,0.0,0.0
+Mule__4278,0.90625,,0.53125,0.1875,0.0
+Mule__4279,0.55,,0.1,0.05,0.0
+Mule__4280,0.9090909090909091,,0.030303030303030304,0.0,0.0
+Mule__4282,0.5,,0.5,0.0,0.0
+Mule__4283,0.6,,0.6,0.15,0.0
+Mule__4284,1.0,,0.5,0.0,0.0
+Mule__4285,0.9183673469387755,,0.14285714285714285,0.10204081632653061,0.0
+Mule__4287,0.5833333333333334,,0.0,0.16666666666666666,0.0
+Mule__4289,1.0,,0.0,0.0,0.0
+Mule__4290,0.9591836734693877,,0.2653061224489796,0.061224489795918366,0.0
+Mule__4292,0.9696969696969697,,0.0,0.21212121212121213,0.0
+Mule__4293,0.875,,0.22916666666666666,0.041666666666666664,0.0
+Mule__4294,1.0,,0.0,0.0,0.0
+Mule__4295,1.0,,0.0,0.0,0.0
+Mule__4296,0.84,,0.0,0.04,0.0
+Mule__4298,0.9285714285714286,,0.07142857142857142,0.14285714285714285,0.0
+Mule__4302,0.0,,1.0,1.0,0.0
+Mule__4303,0.7222222222222222,,0.0,0.2777777777777778,0.0
+Mule__4304,0.975,,0.15,0.075,0.0
+Mule__4305,1.0,,0.0,0.0,0.0
+Mule__4306,0.9523809523809523,,0.09523809523809523,0.19047619047619047,0.0
+Mule__4307,1.0,,0.26666666666666666,0.0,0.5333333333333333
+Mule__4308,0.9666666666666667,,0.4666666666666667,0.16666666666666666,0.0
+Mule__4309,1.0,,0.0,0.0,0.0
+Mule__4310,1.0,,1.0,0.0,0.0
+Mule__4311,1.0,,0.0,0.0,0.0
+Mule__4313,0.8333333333333334,,0.16666666666666666,0.16666666666666666,0.0
+Mule__4314,0.9090909090909091,,0.5454545454545454,0.8181818181818182,0.0
+Mule__4315,0.78125,,0.34375,0.4375,0.0
+Mule__4316,1.0,,0.0,0.0,0.0
+Mule__4317,0.9444444444444444,,0.3888888888888889,0.3333333333333333,0.0
+Mule__4318,0.9523809523809523,,0.2619047619047619,0.09523809523809523,0.0
+Mule__4319,1.0,,0.0,0.0,0.0
+Mule__4320,0.8666666666666667,,0.3333333333333333,0.13333333333333333,0.0
+Mule__4321,0.7142857142857143,,0.0,0.5714285714285714,0.0
+Mule__4323,1.0,,0.0,0.5,0.0
+Mule__4324,0.9,,0.7,0.15,0.0
+Mule__4325,0.8666666666666667,,0.3333333333333333,0.7333333333333333,0.0
+Mule__4326,0.25,,0.0,1.0,0.0
+Mule__4327,1.0,,0.4444444444444444,0.05555555555555555,0.0
+Mule__4328,0.5,,0.0,0.5,0.0
+Mule__4329,1.0,,0.0,0.2727272727272727,0.0
+Mule__4330,0.7857142857142857,,0.6428571428571429,0.07142857142857142,0.0
+Mule__4331,1.0,,0.0,0.0,0.0
+Mule__4332,0.5,,0.0,0.0,0.0
+Mule__4336,0.0,,0.7142857142857143,0.7857142857142857,0.0
+Mule__4338,0.17857142857142858,,0.35714285714285715,0.4642857142857143,0.03571428571428571
+Mule__4339,0.0,,0.5,0.25,0.0
+Mule__4340,0.034482758620689655,,0.5172413793103449,0.20689655172413793,0.0
+Mule__4341,0.0,,0.0,0.5,0.0
+Mule__4342,0.05555555555555555,,0.5,0.6111111111111112,0.0
+Mule__4343,0.07407407407407407,,0.3333333333333333,0.2222222222222222,0.0
+Mule__4345,0.05,,0.35,0.9,0.0
+Mule__4346,0.1,,0.3,0.3,0.05
+Mule__4347,0.5,,0.0,1.0,0.0
+Mule__4348,0.0,,0.4444444444444444,0.7777777777777778,0.0
+Mule__4349,0.047619047619047616,,0.5714285714285714,0.38095238095238093,0.0
+Mule__4350,0.0,,1.0,0.0,0.0
+Mule__4351,0.0,,0.6923076923076923,0.7692307692307693,0.0
+Mule__4352,0.0,,0.19047619047619047,0.2857142857142857,0.0
+Mule__4353,0.0,,0.5,0.3333333333333333,0.0
+Mule__4355,0.0,,0.5,0.5,0.0
+Mule__4356,0.07692307692307693,,0.6153846153846154,0.15384615384615385,0.0
+Mule__4357,0.16666666666666666,,0.08333333333333333,0.6666666666666666,0.0
+Mule__4358,0.10526315789473684,,0.8421052631578947,0.3684210526315789,0.0
+Mule__4359,0.15384615384615385,,0.38461538461538464,0.8461538461538461,0.0
+Mule__4360,0.3,,0.4,0.0,0.0
+Mule__4361,0.0,,0.6666666666666666,0.6666666666666666,0.0
+Mule__4362,0.0,,0.25,0.0,0.0
+Mule__4363,0.0,,0.0,0.0,0.0
+Mule__4364,0.04,,0.2,0.2,0.0
+Mule__4365,0.0,,0.5,0.3333333333333333,0.0
+Mule__4366,0.0,,0.0,0.0,0.0
+Mule__4368,0.05555555555555555,,0.1111111111111111,0.0,0.0
+Mule__4369,0.06666666666666667,,0.9333333333333333,0.4,0.06666666666666667
+Mule__4371,0.0,,1.0,1.0,0.0
+Mule__4372,0.0,,0.16666666666666666,0.0,0.0
+Mule__4373,0.1111111111111111,,0.3333333333333333,0.7222222222222222,0.0
+Mule__4374,0.043478260869565216,,0.9130434782608695,0.17391304347826086,0.043478260869565216
+Mule__4375,0.5,,1.0,0.5,0.0
+Mule__4377,0.0,,0.0,0.0,0.0
+Mule__4378,0.0,,0.25,0.25,0.0
+Mule__4379,0.058823529411764705,,0.0,0.47058823529411764,0.0
+Mule__4380,0.0,,1.0,0.0,0.0
+Mule__4381,0.06666666666666667,,0.7333333333333333,0.8666666666666667,0.0
+Mule__4382,0.0,,0.0,0.1111111111111111,0.0
+Mule__4383,0.0,,0.08,0.16,0.0
+Mule__4384,0.3125,,0.0625,0.125,0.0
+Mule__4385,0.0,,0.07692307692307693,0.0,0.0
+Mule__4386,0.0,,0.0,0.0,0.0
+Mule__4387,0.0,,0.8620689655172413,0.4482758620689655,0.0
+Mule__4388,0.18181818181818182,,0.36363636363636365,0.8181818181818182,0.0
+Mule__4389,0.0,,0.25,0.5,0.0
+Mule__4390,0.0,,0.8,0.1,0.0
+Mule__4391,0.0,,0.6666666666666666,0.0,0.0
+Mule__4392,0.3,,0.8,0.9,0.0
+Mule__4393,0.0,,0.09090909090909091,0.0,0.09090909090909091
+Mule__4395,0.0,,0.14285714285714285,0.14285714285714285,0.0
+Mule__4396,0.45454545454545453,,0.18181818181818182,0.2727272727272727,0.0
+Mule__4397,0.25,,0.75,0.5,0.0
+Mule__4398,0.0,,0.5,0.16666666666666666,0.0
+Mule__4399,0.0,,0.6666666666666666,0.6666666666666666,0.0
+Mule__4400,0.08333333333333333,,0.0,0.25,0.0
+Mule__4401,0.3333333333333333,,0.3333333333333333,0.3333333333333333,0.0
+Mule__4403,0.0,,0.2,0.0,0.0
+Mule__4404,0.15384615384615385,,0.46153846153846156,0.3076923076923077,0.0
+Mule__4405,0.5,,1.0,0.0,0.0
+Mule__4406,0.45454545454545453,,0.6363636363636364,0.9090909090909091,0.0
+Mule__4407,0.0,,0.8,1.0,0.0
+Mule__4408,0.0,,1.0,0.08333333333333333,0.08333333333333333
+Mule__4409,0.0,,0.7272727272727273,0.09090909090909091,0.0
+Mule__4410,0.4,,1.0,0.0,0.0
+Mule__4411,0.0,,0.0,0.0,0.0
+Mule__4412,1.0,,0.0,1.0,0.0
+Mule__4413,0.0,,0.3333333333333333,0.0,0.0
+Mule__4414,0.0,,0.7142857142857143,0.14285714285714285,0.0
+Mule__4415,0.0,,0.2727272727272727,0.7272727272727273,0.0
+Mule__4416,0.25,,0.75,0.25,0.0
+Mule__4417,0.2,,0.8,0.8,0.0
+Mule__4419,0.0,,0.3333333333333333,0.0,0.0
+Mule__4420,0.0,,0.125,0.375,0.0
+Mule__4421,1.0,,0.0,0.0,0.0
+Mule__4422,0.1,,1.0,0.6,0.0
+Mule__4423,0.0,,0.5,0.0,0.0
+Mule__4424,0.0,,0.09090909090909091,0.36363636363636365,0.0
+Mule__4425,0.0,,0.0,0.0,0.0
+Mule__4427,0.0,,0.375,0.0,0.0
+Mule__4428,0.0,,0.0,0.14285714285714285,0.0
+Mule__4429,0.0,,0.07692307692307693,0.07692307692307693,0.0
+Mule__4430,0.2222222222222222,,0.2777777777777778,0.2777777777777778,0.0
+Mule__4432,0.0,,0.6666666666666666,0.2222222222222222,0.0
+Mule__4433,0.0,,0.2857142857142857,1.0,0.0
+Mule__4434,0.09090909090909091,,0.36363636363636365,0.45454545454545453,0.0
+Mule__4435,0.0,,1.0,0.2,0.0
+Mule__4436,0.0,,0.3157894736842105,0.3684210526315789,0.05263157894736842
+Mule__4437,0.06666666666666667,,0.7333333333333333,0.4666666666666667,0.0
+Mule__4438,0.0,,0.3333333333333333,0.5333333333333333,0.0
+Mule__4439,0.6666666666666666,,0.6666666666666666,0.0,0.0
+Mule__4440,0.3333333333333333,,0.7777777777777778,0.5555555555555556,0.0
+Mule__4441,0.2,,0.4,0.4,0.0
+Mule__4442,0.1,,0.3,0.2,0.0
+Mule__4443,0.0,,0.8333333333333334,0.5,0.08333333333333333
+Mule__4444,0.4,,0.8,0.4,0.0
+Mule__4445,0.2857142857142857,,0.7142857142857143,0.5714285714285714,0.0
+Mule__4446,1.0,,0.5833333333333334,0.3333333333333333,0.0
+Mule__4447,0.0,,0.7333333333333333,0.9333333333333333,0.0
+Mule__4448,0.08333333333333333,,0.8333333333333334,0.5,0.0
+Mule__4449,0.125,,0.8333333333333334,0.125,0.0
+Mule__4450,0.1,,0.55,0.5,0.0
+Mule__4452,0.0,,0.125,0.5,0.0
+Mule__4453,0.11764705882352941,,0.6470588235294118,0.23529411764705882,0.0
+Mule__4454,0.0,,0.16666666666666666,0.4166666666666667,0.0
+Mule__4465,0.3333333333333333,,0.3333333333333333,0.5,0.0
+Mule__4466,0.09090909090909091,,0.8181818181818182,0.36363636363636365,0.0
+Mule__4467,0.15384615384615385,,1.0,0.6153846153846154,0.0
+Mule__4468,0.0,,1.0,0.0,0.0
+Mule__4470,0.0,,0.8,0.4,0.0
+Mule__4472,0.0,,0.7777777777777778,0.7777777777777778,0.0
+Mule__4473,0.2,,0.6,0.2,0.0
+Mule__4474,0.0,,1.0,0.0,0.0
+Mule__4475,0.0,,0.25,0.0,0.0
+Mule__4477,1.0,,1.0,1.0,0.0
+Mule__4478,0.5,,1.0,0.5,0.0
+Mule__4479,0.0,,1.0,0.0,0.0
+Mule__4480,0.0,,1.0,0.5,0.0
+Mule__4481,0.25,,0.0,0.75,0.0
+Mule__4500,0.2,,1.0,0.4,0.0
+Mule__4501,0.2,,0.0,0.4,0.0
+Mule__4502,0.0,,1.0,0.0,0.0
+Mule__4503,0.16666666666666666,,0.0,0.3333333333333333,0.0
+Mule__4505,0.5,,0.0,0.0,0.5
+Sonatype Nexus__122,0.0,,0.0,0.0,0.0
+Sonatype Nexus__123,0.0,,0.0,0.0,0.0
+Sonatype Nexus__124,0.0,,0.0,0.0,0.0
+Sonatype Nexus__125,0.0,,1.0,0.0,0.0
+Sonatype Nexus__127,0.0,,0.0,0.0,0.0
+Sonatype Nexus__128,0.0,,0.0,0.0,0.0
+Sonatype Nexus__129,0.0,,0.0,1.0,0.0
+Sonatype Nexus__130,1.0,,1.0,0.0,0.0
+Sonatype Nexus__132,0.0,,0.0,0.0,0.0
+Sonatype Nexus__133,0.25,,0.0,0.0,0.0
+Sonatype Nexus__140,0.0,,0.0,0.0,0.0
+Sonatype Nexus__148,0.0,,0.0,0.0,0.0
+Sonatype Nexus__149,0.5,,0.5,0.0,0.0
+Sonatype Nexus__150,0.3333333333333333,,0.16666666666666666,0.0,0.0
+Sonatype Nexus__152,0.0,,0.0,0.3333333333333333,0.0
+Sonatype Nexus__154,0.0,,1.0,0.0,0.0
+Sonatype Nexus__158,1.0,,1.0,0.0,0.0
+Sonatype Nexus__159,0.375,,1.0,0.125,0.0
+Sonatype Nexus__160,0.5,,0.0,0.5,0.0
+Sonatype Nexus__161,0.0,,0.3333333333333333,0.0,0.0
+Sonatype Nexus__163,0.375,,0.25,0.0,0.0
+Sonatype Nexus__165,0.0,,0.0,0.0,0.0
+Sonatype Nexus__166,0.6666666666666666,,0.3333333333333333,0.0,0.0
+Sonatype Nexus__167,0.2857142857142857,,0.42857142857142855,0.0,0.0
+Sonatype Nexus__168,0.16666666666666666,,0.6666666666666666,0.0,0.0
+Sonatype Nexus__169,1.0,,0.6666666666666666,0.0,0.0
+Sonatype Nexus__170,1.0,,1.0,0.0,0.0
+Sonatype Nexus__171,0.5555555555555556,,0.2222222222222222,0.0,0.0
+Sonatype Nexus__172,1.0,,1.0,0.0,0.0
+Sonatype Nexus__174,1.0,,0.0,0.0,0.0
+Sonatype Nexus__175,1.0,,0.0,0.0,0.0
+Sonatype Nexus__176,0.5,,0.0,0.0,0.0
+Sonatype Nexus__177,0.0,,1.0,0.0,0.0
+Sonatype Nexus__178,1.0,,0.75,0.25,0.0
+Sonatype Nexus__180,1.0,,0.4,0.0,0.0
+Sonatype Nexus__181,1.0,,0.16666666666666666,0.0,0.0
+Sonatype Nexus__187,0.8,,0.0,0.0,0.0
+Sonatype Nexus__188,1.0,,0.3333333333333333,0.0,0.0
+Sonatype Nexus__189,0.6666666666666666,,0.0,0.0,0.0
+Sonatype Nexus__190,0.0,,1.0,0.0,0.0
+Sonatype Nexus__195,1.0,,1.0,0.0,0.0
+Sonatype Nexus__196,0.8333333333333334,,1.0,0.0,0.0
+Sonatype Nexus__197,0.6666666666666666,,0.3333333333333333,0.0,0.0
+Sonatype Nexus__198,0.3333333333333333,,0.6666666666666666,0.0,0.0
+Sonatype Nexus__200,0.75,,0.75,0.0,0.0
+Sonatype Nexus__201,0.6,,1.0,0.0,0.0
+Sonatype Nexus__202,0.3333333333333333,,0.6666666666666666,0.0,0.0
+Sonatype Nexus__203,0.0,,0.0,0.0,0.0
+Sonatype Nexus__204,1.0,,0.0,1.0,0.0
+Sonatype Nexus__205,0.3333333333333333,,0.8333333333333334,0.0,0.0
+Sonatype Nexus__206,0.75,,1.0,0.0,0.0
+Sonatype Nexus__207,0.0,,1.0,0.0,0.0
+Sonatype Nexus__208,0.6666666666666666,,1.0,0.0,0.0
+Sonatype Nexus__209,1.0,,1.0,0.0,0.0
+Sonatype Nexus__210,0.5714285714285714,,1.0,0.0,0.0
+Sonatype Nexus__212,0.5,,0.5,0.0,0.0
+Sonatype Nexus__213,0.7142857142857143,,0.7142857142857143,0.0,0.0
+Sonatype Nexus__214,0.5,,0.5,0.0,0.0
+Sonatype Nexus__215,1.0,,0.75,0.0,0.0
+Sonatype Nexus__216,1.0,,0.0,0.15384615384615385,0.0
+Sonatype Nexus__218,1.0,,0.3333333333333333,0.0,0.0
+Sonatype Nexus__219,0.5,,1.0,0.0,0.0
+Sonatype Nexus__220,0.875,,0.875,0.125,0.0
+Sonatype Nexus__221,0.8571428571428571,,1.0,0.0,0.0
+Sonatype Nexus__222,0.3,,0.55,0.0,0.0
+Sonatype Nexus__223,0.0,,0.0,0.0,0.0
+Sonatype Nexus__225,1.0,,0.75,0.125,0.0
+Sonatype Nexus__226,0.7142857142857143,,0.8571428571428571,0.0,0.0
+Sonatype Nexus__227,1.0,,1.0,0.0,0.0
+Sonatype Nexus__228,1.0,,0.9285714285714286,0.0,0.0
+Sonatype Nexus__229,1.0,,0.6666666666666666,0.0,0.0
+Sonatype Nexus__230,0.875,,0.875,0.041666666666666664,0.0
+Sonatype Nexus__231,1.0,,0.7857142857142857,0.0,0.0
+Sonatype Nexus__232,1.0,,0.8888888888888888,0.0,0.0
+Sonatype Nexus__233,1.0,,0.9166666666666666,0.16666666666666666,0.0
+Sonatype Nexus__234,0.9230769230769231,,0.23076923076923078,0.15384615384615385,0.0
+Sonatype Nexus__235,0.9166666666666666,,0.9166666666666666,0.0,0.0
+Sonatype Nexus__236,0.3333333333333333,,0.3333333333333333,0.0,0.0
+Sonatype Nexus__237,1.0,,0.0,0.3333333333333333,0.0
+Sonatype Nexus__239,0.6666666666666666,,0.1111111111111111,0.0,0.0
+Sonatype Nexus__242,1.0,,1.0,0.0,0.0
+Sonatype Nexus__243,0.75,,0.25,0.25,0.0
+Sonatype Nexus__246,0.0,,0.0,0.0,1.0
+Sonatype Nexus__248,1.0,,1.0,0.2857142857142857,0.0
+Sonatype Nexus__250,0.75,,1.0,0.25,0.0
+Sonatype Nexus__251,0.25,,0.75,0.0,0.0
+Sonatype Nexus__252,0.16666666666666666,,0.5,0.16666666666666666,0.0
+Sonatype Nexus__253,0.0,,1.0,0.0,0.0
+Sonatype Nexus__254,0.5,,1.0,0.0,0.0
+Sonatype Nexus__255,0.6,,0.8,0.2,0.0
+Sonatype Nexus__256,0.6,,1.0,0.0,0.0
+Sonatype Nexus__257,0.2222222222222222,,1.0,0.0,0.0
+Sonatype Nexus__258,0.0,,0.8888888888888888,0.1111111111111111,0.0
+Sonatype Nexus__259,1.0,,0.5,0.5,0.0
+Sonatype Nexus__260,0.0,,0.6666666666666666,0.2222222222222222,0.0
+Sonatype Nexus__261,0.0,,0.175,0.0,0.0
+Sonatype Nexus__262,0.12903225806451613,,0.967741935483871,0.22580645161290322,0.0
+Spring DataCass__116,1.0,,1.0,0.0,0.0
+Spring DataCass__117,1.0,,1.0,0.16666666666666666,0.0
+Spring DataCass__118,0.0,,1.0,0.3333333333333333,0.0
+Spring DataCass__119,0.0,,1.0,0.0,0.0
+Spring DataCass__69,0.0,,0.0,0.0,0.0
+Spring DataCass__70,0.0,,0.0,0.0,0.0
+Spring DataCass__71,0.0,,0.0,0.0,0.0
+Spring DataCass__72,0.0,,0.0,0.0,0.0
+Spring DataCass__79,0.0,,1.0,0.14285714285714285,0.8571428571428571
+Spring DataCass__82,0.0,,0.0,0.0,0.0
+Spring DataCass__86,0.058823529411764705,,0.0,0.0,0.0
+Spring DataCass__87,0.0,,1.0,0.0,0.0
+Spring DataCass__88,0.0,,1.0,0.0,0.0
+Spring DataCass__92,0.25,,0.0,0.0,0.0
+Spring DataCass__93,0.0,,1.0,0.0,0.0
+Spring DataCass__94,0.5,,1.0,0.0,0.0
+Spring XD__1,1.0,,0.3333333333333333,0.0,0.0
+Spring XD__10,0.5555555555555556,,0.8148148148148148,0.0,0.0
+Spring XD__11,0.8484848484848485,,0.8787878787878788,0.030303030303030304,0.0
+Spring XD__12,0.6774193548387096,,0.9354838709677419,0.0,0.0
+Spring XD__13,0.29411764705882354,,0.6470588235294118,0.0,0.0
+Spring XD__14,0.375,,0.75,0.0,0.08333333333333333
+Spring XD__15,0.2777777777777778,,0.9444444444444444,0.0,0.0
+Spring XD__16,0.6956521739130435,,0.9130434782608695,0.043478260869565216,0.0
+Spring XD__17,0.9,,0.3,0.0,0.0
+Spring XD__18,0.8928571428571429,,0.35714285714285715,0.03571428571428571,0.0
+Spring XD__19,0.16129032258064516,,0.4838709677419355,0.0,0.03225806451612903
+Spring XD__2,1.0,,0.0,0.0,0.0
+Spring XD__20,0.32,,0.28,0.04,0.12
+Spring XD__21,0.23333333333333334,,0.5666666666666667,0.0,0.0
+Spring XD__22,0.24,,0.4,0.0,0.0
+Spring XD__23,0.13636363636363635,,0.45454545454545453,0.0,0.0
+Spring XD__24,0.0,,0.5,0.0,0.0
+Spring XD__25,0.0,,0.7777777777777778,0.0,0.0
+Spring XD__26,0.375,,0.75,0.041666666666666664,0.0
+Spring XD__27,0.2,,0.5666666666666667,0.0,0.03333333333333333
+Spring XD__28,0.42105263157894735,,0.8157894736842105,0.0,0.0
+Spring XD__29,0.4642857142857143,,0.6071428571428571,0.0,0.0
+Spring XD__3,1.0,,0.25,0.0,0.0
+Spring XD__30,0.8823529411764706,,0.2647058823529412,0.0,0.0
+Spring XD__31,0.12121212121212122,,0.6363636363636364,0.0,0.0
+Spring XD__32,0.8461538461538461,,1.0,0.15384615384615385,0.0
+Spring XD__33,0.26666666666666666,,1.0,0.0,0.0
+Spring XD__34,0.46153846153846156,,0.9230769230769231,0.15384615384615385,0.0
+Spring XD__35,1.0,,0.8235294117647058,0.20588235294117646,0.0
+Spring XD__36,1.0,,0.5925925925925926,0.3333333333333333,0.0
+Spring XD__37,1.0,,1.0,0.07692307692307693,0.0
+Spring XD__38,0.8823529411764706,,1.0,0.058823529411764705,0.0
+Spring XD__39,1.0,,1.0,0.125,0.0
+Spring XD__4,0.2,,0.4,0.0,0.0
+Spring XD__40,1.0,,0.9393939393939394,0.12121212121212122,0.0
+Spring XD__41,0.9361702127659575,,0.9787234042553191,0.02127659574468085,0.0
+Spring XD__42,0.6666666666666666,,1.0,0.06666666666666667,0.0
+Spring XD__43,1.0,,0.9375,0.0,0.0
+Spring XD__44,1.0,,1.0,0.08333333333333333,0.0
+Spring XD__45,1.0,,1.0,0.0,0.0
+Spring XD__46,0.0,,1.0,0.0,0.0
+Spring XD__47,0.0,,1.0,0.0,0.0
+Spring XD__48,0.0,,1.0,0.06818181818181818,0.0
+Spring XD__49,0.0,,1.0,0.04,0.0
+Spring XD__5,0.8333333333333334,,0.8333333333333334,0.0,0.0
+Spring XD__50,0.0,,1.0,0.0625,0.0
+Spring XD__51,0.05555555555555555,,1.0,0.0,0.0
+Spring XD__52,0.0,,1.0,0.0,0.0
+Spring XD__53,0.0,,1.0,0.0,0.0
+Spring XD__54,0.125,,0.5,0.0,0.0
+Spring XD__55,0.0,,0.8823529411764706,0.0,0.0
+Spring XD__56,0.0,,1.0,0.0,0.0
+Spring XD__57,0.0,,1.0,0.0,0.0
+Spring XD__58,0.07142857142857142,,1.0,0.0,0.0
+Spring XD__59,0.0,,1.0,0.0,0.0
+Spring XD__6,0.2413793103448276,,0.7241379310344828,0.0,0.0
+Spring XD__60,0.0,,1.0,0.0,0.0
+Spring XD__61,0.0,,1.0,0.0,0.0
+Spring XD__62,0.0,,1.0,0.0,0.0
+Spring XD__63,0.14285714285714285,,1.0,0.0,0.0
+Spring XD__64,1.0,,1.0,0.05263157894736842,0.0
+Spring XD__65,0.7272727272727273,,1.0,0.09090909090909091,0.0
+Spring XD__7,0.18421052631578946,,0.5263157894736842,0.0,0.0
+Spring XD__8,0.1282051282051282,,0.6410256410256411,0.0,0.0
+Spring XD__9,0.3333333333333333,,0.5333333333333333,0.0,0.0
+The Titanium SDK__4671,0.8571428571428571,,0.0,0.09523809523809523,0.0
+The Titanium SDK__4673,0.8421052631578947,,0.0,0.15789473684210525,0.0
+The Titanium SDK__4675,0.7647058823529411,,0.0,0.11764705882352941,0.0
+The Titanium SDK__4676,1.0,,0.0,0.5,0.0
+The Titanium SDK__4677,0.0,,0.0,1.0,0.0
+The Titanium SDK__4678,0.8666666666666667,,0.0,0.06666666666666667,0.0
+The Titanium SDK__4679,0.3333333333333333,,0.0,0.3333333333333333,0.0
+The Titanium SDK__4680,1.0,,0.0,0.0,0.0
+The Titanium SDK__4681,0.9354838709677419,,0.0,0.06451612903225806,0.0
+The Titanium SDK__4682,0.0,,0.0,1.0,0.0
+The Titanium SDK__4684,1.0,,0.0,0.0,0.0
+The Titanium SDK__4686,0.8461538461538461,,0.23076923076923078,0.07692307692307693,0.0
+The Titanium SDK__4687,0.8333333333333334,,0.041666666666666664,0.041666666666666664,0.0
+The Titanium SDK__4688,0.8095238095238095,,0.0,0.09523809523809523,0.0
+The Titanium SDK__4689,0.5,,0.0,0.5,0.0
+The Titanium SDK__4690,0.8333333333333334,,0.0,0.05555555555555555,0.0
+The Titanium SDK__4691,0.8666666666666667,,0.6,0.13333333333333333,0.0
+The Titanium SDK__4692,0.6,,0.8,0.0,0.0
+The Titanium SDK__4693,0.875,,0.1875,0.0625,0.0
+The Titanium SDK__4694,0.46153846153846156,,0.46153846153846156,0.019230769230769232,0.0
+The Titanium SDK__4695,0.17777777777777778,,0.0,0.0,0.0
+The Titanium SDK__4696,0.22727272727272727,,0.5227272727272727,0.045454545454545456,0.0
+The Titanium SDK__4697,0.0,,0.0,0.0,0.0
+The Titanium SDK__4698,0.0,,1.0,0.043478260869565216,0.0
+The Titanium SDK__4699,0.0,,0.0,0.0,0.125
+The Titanium SDK__4701,0.0,,1.0,0.045454545454545456,0.0
+The Titanium SDK__4702,0.5490196078431373,,0.39215686274509803,0.09803921568627451,0.0
+The Titanium SDK__4704,0.28,,0.84,0.0,0.0
+The Titanium SDK__4705,0.5,,0.0,0.0,0.0
+The Titanium SDK__4706,1.0,,0.0,1.0,0.0
+The Titanium SDK__4707,0.5185185185185185,,0.0,0.1111111111111111,0.0
+The Titanium SDK__4709,0.45,,0.0,0.15,0.0
+The Titanium SDK__4710,0.7096774193548387,,0.0,0.22580645161290322,0.0
+The Titanium SDK__4711,0.7333333333333333,,0.0,0.0,0.0
+The Titanium SDK__4712,0.71875,,0.0,0.0,0.0
+The Titanium SDK__4713,0.5384615384615384,,0.2564102564102564,0.05128205128205128,0.0
+The Titanium SDK__4714,0.0,,0.0,0.0,0.0
+The Titanium SDK__4715,0.6590909090909091,,0.3409090909090909,0.045454545454545456,0.0
+The Titanium SDK__4717,0.358974358974359,,0.0,0.10256410256410256,0.0
+The Titanium SDK__4718,0.36666666666666664,,0.5333333333333333,0.1,0.0
+The Titanium SDK__4719,0.24,,0.0,0.16,0.0
+The Titanium SDK__4720,0.5,,0.0,0.07142857142857142,0.0
+The Titanium SDK__4721,0.5833333333333334,,0.08333333333333333,0.08333333333333333,0.0
+The Titanium SDK__4722,0.2,,0.0,0.2,0.0
+The Titanium SDK__4723,0.6382978723404256,,0.3829787234042553,0.14893617021276595,0.0
+The Titanium SDK__4724,0.4888888888888889,,0.0,0.08888888888888889,0.0
+The Titanium SDK__4727,0.5,,0.5,1.0,0.0
+The Titanium SDK__4728,0.7142857142857143,,0.0,0.0,0.0
+The Titanium SDK__4729,1.0,,0.0,0.0,0.0
+The Titanium SDK__4730,0.5862068965517241,,0.0,0.034482758620689655,0.0
+The Titanium SDK__4731,0.3181818181818182,,0.18181818181818182,0.13636363636363635,0.22727272727272727
+The Titanium SDK__4732,0.0,,1.0,0.0,0.0
+The Titanium SDK__4733,0.12,,0.0,0.12,0.0
+The Titanium SDK__4734,0.06451612903225806,,0.0,0.0,0.0
+The Titanium SDK__4736,0.0,,0.0,0.0,0.0
+The Titanium SDK__4737,0.20689655172413793,,0.0,0.10344827586206896,0.0
+The Titanium SDK__4739,0.21875,,0.0,0.0625,0.0
+The Titanium SDK__4740,0.0,,0.0,0.0,0.0
+The Titanium SDK__4741,0.1,,0.1,0.0,0.0
+The Titanium SDK__4742,0.23076923076923078,,0.0,0.0,0.0
+The Titanium SDK__4744,0.9387755102040817,,0.0,0.04081632653061224,0.0
+The Titanium SDK__4745,0.06896551724137931,,0.0,0.0,0.8620689655172413
+The Titanium SDK__4746,0.9459459459459459,,0.0,0.04054054054054054,0.0
+The Titanium SDK__4749,0.0,,0.0,0.0,0.0
+The Titanium SDK__4756,0.9473684210526315,,0.0,0.0,0.0
+The Titanium SDK__4757,1.0,,0.0,0.0,0.0
+The Titanium SDK__4759,0.7142857142857143,,0.0,0.2857142857142857,0.0
+The Titanium SDK__4760,0.3157894736842105,,0.0,0.42105263157894735,0.0
+The Titanium SDK__4763,1.0,,0.0,0.0,0.0
+The Titanium SDK__4764,0.0,,0.0,0.6666666666666666,0.0
+The Titanium SDK__4765,1.0,,0.0,0.0,0.0
+The Titanium SDK__4766,0.0,,0.0,0.0,0.0
+The Titanium SDK__4767,0.17391304347826086,,0.0,0.17391304347826086,0.0
+The Titanium SDK__4768,0.0,,0.0,0.5,0.0
+The Titanium SDK__4771,0.0,,0.0,0.625,0.0
+The Titanium SDK__4772,1.0,,0.0,0.0,0.0
+The Titanium SDK__4777,0.3333333333333333,,0.0,0.5,0.0
+The Titanium SDK__4778,0.4166666666666667,,0.0,0.08333333333333333,0.0
+The Titanium SDK__4779,0.5333333333333333,1.0,0.0,0.1,0.0
+The Titanium SDK__4780,0.6,,0.0,0.2,0.0
+The Titanium SDK__4782,0.6666666666666666,,0.0,0.5,0.0
+The Titanium SDK__4783,0.5,,0.0,0.1875,0.0
+The Titanium SDK__4787,0.5454545454545454,,0.0,0.18181818181818182,0.0
+The Titanium SDK__4789,0.6,,0.0,0.6,0.0
+The Titanium SDK__4790,0.6097560975609756,,0.975609756097561,0.14634146341463414,0.0
+The Titanium SDK__4791,0.7058823529411765,,0.8823529411764706,0.08823529411764706,0.0
+The Titanium SDK__4793,0.7,,0.2,0.2,0.0
+The Titanium SDK__4794,0.3333333333333333,,0.25,0.08333333333333333,0.0
+The Titanium SDK__4796,1.0,,0.0,0.0,0.0
+The Titanium SDK__4797,0.3076923076923077,,0.0,0.15384615384615385,0.0
+The Titanium SDK__4798,0.5471698113207547,,0.7735849056603774,0.2641509433962264,0.0
+The Titanium SDK__4799,1.0,,0.5,0.0,0.0
+The Titanium SDK__4800,0.0,,0.0,0.6666666666666666,0.0
+The Titanium SDK__4801,0.0,,0.0,1.0,0.0
+The Titanium SDK__4802,0.375,,0.375,0.0,0.0
+The Titanium SDK__4804,0.6428571428571429,,0.03571428571428571,0.32142857142857145,0.0
+The Titanium SDK__4805,0.5714285714285714,,0.14285714285714285,0.2857142857142857,0.0
+The Titanium SDK__4806,1.0,,1.0,0.0,0.0
+The Titanium SDK__4807,0.6,,0.0,0.0,0.0
+The Titanium SDK__4808,0.5454545454545454,,0.0,0.36363636363636365,0.0
+The Titanium SDK__4809,1.0,,0.0,0.0,0.0
+The Titanium SDK__4810,0.5714285714285714,,0.0,0.42857142857142855,0.0
+The Titanium SDK__4811,0.3333333333333333,,0.0,0.06666666666666667,0.0
+The Titanium SDK__4812,1.0,,0.5,0.0,0.0
+The Titanium SDK__4813,0.125,,0.0,0.0,0.0
+The Titanium SDK__4814,0.9375,,0.5,0.125,0.0
+The Titanium SDK__4815,0.21428571428571427,,0.07142857142857142,0.07142857142857142,0.0
+The Titanium SDK__4816,0.6,,0.2,1.0,0.0
+The Titanium SDK__4817,0.3333333333333333,,0.0,0.3333333333333333,0.0
+The Titanium SDK__4818,0.391304347826087,,0.0,0.21739130434782608,0.043478260869565216
+The Titanium SDK__4819,0.8333333333333334,,0.125,0.20833333333333334,0.0
+The Titanium SDK__4820,0.5,,0.5,0.3333333333333333,0.0
+The Titanium SDK__4821,0.15,,0.15,0.2,0.1
+The Titanium SDK__4822,0.7777777777777778,,0.2777777777777778,0.1111111111111111,0.0
+The Titanium SDK__4823,0.3333333333333333,,0.0,0.3333333333333333,0.0
+The Titanium SDK__4824,0.9777777777777777,,0.15555555555555556,0.044444444444444446,0.0
+The Titanium SDK__4825,0.5,,0.0,0.0,0.0
+The Titanium SDK__4827,0.3333333333333333,,0.0,0.3333333333333333,0.0
+The Titanium SDK__4828,0.3684210526315789,,0.0,0.5789473684210527,0.0
+The Titanium SDK__4829,0.5428571428571428,1.0,0.34285714285714286,0.34285714285714286,0.0
+The Titanium SDK__4830,0.47058823529411764,,0.17647058823529413,0.29411764705882354,0.0
+The Titanium SDK__4831,0.2,,0.13333333333333333,0.4,0.0
+The Titanium SDK__4832,0.782608695652174,,0.4782608695652174,0.30434782608695654,0.0
+The Titanium SDK__4833,0.6666666666666666,,0.0,0.3333333333333333,0.0
+The Titanium SDK__4834,0.5,,0.0,1.0,0.0
+The Titanium SDK__4835,0.0,,1.0,0.0,0.0
+The Titanium SDK__4836,0.7368421052631579,,0.2631578947368421,0.3157894736842105,0.0
+The Titanium SDK__4837,0.4444444444444444,,0.05555555555555555,0.3333333333333333,0.0
+The Titanium SDK__4838,0.25,,0.0,0.0,0.375
+The Titanium SDK__4839,0.7142857142857143,,0.0,0.7142857142857143,0.0
+The Titanium SDK__4840,0.5909090909090909,,0.13636363636363635,0.4090909090909091,0.0
+The Titanium SDK__4842,0.4642857142857143,,0.5714285714285714,0.2857142857142857,0.0
+The Titanium SDK__4844,0.0,,0.0,0.0,0.0
+The Titanium SDK__4846,0.4,,0.1,0.45,0.0
+The Titanium SDK__4847,0.9,,0.0,0.15,0.0
+The Titanium SDK__4848,0.0,,0.0,0.0,0.0
+The Titanium SDK__4849,0.35,,0.35,0.35,0.0
+The Titanium SDK__4850,0.35,,0.0,0.45,0.0
+The Titanium SDK__4851,0.48,,0.12,0.4,0.0
+The Titanium SDK__4852,0.4,,0.2,0.0,0.0
+The Titanium SDK__4854,0.5833333333333334,,0.16666666666666666,0.4166666666666667,0.0
+The Titanium SDK__4855,0.4,,0.6,0.0,0.0
+The Titanium SDK__4856,0.6666666666666666,,0.3333333333333333,0.0,0.0
+The Titanium SDK__4857,0.5789473684210527,,0.15789473684210525,0.10526315789473684,0.0
+The Titanium SDK__4858,0.6666666666666666,,0.0,0.0,0.0
+The Titanium SDK__4859,1.0,,0.6666666666666666,0.0,0.0
+The Titanium SDK__4860,0.6818181818181818,1.0,0.3181818181818182,0.09090909090909091,0.0
+The Titanium SDK__4862,0.9166666666666666,,0.0,0.08333333333333333,0.0
+The Titanium SDK__4863,0.5,,0.0,0.0,0.0
+The Titanium SDK__4864,0.9,,0.2,0.1,0.0
+The Titanium SDK__4865,1.0,,0.0,0.0,0.0
+The Titanium SDK__4866,0.7647058823529411,,0.23529411764705882,0.23529411764705882,0.0
+The Titanium SDK__4867,0.2222222222222222,,0.6666666666666666,0.0,0.0
+The Titanium SDK__4868,0.6666666666666666,,0.0,0.5,0.0
+The Titanium SDK__4869,0.0,,0.0,0.0,0.0
+The Titanium SDK__4870,1.0,,0.4444444444444444,0.0,0.0
+The Titanium SDK__4871,1.0,,0.0,0.0,0.0
+The Titanium SDK__4872,0.7857142857142857,,0.2857142857142857,0.35714285714285715,0.0
+The Titanium SDK__4873,1.0,,0.1111111111111111,0.1111111111111111,0.0
+The Titanium SDK__4874,1.0,,0.0,0.5,0.0
+The Titanium SDK__4875,1.0,,0.0,0.5555555555555556,0.0
+The Titanium SDK__4876,0.5333333333333333,,0.0,0.4,0.0
+The Titanium SDK__4878,0.6666666666666666,,0.0,0.3333333333333333,0.0
+The Titanium SDK__4879,0.8421052631578947,,0.05263157894736842,0.5789473684210527,0.0
+The Titanium SDK__4880,0.18181818181818182,,0.6363636363636364,0.0,0.0
+The Titanium SDK__4881,0.9411764705882353,,0.17647058823529413,0.47058823529411764,0.0
+The Titanium SDK__4883,0.8181818181818182,,0.5454545454545454,0.0,0.0
+The Titanium SDK__4884,0.8888888888888888,,0.2222222222222222,0.4444444444444444,0.0
+The Titanium SDK__4885,0.9,,1.0,0.3,0.0
+The Titanium SDK__4886,0.5454545454545454,,0.45454545454545453,0.2727272727272727,0.0
+The Titanium SDK__4887,0.875,,0.125,0.3125,0.0
+The Titanium SDK__4888,0.8571428571428571,,0.5714285714285714,0.0,0.0
+The Titanium SDK__4889,0.5,,0.5714285714285714,0.0,0.0
+The Titanium SDK__4890,0.7647058823529411,,0.23529411764705882,0.4117647058823529,0.0
+The Titanium SDK__4891,1.0,,0.0,0.0,0.0
+The Titanium SDK__4894,0.9230769230769231,,0.46153846153846156,0.0,0.0
+The Titanium SDK__4895,1.0,,0.75,0.25,0.0
+The Titanium SDK__4896,0.6875,,0.875,0.0625,0.0
+The Titanium SDK__4897,0.9333333333333333,,0.13333333333333333,0.06666666666666667,0.0
+The Titanium SDK__4898,1.0,,0.0,0.0,0.0
+The Titanium SDK__4899,0.6,,0.4,0.0,0.0
+The Titanium SDK__4900,0.6,,0.6,0.2,0.0
+The Titanium SDK__4901,0.9166666666666666,,0.5833333333333334,0.16666666666666666,0.0
+The Titanium SDK__4902,1.0,,0.06666666666666667,0.2,0.0
+The Titanium SDK__4903,0.9090909090909091,,0.18181818181818182,0.09090909090909091,0.0
+The Titanium SDK__4904,1.0,,0.3333333333333333,0.0,0.0
+The Titanium SDK__4905,1.0,,0.8,0.4,0.0
+The Titanium SDK__4906,1.0,,0.2222222222222222,0.2222222222222222,0.0
+The Titanium SDK__4907,0.75,,0.75,0.0,0.0
+The Titanium SDK__4908,0.7777777777777778,,0.2222222222222222,0.3888888888888889,0.0
+The Titanium SDK__4909,0.75,,0.5,0.25,0.0
+The Titanium SDK__4910,0.625,,1.0,0.25,0.0
+The Titanium SDK__4911,0.8571428571428571,,0.2857142857142857,0.14285714285714285,0.0
+The Titanium SDK__4913,0.0,,0.0,1.0,0.0
+The Titanium SDK__4915,0.75,,0.0,0.75,0.0
+The Titanium SDK__4916,0.7142857142857143,,0.42857142857142855,0.35714285714285715,0.0
+The Titanium SDK__4917,0.75,,0.0,0.0,0.0
+The Titanium SDK__4918,1.0,,0.0,0.0,0.0
+The Titanium SDK__4919,0.5,,0.0,0.0,0.5
+The Titanium SDK__4920,0.8666666666666667,,0.4,0.3333333333333333,0.0
+The Titanium SDK__4921,1.0,,0.75,0.0,0.0
+The Titanium SDK__4922,0.85,,0.4,0.15,0.0
+The Titanium SDK__4923,0.8571428571428571,,0.2857142857142857,0.0,0.0
+The Titanium SDK__4924,1.0,,0.0,0.4,0.0
+The Titanium SDK__4925,0.9285714285714286,,0.5,0.14285714285714285,0.0
+The Titanium SDK__4927,1.0,,0.5,0.0,0.0
+The Titanium SDK__4928,1.0,,0.17647058823529413,0.29411764705882354,0.0
+The Titanium SDK__4929,0.7368421052631579,,0.47368421052631576,0.0,0.0
+The Titanium SDK__4930,1.0,,1.0,0.4,0.0
+The Titanium SDK__4931,1.0,,0.8,0.4,0.0
+The Titanium SDK__4932,0.631578947368421,1.0,0.5789473684210527,0.2631578947368421,0.05263157894736842
+The Titanium SDK__4933,0.90625,,0.65625,0.5,0.0
+The Titanium SDK__4934,0.7083333333333334,,0.2916666666666667,0.20833333333333334,0.0
+The Titanium SDK__4935,1.0,,0.0625,0.4375,0.0
+The Titanium SDK__4936,1.0,,0.75,1.0,0.0
+The Titanium SDK__4937,0.6666666666666666,,0.6666666666666666,0.16666666666666666,0.0
+The Titanium SDK__4938,0.3076923076923077,,0.15384615384615385,0.15384615384615385,0.0
+The Titanium SDK__4939,0.9130434782608695,,0.34782608695652173,0.13043478260869565,0.0
+The Titanium SDK__4940,0.9047619047619048,,0.7619047619047619,0.23809523809523808,0.0
+The Titanium SDK__4941,0.68,,0.16,0.6,0.0
+The Titanium SDK__4942,1.0,,0.6666666666666666,0.0,0.0
+The Titanium SDK__4943,1.0,,0.5,0.0,0.0
+The Titanium SDK__4944,1.0,,0.0,0.0,0.0
+The Titanium SDK__4945,1.0,,0.07142857142857142,0.0,0.0
+The Titanium SDK__4946,0.5,,0.5,0.5,0.0
+The Titanium SDK__4947,0.5,,0.25,0.25,0.0
+The Titanium SDK__4948,0.5238095238095238,,0.047619047619047616,0.23809523809523808,0.0
+The Titanium SDK__4949,0.5,,0.0,0.0,0.0
+The Titanium SDK__4950,0.9565217391304348,,0.0,0.043478260869565216,0.0
+The Titanium SDK__4952,1.0,,0.4074074074074074,0.14814814814814814,0.0
+The Titanium SDK__4954,1.0,,0.0,0.0,0.0
+The Titanium SDK__4956,1.0,,0.0,0.0,0.0
+The Titanium SDK__4957,1.0,,0.0,0.0,0.0
+The Titanium SDK__4958,1.0,,0.5,0.3333333333333333,0.0
+The Titanium SDK__4959,1.0,,0.375,0.125,0.125
+The Titanium SDK__4962,0.8333333333333334,1.0,0.5833333333333334,0.4166666666666667,0.0
+The Titanium SDK__4965,0.9090909090909091,,0.0,0.36363636363636365,0.0
+The Titanium SDK__4967,1.0,,1.0,0.0,0.0
+The Titanium SDK__4968,1.0,,1.0,0.0,0.0
+The Titanium SDK__4969,1.0,,1.0,0.0,0.0
+The Titanium SDK__4970,1.0,,1.0,0.0,0.0
+Titanium Mobile Platform__1001,0.75,,0.0,0.0,0.0
+Titanium Mobile Platform__1002,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__1003,0.0,,0.0,0.0,0.0
+Titanium Mobile Platform__1005,0.0,,0.0,0.0,0.0
+Titanium Mobile Platform__1006,0.8846153846153846,,0.0,0.0,0.038461538461538464
+Titanium Mobile Platform__1008,0.3,,0.8,0.1,0.0
+Titanium Mobile Platform__1010,0.0,,1.0,0.0,0.0
+Titanium Mobile Platform__1015,0.0,,0.0,0.0,0.0
+Titanium Mobile Platform__1016,0.0,,0.0,0.0,0.0
+Titanium Mobile Platform__1017,0.0,,0.0,0.0,0.0
+Titanium Mobile Platform__1018,0.0,,0.0,0.0,0.0
+Titanium Mobile Platform__1020,0.0,,0.0,0.0,0.0
+Titanium Mobile Platform__1022,0.0,,0.0,0.0,0.0
+Titanium Mobile Platform__1023,0.3333333333333333,,0.0,0.16666666666666666,0.3333333333333333
+Titanium Mobile Platform__1024,0.1,,0.0,0.0,0.0
+Titanium Mobile Platform__1027,0.07692307692307693,,0.0,0.0,0.0
+Titanium Mobile Platform__1029,0.0,,0.0,0.0,0.5
+Titanium Mobile Platform__1035,1.0,,0.0,0.3333333333333333,0.0
+Titanium Mobile Platform__1036,1.0,,0.0,1.0,0.0
+Titanium Mobile Platform__1037,1.0,,0.6666666666666666,0.16666666666666666,0.0
+Titanium Mobile Platform__1039,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__1040,0.25,,0.5,0.0,0.0
+Titanium Mobile Platform__1041,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__1042,0.3333333333333333,,0.0,0.0,0.0
+Titanium Mobile Platform__1043,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__1044,1.0,,0.7142857142857143,0.0,0.0
+Titanium Mobile Platform__1045,1.0,,0.11764705882352941,0.23529411764705882,0.0
+Titanium Mobile Platform__1046,0.5,,0.0,0.0,0.0
+Titanium Mobile Platform__1047,0.75,,1.0,0.75,0.0
+Titanium Mobile Platform__1048,1.0,,0.5,0.5,0.0
+Titanium Mobile Platform__1049,1.0,,0.8,0.0,0.0
+Titanium Mobile Platform__1050,0.875,,0.25,0.5,0.0
+Titanium Mobile Platform__1051,1.0,,0.5,0.0,0.0
+Titanium Mobile Platform__1052,1.0,,0.875,0.5,0.0
+Titanium Mobile Platform__1054,0.8181818181818182,,0.8181818181818182,0.2727272727272727,0.0
+Titanium Mobile Platform__1055,1.0,,1.0,0.0,0.0
+Titanium Mobile Platform__1056,0.2,,0.4666666666666667,0.26666666666666666,0.0
+Titanium Mobile Platform__1057,0.5,,0.0,0.0,0.0
+Titanium Mobile Platform__1058,0.8333333333333334,,0.6111111111111112,0.05555555555555555,0.0
+Titanium Mobile Platform__1059,0.5,,0.35,0.05,0.0
+Titanium Mobile Platform__1060,0.9545454545454546,,0.36363636363636365,0.4090909090909091,0.0
+Titanium Mobile Platform__1062,0.34782608695652173,,0.08695652173913043,0.08695652173913043,0.2608695652173913
+Titanium Mobile Platform__1064,0.6,,0.6,0.0,0.0
+Titanium Mobile Platform__1065,1.0,,0.8695652173913043,0.34782608695652173,0.0
+Titanium Mobile Platform__1067,0.9,,0.35,0.25,0.1
+Titanium Mobile Platform__1068,0.6875,,0.5,0.25,0.0
+Titanium Mobile Platform__1070,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__1071,1.0,,0.0,0.35714285714285715,0.0
+Titanium Mobile Platform__1072,1.0,,0.2,0.6,0.0
+Titanium Mobile Platform__1073,1.0,,0.07692307692307693,0.07692307692307693,0.0
+Titanium Mobile Platform__863,0.4,,0.0,0.0,0.0
+Titanium Mobile Platform__864,0.5,,0.25,0.0,0.0
+Titanium Mobile Platform__865,0.5,,0.0,0.0,0.0
+Titanium Mobile Platform__866,1.0,,1.0,0.0,0.0
+Titanium Mobile Platform__867,0.8333333333333334,,0.3333333333333333,0.0,0.0
+Titanium Mobile Platform__868,0.0,,0.0,0.0,0.0
+Titanium Mobile Platform__870,0.6666666666666666,,0.0,0.0,0.0
+Titanium Mobile Platform__871,0.8,,0.0,0.2,0.0
+Titanium Mobile Platform__873,1.0,,0.8,0.0,0.0
+Titanium Mobile Platform__874,0.5,,0.0,0.16666666666666666,0.0
+Titanium Mobile Platform__876,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__877,1.0,,0.0,0.2,0.0
+Titanium Mobile Platform__878,1.0,,0.0,0.2,0.0
+Titanium Mobile Platform__879,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__880,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__881,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__882,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__883,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__884,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__885,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__886,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__887,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__888,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__890,0.75,,0.0,0.0,0.0
+Titanium Mobile Platform__891,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__892,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__893,1.0,,0.75,0.0,0.0
+Titanium Mobile Platform__894,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__895,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__896,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__897,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__898,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__899,0.0,,0.0,0.0,0.0
+Titanium Mobile Platform__900,0.0,,0.0,0.0,0.0
+Titanium Mobile Platform__902,0.3333333333333333,,0.0,0.0,0.0
+Titanium Mobile Platform__906,0.75,,0.0,0.0,0.0
+Titanium Mobile Platform__907,0.75,,0.0,0.0,0.0
+Titanium Mobile Platform__908,0.6666666666666666,,0.0,0.0,0.0
+Titanium Mobile Platform__909,0.8,,0.0,0.0,0.0
+Titanium Mobile Platform__910,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__911,0.8,,0.0,0.0,0.0
+Titanium Mobile Platform__912,0.5,,0.0,0.0,0.0
+Titanium Mobile Platform__915,0.8,,0.0,0.4,0.0
+Titanium Mobile Platform__917,1.0,,0.0,0.2,0.0
+Titanium Mobile Platform__918,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__920,0.8,,0.0,0.0,0.0
+Titanium Mobile Platform__921,0.2,,0.0,0.0,0.0
+Titanium Mobile Platform__923,0.8,,0.2,0.0,0.0
+Titanium Mobile Platform__924,0.6666666666666666,,0.0,0.0,0.0
+Titanium Mobile Platform__927,0.5,,0.0,0.0,0.0
+Titanium Mobile Platform__929,0.5,,0.0,0.0,0.0
+Titanium Mobile Platform__930,0.75,,0.0,0.0,0.0
+Titanium Mobile Platform__931,0.6,,0.0,0.0,0.0
+Titanium Mobile Platform__933,0.7,,0.1,0.0,0.0
+Titanium Mobile Platform__934,0.75,,0.0,0.0,0.0
+Titanium Mobile Platform__935,0.7142857142857143,,0.0,0.0,0.0
+Titanium Mobile Platform__936,0.7142857142857143,,0.0,0.0,0.0
+Titanium Mobile Platform__937,0.8,,0.0,0.0,0.0
+Titanium Mobile Platform__938,0.7142857142857143,,0.0,0.42857142857142855,0.0
+Titanium Mobile Platform__939,1.0,,0.0,0.3333333333333333,0.0
+Titanium Mobile Platform__940,0.7777777777777778,,0.0,0.0,0.1111111111111111
+Titanium Mobile Platform__941,0.75,,0.0,0.25,0.0
+Titanium Mobile Platform__942,0.5,,0.0,0.0,0.0
+Titanium Mobile Platform__943,1.0,,0.0,0.2857142857142857,0.0
+Titanium Mobile Platform__944,1.0,,0.0,0.09090909090909091,0.0
+Titanium Mobile Platform__945,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__946,0.5714285714285714,,0.0,0.0,0.0
+Titanium Mobile Platform__947,1.0,,0.0,0.3333333333333333,0.0
+Titanium Mobile Platform__948,0.875,,0.0,0.0,0.0
+Titanium Mobile Platform__949,0.9375,,0.0,0.0,0.0
+Titanium Mobile Platform__950,0.8260869565217391,,0.0,0.043478260869565216,0.0
+Titanium Mobile Platform__952,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__953,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__954,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__955,0.0,,0.0,0.0,0.0
+Titanium Mobile Platform__957,1.0,,0.125,0.0,0.0
+Titanium Mobile Platform__958,0.75,,0.0,0.25,0.0
+Titanium Mobile Platform__959,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__960,0.8,,0.0,0.0,0.0
+Titanium Mobile Platform__961,0.6,,0.0,0.0,0.0
+Titanium Mobile Platform__962,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__963,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__964,0.8333333333333334,,0.16666666666666666,0.5,0.0
+Titanium Mobile Platform__965,0.5,,0.0,0.0,0.0
+Titanium Mobile Platform__967,0.6666666666666666,,0.0,0.0,0.0
+Titanium Mobile Platform__968,0.6666666666666666,,0.3333333333333333,0.0,0.0
+Titanium Mobile Platform__969,0.8888888888888888,,0.0,0.1111111111111111,0.0
+Titanium Mobile Platform__970,0.6666666666666666,,0.0,0.0,0.0
+Titanium Mobile Platform__971,0.9166666666666666,,0.0,0.08333333333333333,0.0
+Titanium Mobile Platform__972,0.75,,0.0,0.0,0.0
+Titanium Mobile Platform__973,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__974,0.5,,0.0,0.0,0.0
+Titanium Mobile Platform__975,0.8888888888888888,,0.6666666666666666,0.0,0.0
+Titanium Mobile Platform__976,0.7619047619047619,,0.19047619047619047,0.047619047619047616,0.0
+Titanium Mobile Platform__978,0.9375,,0.25,0.0,0.0
+Titanium Mobile Platform__979,0.7777777777777778,,0.2222222222222222,0.0,0.1111111111111111
+Titanium Mobile Platform__980,1.0,,0.0,0.25,0.0
+Titanium Mobile Platform__981,0.6666666666666666,,0.0,0.0,0.3333333333333333
+Titanium Mobile Platform__982,1.0,,0.14285714285714285,0.2857142857142857,0.0
+Titanium Mobile Platform__983,1.0,,0.4,0.0,0.0
+Titanium Mobile Platform__984,1.0,,0.3333333333333333,0.16666666666666666,0.0
+Titanium Mobile Platform__985,0.6923076923076923,,0.6923076923076923,0.0,0.0
+Titanium Mobile Platform__986,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__987,0.6666666666666666,,0.6666666666666666,0.0,0.0
+Titanium Mobile Platform__988,0.3333333333333333,,0.6666666666666666,0.0,0.0
+Titanium Mobile Platform__989,0.5,,0.6666666666666666,0.0,0.0
+Titanium Mobile Platform__991,0.6,,0.8,0.0,0.0
+Titanium Mobile Platform__992,0.9333333333333333,,1.0,0.0,0.0
+Titanium Mobile Platform__993,0.8181818181818182,,0.7272727272727273,0.0,0.0
+Titanium Mobile Platform__994,0.8666666666666667,,0.6,0.0,0.0
+Titanium Mobile Platform__995,0.9285714285714286,,0.7857142857142857,0.0,0.0
+Titanium Mobile Platform__996,0.9285714285714286,,0.6428571428571429,0.07142857142857142,0.0
+Titanium Mobile Platform__997,1.0,,0.0,0.0,0.0
+Titanium Mobile Platform__998,0.42857142857142855,,0.0,0.0,0.0
+Titanium Mobile Platform__999,1.0,,0.0,0.0,0.0
