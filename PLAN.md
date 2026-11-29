@@ -313,3 +313,40 @@ sprint delivery capability on the Choetkiertikul data).
   +0.227 [+0.133, +0.304], within +0.084 [-0.030, +0.211] (the ratio is at chance for late closure, 0.49). Within
   a project the ratio ranks serious spillover as well as the model (0.699 against 0.686). The over-commit flag is
   worse than the ratio everywhere. Not added to the paper. Results: results/tawos_all_clean/velocity_rule.csv.
+
+## 18. Ranges, abstention and cold start (added 30 Nov 2026, written and pushed before any result of this analysis was computed; exploratory)
+
+Why: five feature rounds gave no clear gain, and spillover is so common that a yes/no warning is of little use.
+Hani asked for ideas that change what the model gives a team. Scopus (30 Nov): prediction intervals exist for
+software effort estimation (Song et al., TOSEM 2019, and others) but no study found gives a checked range, an
+abstention rule or a cold-start curve for sprint outcomes (searches: sprint/iteration + conformal/prediction
+interval/selective/abstain/reject option; + cold start/new team/learning curve/cross-project; agile/scrum/jira).
+Both sources are already exported, so both are run. Nothing goes into the paper unless Hani asks.
+Code: jr/ranges.py, jr/coldstart.py. Results: results/<cohort>/ranges_*.csv, coldstart_*.csv.
+
+**A. Range for the completed share (jr/ranges.py).** Target: completed / committed issues of a non-empty sprint.
+Same test sprints and quarters as jr/timevalid.py. For each quarter, the training sprints known before it are
+ordered by the time their outcome was known; the first 70% fit two gradient-boosting quantile models (5% and 95%)
+on the strict+new numeric features, and the last 30% set the split-conformal correction (conformalised quantile
+regression, nominal 90%). Ranges are clipped to [0, 1]. Two baselines get the same calibration set: (H) the team's
+last-three completion rate plus or minus one calibrated margin, (U) one fixed range for every sprint.
+Rule, fixed now: the model range is called useful only if (i) its coverage on the test sprints is between 85% and
+95%, (ii) it is narrower than H, with the project-bootstrap interval of the mean width difference below zero,
+pooled and as a mean of per-project differences, and (iii) its median width is at most 0.5. In both sources.
+
+**B. Abstention (jr/ranges.py).** Time-valid strict+new probabilities for spillover, serious spillover and late
+closure. Confidence = |p - 0.5|; the model answers on the more confident half of the test sprints (the cut uses
+scores only, no labels) and is silent on the rest; 80% is reported too. Rule: abstention is called useful only if,
+on the answered half, the model's error is below the error of always predicting the commoner class of the training
+sprints, with the project-bootstrap interval of the difference below zero. In both sources.
+
+**C. Cold start (jr/coldstart.py).** All sprints of the cohort, by start quarter; training pool = every sprint whose
+outcome was known before the quarter. k = the number of the team's own sprints in that pool. Four scorers:
+the velocity ratio of section 17 (no training); a borrowed model (strict+new numerics, pool without the team's own
+project); a pooled model (strict+new with the project indicator, whole pool); an own model (the team's own sprints
+only, scored when it has at least 30 with both classes). A model is fitted only on at least 150 sprints with both
+classes. AUC by k in 0-9, 10-19, 20-39, 40-79, 80+, with project-bootstrap intervals for borrowed minus ratio,
+pooled minus borrowed and own minus borrowed.
+Rule: "the borrowed model helps a new team" needs borrowed minus ratio above zero in the 0-9 bin; a switch point is
+named only as the first bin where pooled minus borrowed (or own minus borrowed) is above zero and stays so in the
+later bins. In both sources, otherwise reported as no clear switch.
