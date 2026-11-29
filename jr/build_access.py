@@ -128,6 +128,7 @@ BrandSafway, Dubai, United Arab Emirates. She previously worked as an AI enginee
 at Al Rayan Investment PJSC, Abu Dhabi. Her work focuses on data analytics and applied artificial
 intelligence.
 \end{IEEEbiographynophoto}
+\vspace{0pt plus 1filll}%% IEEEtran puts stretchable space (plus 1fil) before each biography; this stronger glue takes it, so the last biographies are not spread down the page
 %% Drafted 29 Nov 2026 from her LinkedIn profile (education not shown there); Maryam should add her
 %% degrees and approve the text.
 
