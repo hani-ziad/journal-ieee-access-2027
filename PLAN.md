@@ -296,3 +296,20 @@ Tests, success rule and Red Hat rule exactly as in section 15 (group C1..C5 adde
 time-valid interval above zero pooled AND within projects; Red Hat only if TAWOS passes; everything reported).
 
 - **Result (30 Nov 2026).** Nothing met the rule. Time-valid, context set minus strict+new: spillover +0.004 [-0.005, +0.015], within +0.007 [-0.007, +0.019]; serious spillover +0.009 [-0.002, +0.026], within +0.022 [+0.001, +0.038]; late closure -0.005 [-0.010, -0.001], within -0.010 (slightly worse). C2 is degenerate (a target in only 12 sprints; 14 of 27,765 pairs). One single cleared zero pooled and within: fix-version share for serious spillover (time-valid +0.011 [+0.001, +0.022], within +0.020 [+0.006, +0.035]; per-project split +0.011 [-0.002, +0.026], within +0.014 [+0.002, +0.029]); one of 15 looks, so not claimed. Red Hat not pulled. Not added to the paper (Hani asked for a test only). Results: results/tawos_all_clean/context_diff.csv, context_auc.csv, context_coverage.json.
+
+## 17. Practitioner rule and issue-level model (added 30 Nov 2026, after the main results; exploratory)
+
+Why: Hani asked what would add contribution. Two ideas were checked in Scopus and IEEE Xplore on 30 Nov (sprint/
+iteration + issue/user story + spillover/carry over/unfinished + predict; velocity/capacity + commit + baseline).
+No study found that predicts which committed issues spill over or that scores a velocity rule as a baseline;
+nearest are Choetkiertikul et al. (EMSE 2017, delay of issues with due dates) and Lorshan et al. (SCSE 2025,
+sprint delivery capability on the Choetkiertikul data).
+- Issue-level model: already tested in section 12 (jr/round2.py, ideas C and D). Not rerun.
+- Velocity rule (jr/velocity_rule.py): committed issues over the team's mean completed issues in its last three
+  sprints (scope_to_capacity), and its over-commit flag (ratio > 1), scored on the time-valid test sprints against
+  strict+new. No success rule was set; it is a baseline, reported as found.
+- **Result (30 Nov 2026).** Model minus ratio, time-valid: spillover +0.056 [-0.000, +0.103], within +0.067
+  [+0.003, +0.111]; serious spillover +0.050 [-0.005, +0.102], within -0.013 [-0.044, +0.042]; late closure
+  +0.227 [+0.133, +0.304], within +0.084 [-0.030, +0.211] (the ratio is at chance for late closure, 0.49). Within
+  a project the ratio ranks serious spillover as well as the model (0.699 against 0.686). The over-commit flag is
+  worse than the ratio everywhere. Not added to the paper. Results: results/tawos_all_clean/velocity_rule.csv.
