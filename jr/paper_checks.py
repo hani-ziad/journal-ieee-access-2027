@@ -480,6 +480,13 @@ check("for the two spillover labels the intervals include zero",
               for c in (_ct, _cr) for o in ("spillover", "serious_spillover")))
 check("did a model fitted only on the team's sprints rank them clearly better than one fitted on other teams", not (_own(_ct).low > 0).any() and not (_own(_cr).low > 0).any())
 
+# text baseline (PLAN.md 19; added 30 Nov 2026)
+_tx = pd.read_csv(jr.ROOT / "results" / "tawos_all_clean" / "text_diff.csv").set_index(["outcome", "comparison"])
+check("Text adds nothing to strict+new", all(_tx.loc[(o, "strict+new+text - strict+new"), "p_low"] < 0 and _tx.loc[(o, "strict+new+text - strict+new"), "pooled_delta"] < 0
+                                             for o in ("spillover", "serious_spillover", "late_closure")))
+_k = _tx.loc[("spillover", "strict+new+text - strict+text")]
+check("With text in the model the four features still add for spillover", _k.p_low > 0 and _k.w_low > 0)
+
 print(f"{n - len(fails)} of {n} checks pass")
 print("FAILS:", fails)
 

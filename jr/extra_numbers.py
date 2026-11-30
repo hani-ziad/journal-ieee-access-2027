@@ -30,6 +30,15 @@ def main():
                 m[f"Cs{tag}D{c}{k}"], m[f"Cs{tag}C{c}{k}"] = num(x.delta), iv(x.low, x.high)
         m[f"VrN{c}"] = f"{int(v.loc[('spillover', 'velocity ratio')].n):,}".replace(",", "{,}")
         m[f"CsNewN{c}"] = f"{int(a.loc[('late_closure', '0-9')].n)}"
+    x = pd.read_csv(ROOT / "results" / "tawos_all_clean" / "text_diff.csv").set_index(["outcome", "comparison"])
+    for o, k in OUT:
+        for tag, cmp in (("Add", "strict+new+text - strict+new"), ("Keep", "strict+new+text - strict+text")):
+            r = x.loc[(o, cmp)]
+            m[f"Tx{tag}D{k}"], m[f"Tx{tag}C{k}"] = num(r.pooled_delta), iv(r.p_low, r.p_high)
+            m[f"Tx{tag}W{k}"], m[f"Tx{tag}X{k}"] = num(r.within_delta), iv(r.w_low, r.w_high)
+    import json
+    cov = json.loads((ROOT / "results" / "tawos_all_clean" / "text_coverage.json").read_text())
+    m["TxReplayed"] = f"{round(100 * cov['pairs_text_replayed'] / cov['pairs'])}"
     (ROOT / "paper" / "tables" / "extranums.tex").write_text("".join(f"\\newcommand{{\\{k}}}{{{v}}}\n" for k, v in m.items()))
     print(len(m), "macros")
 

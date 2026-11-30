@@ -2028,6 +2028,31 @@
 \newcommand{\CsPoolCRLc}{[+0.027, +0.069]}
 \newcommand{\VrNR}{1{,}536}
 \newcommand{\CsNewNR}{266}
+\newcommand{\TxAddDSp}{$-$0.034}
+\newcommand{\TxAddCSp}{[$-$0.082, +0.003]}
+\newcommand{\TxAddWSp}{$-$0.031}
+\newcommand{\TxAddXSp}{[$-$0.093, +0.011]}
+\newcommand{\TxKeepDSp}{+0.018}
+\newcommand{\TxKeepCSp}{[+0.005, +0.033]}
+\newcommand{\TxKeepWSp}{+0.021}
+\newcommand{\TxKeepXSp}{[+0.007, +0.037]}
+\newcommand{\TxAddDSs}{$-$0.023}
+\newcommand{\TxAddCSs}{[$-$0.065, +0.011]}
+\newcommand{\TxAddWSs}{$-$0.015}
+\newcommand{\TxAddXSs}{[$-$0.052, +0.016]}
+\newcommand{\TxKeepDSs}{+0.020}
+\newcommand{\TxKeepCSs}{[+0.003, +0.042]}
+\newcommand{\TxKeepWSs}{+0.022}
+\newcommand{\TxKeepXSs}{[$-$0.010, +0.060]}
+\newcommand{\TxAddDLc}{$-$0.013}
+\newcommand{\TxAddCLc}{[$-$0.032, +0.005]}
+\newcommand{\TxAddWLc}{+0.008}
+\newcommand{\TxAddXLc}{[$-$0.024, +0.025]}
+\newcommand{\TxKeepDLc}{$-$0.001}
+\newcommand{\TxKeepCLc}{[$-$0.006, +0.004]}
+\newcommand{\TxKeepWLc}{$-$0.000}
+\newcommand{\TxKeepXLc}{[$-$0.009, +0.011]}
+\newcommand{\TxReplayed}{48}
 
 \begin{document}
 \history{Date of publication xxxx 00, 0000, date of current version xxxx 00, 0000.}
@@ -2073,7 +2098,7 @@ This paper makes three contributions. (1) A two-source benchmark (Sections~\ref{
 
 \subsection{Predicting sprint and iteration outcomes}
 
-Choetkiertikul et al.\ \cite{choet2018} predicted how much of an iteration's committed work would be delivered, using iteration-level counts (issues and points at start, added, removed, done, to do) together with issue-level and team features, on open-source projects. The same group predicted risks and delays at the level of single issues \cite{choet2015,choet2017}, and Sprint2Vec \cite{sprint2vec} learns a sprint embedding from issue text and developer activity. It predicts at sprint start with a time-ordered split, and the issue text improved its error in all ten of its project and outcome pairs, so we do not test text here. Hearty et al.\ \cite{hearty2009} modelled velocity in XP with a dynamic Bayesian network. In industry, Kula et al.\ studied the factors behind on-time delivery in large-scale agile development \cite{kula2022} and predicted delays of user stories from team dynamics \cite{kula2021}. Pasuksmit et al.\ \cite{pasuksmit2022} found that story points change after sprint assignment for about one issue in ten, usually upwards, and predicted which issues would change; they did not relate the changes to sprint outcomes. More recently, P\'erez Castillo et al.\ \cite{perez2024} graded finished sprints from eleven burndown-shape indicators (R1 to R11) computed in their Worki tool, and Obike et al.\ \cite{obike2025} scored sprint deliverability with a weighted index. Effort estimation \cite{choet2019,porru2016,fu2023,tawosi2023} is a neighbouring problem: it predicts the size of an issue, not the fate of a sprint.
+Choetkiertikul et al.\ \cite{choet2018} predicted how much of an iteration's committed work would be delivered, using iteration-level counts (issues and points at start, added, removed, done, to do) together with issue-level and team features, on open-source projects. The same group predicted risks and delays at the level of single issues \cite{choet2015,choet2017}, and Sprint2Vec \cite{sprint2vec} learns a sprint embedding from issue text and developer activity. It predicts at sprint start with a time-ordered split, and the issue text improved its error in all ten of its project and outcome pairs. We do not test its learned embedding; Section~\ref{sec:results} adds a simple text baseline. Hearty et al.\ \cite{hearty2009} modelled velocity in XP with a dynamic Bayesian network. In industry, Kula et al.\ studied the factors behind on-time delivery in large-scale agile development \cite{kula2022} and predicted delays of user stories from team dynamics \cite{kula2021}. Pasuksmit et al.\ \cite{pasuksmit2022} found that story points change after sprint assignment for about one issue in ten, usually upwards, and predicted which issues would change; they did not relate the changes to sprint outcomes. More recently, P\'erez Castillo et al.\ \cite{perez2024} graded finished sprints from eleven burndown-shape indicators (R1 to R11) computed in their Worki tool, and Obike et al.\ \cite{obike2025} scored sprint deliverability with a weighted index. Effort estimation \cite{choet2019,porru2016,fu2023,tawosi2023} is a neighbouring problem: it predicts the size of an issue, not the fate of a sprint.
 
 All of this work rests on issue-tracker data, and public Jira datasets \cite{tawos,ortu2015,montgomery2022} have made it reproducible. They are, however, exports taken long after the fact. The studies above differ in data, labels and validation, and in how strictly features are limited to what was known at prediction time. In cross-validation over iterations, a training fold can hold iterations that happened after the test ones \cite{choet2018}. No study compares the feature families on common data. We do not claim to reproduce any of them. We implement the parts of two feature families that a public export supports and score them on our sprints, so what we measure is the feature families rather than the papers that proposed them.
 
@@ -2606,6 +2631,8 @@ Red Hat & Spillover & 10 & 0.868 & $-$0.024 [$-$0.088, +0.016] & $-$0.058 [$-$0.
 
 Three further rounds of features, each planned with a success rule before it was run, found no planning-time gain that held both pooled and within projects in both sources; the last, on the people behind the committed issues, found none on TAWOS either. All three are reported in the Appendix.
 
+Because issue text helped Sprint2Vec \cite{sprint2vec}, a later check added a simple text baseline on TAWOS (the Red Hat pull kept no text). The title and description of each committed issue were rebuilt as they stood at the sprint start (\TxReplayed\% of committed pairs had text that changed at some point), turned into TF-IDF weights of words and word pairs, reduced to 50 components and averaged over the sprint, with everything fitted on the training sprints of each time-valid step only. Text adds nothing to strict+new: \TxAddDSp{} \TxAddCSp{} for spillover, \TxAddDSs{} \TxAddCSs{} for serious spillover and \TxAddDLc{} \TxAddCLc{} for late closure. With text in the model the four features still add for spillover (\TxKeepDSp{} \TxKeepCSp{}, and \TxKeepWSp{} \TxKeepXSp{} within projects); for serious spillover their gain is \TxKeepDSs{} \TxKeepCSs{} pooled and \TxKeepWSs{} \TxKeepXSs{} within projects. This is a bag-of-words representation, not Sprint2Vec's learned one, so it shows only that simple text does not replace the four features here.
+
 \subsection{Robustness}
 \label{sec:robust}
 
@@ -2915,6 +2942,7 @@ Decision analysis & After & Exploratory \\
 Feature rounds 2 to 4 & After & Exploratory \\
 Velocity-ratio baseline & After & Check \\
 Cold-start comparison & After & Exploratory \\
+Text baseline (TAWOS) & After & Exploratory \\
 Reopened-issue audit (all TAWOS pairs, Red Hat sample) & After & Data quality \\
 TAWOS rerun with replayed labels & After & Robustness \\
 Single-feature table & After & Exploratory \\
