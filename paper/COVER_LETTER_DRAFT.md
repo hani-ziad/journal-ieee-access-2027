@@ -1,14 +1,20 @@
-# Cover letter (draft, to adapt before submission)
+# Cover letter (draft, updated 30 Nov 2026; adapt before submission)
 
 Dear Editor,
 
 We submit "What Predicts Sprint Spillover Without Hindsight? A Two-Source Benchmark of Feature Families on Public Jira Data" for consideration in IEEE Access.
 
-Relation to earlier work. A conference paper by H. AbuSharkh and S. Bouktif, "Predicting sprint outcomes from reconstructed Jira state: Count baselines and a leakage audit", is under review at IEEE CCECE 2027 and is cited as [9]. The two papers share the sprint-start reconstruction code, seven of its eight TAWOS projects (part of the 26-project cohort here) and the ten MariaDB and MongoDB projects used as an outside check. No text, table or number is reused: every result in this manuscript was computed for it. The new contributions are four planning-time features of committed issues, a second, independent source (17 Red Hat projects), a comparison of feature families under one protocol, within-project and time-valid evaluation, cross-source transfer, model ageing and the formal setting.
+**What the paper does.** Scrum teams want an early warning that a sprint will leave committed work unfinished. Earlier studies are hard to compare, because they differ in their data, their labels and how carefully they keep later information out of the features. We compare feature families from earlier studies, and four new planning-time features, under one protocol that rebuilds each sprint as it stood on its first day, on 3,676 sprints from 26 TAWOS projects and 5,507 sprints from 17 Red Hat projects. The hypotheses and analysis plan were fixed in the public repository before the full run, and all 22 hypothesis tests were rerun unchanged on the second source.
 
-AI use. Claude (Anthropic) was used to write and run the analysis code and to draft and edit the text, as stated in the Acknowledgment. The authors checked all statements, numbers and references.
+**Main findings.** Three findings hold in both sources. During a sprint, burndown-chart indicators add no clear gain to simple counts of finished and open issues. Team history tells teams apart but does not rank a team's own sprints. A model trained on other teams serves a team as well as its own. The four new features improve spillover on one source and serious spillover on the other, and they carry over when a model trained on one source is used on the other; we report these as two partial results, not one replicated effect. We also report what did not work, and we mark every analysis added after the main run.
+
+**Relation to earlier work.** A conference paper by H. AbuSharkh and S. Bouktif, "Predicting sprint outcomes from reconstructed Jira state: Count baselines and a leakage audit", is under review at IEEE CCECE 2027 and is cited as [9]. The two papers share the sprint-start reconstruction code, seven of its eight TAWOS projects (part of the 26-project cohort here) and the ten MariaDB and MongoDB projects used as an outside check. No table or number is reused: every result in this manuscript was computed for it. New here are the second, independent source (17 Red Hat projects), the comparison of feature families under one protocol, the four planning-time features, the within-project and time-valid evaluation, cross-source transfer, model ageing, the label audit from replayed issue histories and the formal setting. The Introduction states this relation as well.
+
+**Data and code.** All data are public. The code, the reconstructed data, the plan and a script that checks the manuscript's statements against the result files are in a public repository named in the Data Availability section.
+
+**AI use.** Claude (Anthropic) was used to write and run the analysis code and to draft and edit the text, as stated in the Acknowledgment. The authors checked all statements, numbers and references.
 
 This manuscript is not under review elsewhere.
 
 Sincerely,
-Hani AbuSharkh, on behalf of the authors
+Hani AbuSharkh, on behalf of the authors (Salah Bouktif, Rafat Damseh and Maryam Hanif)
