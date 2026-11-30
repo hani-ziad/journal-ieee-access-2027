@@ -487,6 +487,15 @@ check("Text adds nothing to strict+new", all(_tx.loc[(o, "strict+new+text - stri
 _k = _tx.loc[("spillover", "strict+new+text - strict+text")]
 check("With text in the model the four features still add for spillover", _k.p_low > 0 and _k.w_low > 0)
 
+# robustness summary sentence (30 Nov 2026): every variant keeps both intervals above zero
+import re as _re
+_m = dict(_re.findall(r"\\newcommand\{\\(\w+)\}\{(.*)\}", "".join((jr.ROOT / "paper" / "tables" / f).read_text() for f in ("numbers.tex", "textnums.tex"))))
+_lo = lambda k: float(_m[k].strip("[]").split(",")[0].replace("$-$", "-"))
+_rb = (jr.ROOT / "paper" / "tables" / "robust.tex").read_text()
+_unc = [l for l in _rb.splitlines() if l.startswith("Uncleaned")][0].split("&")
+check("In every one the new features keep a clear gain for spillover on TAWOS, and strict+new keeps a clear gain over scope for serious spillover",
+      all(_lo(f"cP{v}NewSp") > 0 and _lo(f"cP{v}HistSs") > 0 for v in "UKRHF") and "*" in _unc[1] and "*" in _unc[5])
+
 print(f"{n - len(fails)} of {n} checks pass")
 print("FAILS:", fails)
 

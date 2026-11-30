@@ -95,7 +95,7 @@ taught computer science for three years at Vanier College, Montreal, Canada. Bef
 more than ten years as a software engineer in the technology, automotive, aviation, defence and
 secure-payments sectors, with organizations including Ford Motor Company, General Electric, Thales,
 Lockheed Martin and Mobeewave (since acquired by Apple), on embedded and real-time systems, secure payment
-technology and cybersecurity. He holds four Scrum certifications, CSM, A-CSM, CS-CSM and Scrum for AI.
+technology and cybersecurity. He holds the CSM and A-CSM Scrum certifications and a Scrum for AI certification.
 His research interests include agile software development, mining software repositories and machine
 learning for software project management.
 \end{IEEEbiography}
