@@ -17,7 +17,7 @@ import jr
 from jr.data import recording_check
 from jr.robust import nothing_finished_projects
 
-TEXT = re.sub(r"\s+", " ", (jr.ROOT / "paper" / "main_body.tex").read_text())
+TEXT = re.sub(r"\s+", " ", (jr.ROOT / "paper" / "main_body.tex").read_text() + "\n" + (jr.ROOT / "paper" / "supplement_body.tex").read_text())  # paper and supplementary material
 R = jr.RESULTS
 GB = "Gradient boosting"
 pall = pd.read_csv(R / "planning_differences.csv")

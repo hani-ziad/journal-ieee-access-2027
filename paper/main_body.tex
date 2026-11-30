@@ -145,7 +145,7 @@ ours+worki & ours and R1 to R11. \\
 
 The four \emph{new planning-time features} are: the share of committed issues that had been in another sprint before (carried in); the log of the median age of committed issues at the start; the share of committed issues with no estimate; and the share whose estimate was changed before the start (re-estimated).
 
-The \emph{worki} set follows our reading of the verbal definitions in \cite{perez2024}, computed on the daily burndown of issue counts up to the checkpoint. Their study graded finished sprints from hours; we score the same kind of indicator during the sprint from issue counts, which is a different task, so a large gap between ours and worki says little on its own. The fair question is whether burndown shape adds anything to progress counts, which ours+worki minus ours answers. The \emph{choet} set leaves out what our extracts cannot support: in-progress counts (they keep no status history), team size and the Scrum master (they keep only the final assignee; a later test of team size on TAWOS found no clear gain, Appendix), and all issue-level features. Ours differs from choet both in planning context (history, new features, project) and in its progress counts. The set choet+ctx separates the two: choet+ctx minus choet is what planning context adds to their counts, and ours minus choet+ctx is what our progress counts add given the same context. Neither comparison ranks the two studies.
+The \emph{worki} set follows our reading of the verbal definitions in \cite{perez2024}, computed on the daily burndown of issue counts up to the checkpoint. Their study graded finished sprints from hours; we score the same kind of indicator during the sprint from issue counts, which is a different task, so a large gap between ours and worki says little on its own. The fair question is whether burndown shape adds anything to progress counts, which ours+worki minus ours answers. The \emph{choet} set leaves out what our extracts cannot support: in-progress counts (they keep no status history), team size and the Scrum master (they keep only the final assignee; a later test of team size on TAWOS found no clear gain, supplementary material), and all issue-level features. Ours differs from choet both in planning context (history, new features, project) and in its progress counts. The set choet+ctx separates the two: choet+ctx minus choet is what planning context adds to their counts, and ours minus choet+ctx is what our progress counts add given the same context. Neither comparison ranks the two studies.
 
 \subsubsection{Models and protocol}
 
@@ -206,7 +206,7 @@ Table~\ref{tab:planauc} gives the AUC of the planning-time sets. Late closure is
 \begin{table}[t]
 \centering
 \small
-\caption{Planning-time ROC-AUC, gradient boosting. Time: per-project time split. LOPO: leave one project out (no project feature). Seriously late and scope churn: Appendix.}
+\caption{Planning-time ROC-AUC, gradient boosting. Time: per-project time split. LOPO: leave one project out (no project feature). Seriously late and scope churn: supplementary material.}
 \label{tab:planauc}
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{@{}lrrrrrr@{}}
@@ -230,7 +230,7 @@ Table~\ref{tab:inauc} gives the in-sprint AUC, on the nonempty sprints still ope
 \begin{table}[t]
 \centering
 \small
-\caption{In-sprint ROC-AUC at 25\% and 50\% of the planned duration, gradient boosting, time split. Seriously late and scope churn: Appendix.}
+\caption{In-sprint ROC-AUC at 25\% and 50\% of the planned duration, gradient boosting, time split. Seriously late and scope churn: supplementary material.}
 \label{tab:inauc}
 \footnotesize
 \setlength{\tabcolsep}{2.4pt}
@@ -246,7 +246,7 @@ Outcome & At & scope & worki & choet & +ctx & ours & +worki \\
 \begin{table*}[t]
 \centering
 \footnotesize
-\caption{What each family adds to the others during the sprint: differences in AUC with 95\% intervals over projects (gradient boosting, time split). Seriously late and scope churn: Appendix.}
+\caption{What each family adds to the others during the sprint: differences in AUC with 95\% intervals over projects (gradient boosting, time split). Seriously late and scope churn: supplementary material.}
 \label{tab:fair}
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{@{}llccc@{}}
@@ -369,7 +369,7 @@ A follow-up, added after the main results, asks how long a team should borrow. A
 \begin{table*}[t]
 \centering
 \footnotesize
-\caption{Trained on all TAWOS sprints, scored on each Red Hat project: mean per-project AUC (gradient boosting, no project feature, story points kept), and paired differences with 95\% intervals over projects. $k$: Red Hat projects with at least five sprints in each class. Seriously late and scope churn: Appendix.}
+\caption{Trained on all TAWOS sprints, scored on each Red Hat project: mean per-project AUC (gradient boosting, no project feature, story points kept), and paired differences with 95\% intervals over projects. $k$: Red Hat projects with at least five sprints in each class. Seriously late and scope churn: supplementary material.}
 \label{tab:transfer}
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{@{}lrccccc@{}}
@@ -407,7 +407,7 @@ Source & Outcome & $n$ & Fresh & Age 1 & Age 2 & Age 3 & Age 3, same size \\
 
 \subsection{Further rounds of features}
 
-Three further rounds of features, each planned with a success rule before it was run, found no planning-time gain that held both pooled and within projects in both sources; the last, on the people behind the committed issues, found none on TAWOS either. All three are reported in the Appendix.
+Three further rounds of features, each planned with a success rule before it was run, found no planning-time gain that held both pooled and within projects in both sources; the last, on the people behind the committed issues, found none on TAWOS either. The Appendix summarises them and the supplementary material reports them in full.
 
 Because issue text helped Sprint2Vec \cite{sprint2vec}, a later check added a simple text baseline on TAWOS (the Red Hat pull kept no text). The title and description of each committed issue were rebuilt as they stood at the sprint start (\TxReplayed\% of committed pairs had text that changed at some point), turned into TF-IDF weights of words and word pairs, reduced to 50 components and averaged over the sprint, with everything fitted on the training sprints of each time-valid step only. Text adds nothing to strict+new: \TxAddDSp{} \TxAddCSp{} for spillover, \TxAddDSs{} \TxAddCSs{} for serious spillover and \TxAddDLc{} \TxAddCLc{} for late closure. With text in the model the four features still add for spillover (\TxKeepDSp{} \TxKeepCSp{}, and \TxKeepWSp{} \TxKeepXSp{} within projects); for serious spillover their gain is \TxKeepDSs{} \TxKeepCSs{} pooled and \TxKeepWSs{} \TxKeepXSs{} within projects. This is a bag-of-words representation, not Sprint2Vec's learned one, so it shows only that simple text does not replace the four features here.
 
@@ -577,96 +577,9 @@ Outcome & $k$ & scope & strict & strict+new \\
 
 Section~\ref{sec:threats} reports that the rule based on the final resolution date misjudges \TRoEnd\% of the committed TAWOS issue--sprint pairs at the planned end. The share varies by project, from none in \TRoProjNone{} projects to \TRoProjMax\% in \TRoProjMaxName{}. At mid-sprint the share was \TRoMid\%, and \TRoStart\% of committed issues were already resolved at the sprint start. We reran the comparison of the new features on these labels. Under the per-project split their spillover gain on TAWOS stays clear (\TRoDSp{}, against \TRoDSpPaper{} with the paper's labels), and their serious-spillover gain, not clear with the paper's labels, becomes clear (\TRoDSs{}, against \TRoDSsPaper{}). The time-valid rerun gives the same picture: spillover \TRoTvSp{} pooled and \TRoTvwSp{} within projects (against \TvvdTNewSp{} and \TvvwTNewSp{}), serious spillover \TRoTvSs{} and \TRoTvwSs{} (against \TvvdTNewSs{} and \TvvwTNewSs{}). Trained on the replayed TAWOS labels, the model with the new features still ranks serious spillover better within Red Hat projects (mean gain \TRoTrSs{} over \TRoTrProj{} projects, against \TvdZNewSs{}). These reruns were added after the full run, so we report them but keep the paper's labels everywhere else. For Red Hat we replayed a random sample of 300 committed issues from its public Jira (the sample, scripts and counts for both sources are in the repository). None had been resolved at the sprint start. At the planned end the rule misjudged \RoEnd\% of them (95\% interval \RoEndCI) and at mid-sprint \RoMid\%. Flipping that share of unfinished issues at random changes about \RoFlipSp\% of spillover and \RoFlipSs\% of serious-spillover labels; we did not rerun the Red Hat models.
 
-\subsection*{The two further labels: seriously late and scope churn}
+\subsection*{Further feature rounds and the two further labels}
 
-The hypothesis tests for these two labels are in Table~\ref{tab:hyp}. The tables below give their rows of Tables~\ref{tab:planauc}, \ref{tab:inauc}, \ref{tab:fair} and \ref{tab:transfer}.
-
-\begin{table}[h]
-\centering
-\small
-\caption{Planning-time ROC-AUC for the two further labels; columns as in Table~\ref{tab:planauc}.}
-\label{tab:planaucx}
-\setlength{\tabcolsep}{4pt}
-\begin{tabular}{@{}lrrrrrr@{}}
-\toprule
-& \multicolumn{3}{c}{Time split} & \multicolumn{3}{c}{LOPO} \\
-\cmidrule(lr){2-4}\cmidrule(l){5-7}
-Outcome & scope & strict & +new & scope & strict & +new \\
-\midrule
-\tabinput{tables/planning_auc_extra.tex}
-\bottomrule
-\end{tabular}
-\end{table}
-
-\begin{table}[h]
-\centering
-\small
-\caption{In-sprint ROC-AUC for seriously late; columns as in Table~\ref{tab:inauc}.}
-\label{tab:inaucx}
-\footnotesize
-\setlength{\tabcolsep}{2.4pt}
-\begin{tabular}{@{}llrrrrrr@{}}
-\toprule
-Outcome & At & scope & worki & choet & +ctx & ours & +worki \\
-\midrule
-\tabinput{tables/insprint_auc_extra.tex}
-\bottomrule
-\end{tabular}
-\end{table}
-
-\begin{table*}[h]
-\centering
-\footnotesize
-\caption{What each family adds during the sprint for seriously late; columns as in Table~\ref{tab:fair}.}
-\label{tab:fairx}
-\setlength{\tabcolsep}{4pt}
-\begin{tabular}{@{}llccc@{}}
-\toprule
-Outcome & At & Burndown shape added & Planning context added & Our progress counts \\
-& & ours+worki $-$ ours & choet+ctx $-$ choet & ours $-$ choet+ctx \\
-\midrule
-\tabinput{tables/fair_extra.tex}
-\bottomrule
-\end{tabular}
-\end{table*}
-
-\begin{table*}[h]
-\centering
-\footnotesize
-\caption{Trained on TAWOS, scored on each Red Hat project, for the two further labels; columns as in Table~\ref{tab:transfer}.}
-\label{tab:transferx}
-\setlength{\tabcolsep}{4pt}
-\begin{tabular}{@{}lrccccc@{}}
-\toprule
-Outcome & $k$ & scope & strict & strict+new & New features & History alone \\
-\midrule
-\tabinput{tables/transfer_extra.tex}
-\bottomrule
-\end{tabular}
-\end{table*}
-
-\subsection*{A second round of features (exploratory)}
-\label{sec:round2}
-
-After the main study we tried three further ideas on top of strict+new. The plan and a rule for success were fixed before the run: a gain counts only if its interval is above zero both pooled and within projects, in both sources. No idea met the rule.
-
-\emph{Calendar features.} The earlier paper found that sprints planned to end on a Friday or at the weekend close late more often \cite{abusharkh2027}. The weekday of the planned end and of the start, and whether the sprint spans the year end, raise late closure on TAWOS when pooled (\dQTCalLc{} \cQTCalLc) but not within projects (\dWTCalLc{} \cWTCalLc), and not on Red Hat (\dQRCalLc{} \cQRCalLc).
-
-\emph{Depth and haste.} How many earlier sprints each committed issue has been in, and the share of issues added in the last day before the start, help serious spillover on Red Hat (\dQRDepSs{} \cQRDepSs{} pooled, \dWRDepSs{} \cWRDepSs{} within projects) but not on TAWOS (\dQTDepSs{} \cQTDepSs).
-
-\emph{An issue-level model.} A model predicts for each committed issue whether it will be resolved by the planned end, and the sprint model receives the summed risks, in the way issue-level baselines have been aggregated before \cite{sprint2vec}. For serious spillover it adds \dQTIssSs{} \cQTIssSs{} on TAWOS and \dQRIssSs{} \cQRIssSs{} on Red Hat, clear in neither. A first run had shown a larger gain on TAWOS that moved when the rows were merely reordered, so we repeated the step with five seeds: the gain ranges from \QSeedMinT{} to \QSeedMaxT{} on TAWOS and from \QSeedMinR{} to \QSeedMaxR{} on Red Hat. Inside a sprint, the issue model ranks which issue will be left over at an AUC of \QRankT{} on TAWOS and \QRankR{} on Red Hat, little better than issue age alone (\QAgeT{} and \QAgeR).
-
-None of the three changes plain spillover. Together with the small size of the gains above, we found no further planning-time gain with these features.
-
-\subsection*{A third round of features (exploratory)}
-\label{sec:round3}
-
-A third round followed the same protocol: twelve ideas on top of strict+new, listed with the success rule before any result was computed. They were recency weighting of training sprints, training on both sources together, team-relative size, the share of hidden issues, the size distribution of the issues, short-term dynamics, an ensemble of boosting and logistic regression, a continuous target, project maturity, a small tuning grid, the age distribution of the issues, and a compact feature set. We also added the issue status at sprint start (active, in review, never touched) on Red Hat, rebuilt from the status log. Together that makes 69 idea--label--source comparisons. Only two had a pooled interval above zero, none had one within projects, and none passed in both sources, which is about what chance gives for that many looks. The status features changed within-project AUC by at most 0.01 and every interval included zero. The compact set stayed within 0.025 AUC of the full set in every comparison, so most of the signal sits in a few features. A cohort from SonarSource, mostly one project and without story points, was too small to confirm anything: the four new features gave (pooled AUC) $+0.016$, $+0.046$ and $+0.006$ for spillover, serious spillover and late closure, all intervals including zero. We report this as a negative result: among the features and learners tried here we found no further planning-time gain.
-
-\subsection*{A fourth round: people (exploratory)}
-\label{sec:round4}
-
-TAWOS keeps the full assignee history, the author of every change and every comment with its date, so a fourth round rebuilt five people features as they stood at the sprint start, with the plan and success rule written before any result: the share of committed issues with no assignee, committed issues per assignee, the share held by the busiest assignee, the median number of people who had touched each committed issue, and the share of assignees new since the previous sprint. Of the \PpPairs{} committed issue--sprint pairs, \PpUnassigned\% had no assignee at the start, and \PpReplayed\% had their assignee rebuilt from the history (the rest never changed hands). Under time-valid training the five together add \PpDSp{} \PpCSp{} for spillover (\PpWSp{} \PpXSp{} within projects), \PpDSs{} \PpCSs{} for serious spillover (\PpWSs{} \PpXSs{} within) and \PpDLc{} \PpCLc{} for late closure. None meets the rule, so the same fields were not pulled for Red Hat. Of the \PpSingles{} single-feature comparisons, \PpSinglesPass{} cleared zero both pooled and within projects (issues per assignee, for serious spillover), about what chance gives for that many looks, and it does not hold under the per-project split. Team size added to the strict set or to the choet counts gave no clear gain either. As far as these exports record them, the people behind a sprint add no detectable gain beyond its committed issues and its history.
+Three further rounds of planning-time features were run after the main study, each with its plan and success rule fixed before any result: a gain counted only if its interval was above zero both pooled and within projects, in both sources. The second round tried calendar features, the depth and haste of the committed issues, and an issue-level model. The third tried twelve more ideas, among them recency weighting, team-relative size, hidden issues and issue status. The fourth rebuilt five features of the people behind the committed issues, on TAWOS. No idea met its rule. The supplementary material reports every round in full. It also gives the rows of Tables~\ref{tab:planauc}, \ref{tab:inauc}, \ref{tab:fair} and \ref{tab:transfer} for seriously late and scope churn, whose hypothesis tests are in Table~\ref{tab:hyp}.
 
 \subsection*{Each new feature on its own (exploratory)}
 
