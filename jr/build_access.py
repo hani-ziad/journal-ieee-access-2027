@@ -85,6 +85,7 @@ responsibility for the content.
 """
 
 BIOS = r"""
+\raggedbottom
 \begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{hani_abusharkh.jpg}}]{Hani AbuSharkh}
 received the M.A.Sc. degree in information systems technology from Concordia University, Montreal, QC,
 Canada, in 2011. He is currently pursuing the Ph.D. degree in informatics and computing at United Arab
