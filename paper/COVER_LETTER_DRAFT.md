@@ -12,7 +12,7 @@ We submit "What Predicts Sprint Spillover Without Hindsight? A Two-Source Benchm
 
 **Data and code.** All data are public. The code, the reconstructed data, the plan and a script that checks the manuscript's statements against the result files are in a public repository named in the Data Availability section.
 
-**AI use.** Claude (Anthropic) was used to write and run the analysis code and to draft and edit the text, as stated in the Acknowledgment. The authors checked all statements, numbers and references.
+**AI use.** The first author set the research question, approved the study design and checked all statements, numbers and references. Under his direction, Claude (Anthropic) was used to write and run the analysis code and to draft and edit the text, as stated in the Acknowledgment.
 
 This manuscript is not under review elsewhere.
 

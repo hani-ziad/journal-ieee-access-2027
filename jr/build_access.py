@@ -74,10 +74,11 @@ ACK = r"""\section*{Acknowledgment}
 %% IEEE requires the AI system, the sections that use AI-generated content and the level of use to be
 %% stated here. This paragraph describes how the work was actually done in the Claude project. Keep it
 %% accurate: if you rewrite sections yourself or review the code, change the wording to match.
-The sprint-start reconstruction code reused here was written for \cite{abusharkh2027}. The authors used Claude (Anthropic), a large language model, to write and run the
+The sprint-start reconstruction code reused here was written for \cite{abusharkh2027}. The first author set the research question, approved the study
+design and every change to it, and checked all statements, numbers and references. Under his direction,
+Claude (Anthropic), a large language model, was used to write and run the
 analysis code behind every result in Sections III-B, III-C and IV and the Appendix, and to draft and edit
-the text of every section. The first author set the research question, approved the study
-design and every change to it, and checked all statements, numbers and references. The authors take full
+the text of every section. The authors reviewed the manuscript and take full
 responsibility for the content.
 %% After you rewrite the Introduction and Discussion yourself, add: "The author wrote the Introduction
 %% and Discussion."
