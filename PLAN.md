@@ -375,3 +375,29 @@ Reading rule, fixed now: a difference "holds" only with the interval above zero 
 The four features "survive text" for a label if (b) holds for it. Everything is reported whichever way it goes.
 
 - **Result (30 Nov 2026).** 27,765 pairs all have text; 13,342 had it rebuilt from the change log. (a) Text adds nothing to our set: spillover -0.034 [-0.082, +0.003] (within -0.031 [-0.093, +0.011]), serious spillover -0.023 [-0.065, +0.011], late closure -0.013 [-0.032, +0.005]. (b) The four features survive text for spillover: +0.018 [+0.005, +0.033], within +0.021 [+0.007, +0.037]; for serious spillover pooled +0.020 [+0.003, +0.042] but within +0.022 [-0.010, +0.060], so it does not hold; late closure -0.001. (c) Text against strict: spillover -0.022 [-0.073, +0.017], serious spillover -0.016 (within -0.038 [-0.063, -0.008], worse), late closure -0.013. This is a simple bag-of-words representation on TAWOS only, not Sprint2Vec's learned embedding, so it does not test their method. Not added to the paper yet.
+
+## 20. Paired tests across projects (added 3 Dec 2026, AFTER the results; check)
+
+Why: the supervisor asked for a classical null-hypothesis test (a t-test) next to the planned project-level bootstrap.
+This was not planned. It is reported as a check and changes no hypothesis verdict.
+Code: jr/paired_tests.py. Results: results/paired_tests/ (per_project_auc.csv, tests.csv, and an Excel copy with the
+formulas, Journal_H1_paired_tests.xlsx).
+
+Method: same model, features and per-project time split as the H1 comparison. For every project with both classes
+among its test sprints, AUC of strict and of strict+new on that project's test sprints only. Null hypothesis: the mean
+per-project difference is zero. Two-sided paired t-test and Wilcoxon signed-rank test (zeros dropped). Holm over the six
+tests (spillover, serious spillover, late closure; TAWOS, Red Hat). Each new feature alone is also tested (24 tests,
+exploratory, not adjusted, not in the paper).
+
+Result (four features as a group; mean per-project AUC difference, p by t-test, p by Wilcoxon, projects up/down):
+- TAWOS spillover: +0.043, 0.167, 0.017, 14/3 of 22.
+- TAWOS serious spillover: +0.070, 0.054, 0.082, 13/8 of 23.
+- TAWOS late closure: -0.002, 0.829, 0.910, 11/11 of 26.
+- Red Hat spillover: +0.002, 0.892, 0.275, 6/4 of 11.
+- Red Hat serious spillover: +0.122, 0.023, 0.020, 13/3 of 17.
+- Red Hat late closure: +0.001, 0.911, 1.000, 9/8 of 17.
+No test is below 0.05 after Holm (smallest adjusted p 0.10). The planned bootstrap test pools the test sprints, so large
+projects weigh more; here every project weighs the same, and projects with one to three sprints of the rarer class
+have very noisy AUCs (Moodle, one sprint without spillover in the test set: -0.44 on TAWOS spillover).
+Reading: the pooled gains stand as reported; the gain is not uniform across projects. One sentence in Robustness, one
+table in the Appendix, one row in the later-analyses table.

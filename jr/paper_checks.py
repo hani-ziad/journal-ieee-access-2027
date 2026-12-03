@@ -496,6 +496,20 @@ _unc = [l for l in _rb.splitlines() if l.startswith("Uncleaned")][0].split("&")
 check("In every one the new features keep a clear gain for spillover on TAWOS, and strict+new keeps a clear gain over scope for serious spillover",
       all(_lo(f"cP{v}NewSp") > 0 and _lo(f"cP{v}HistSs") > 0 for v in "UKRHF") and "*" in _unc[1] and "*" in _unc[5])
 
+# paired tests across projects (PLAN.md 20; added 3 Dec 2026)
+_pt = pd.read_csv(jr.ROOT / "results" / "paired_tests" / "tests.csv")
+_pt = _pt[_pt.features == "all four"].set_index(["source", "outcome"])
+check("No test stays below 0.05 after a Holm adjustment over the six", min(_pt.p_t_holm.min(), _pt.p_wilcoxon_holm.min()) > 0.05)
+_a, _b = _pt.loc[("TAWOS", "spillover")], _pt.loc[("Red Hat", "serious_spillover")]
+check("gives every project one vote",
+      (_a.improved, _a.worse, _a.projects) == (14, 3, 22) and _a.p_t > 0.05 > _a.p_wilcoxon)
+check("they show that the gain is not uniform across projects",
+      (_b.improved, _b.worse, _b.projects) == (13, 3, 17) and max(_b.p_t, _b.p_wilcoxon) < 0.05)
+_pp = pd.read_csv(jr.ROOT / "results" / "paired_tests" / "per_project_auc.csv")
+_mo = _pp[(_pp.source == "TAWOS") & (_pp.outcome == "spillover") & (_pp.project == "Moodle")].iloc[0]
+check("one project with a single sprint without spillover in its test set loses 0.44",
+      _mo.negatives == 1 and round(_mo["auc_all four"] - _mo.auc_strict, 2) == -0.44)
+
 print(f"{n - len(fails)} of {n} checks pass")
 print("FAILS:", fails)
 

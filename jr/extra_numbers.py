@@ -1,5 +1,6 @@
 """Write paper/tables/extranums.tex: the velocity-ratio baseline (PLAN.md section 17) and the cold-start comparison
-(section 18, part C), both sources. Added 30 Nov 2026, after the main results.
+(section 18, part C), both sources, added 30 Nov 2026, and the paired tests across projects (section 20, 3 Dec 2026).
+All after the main results.
 
     python -m jr.extra_numbers        (after jr.velocity_rule and jr.coldstart on both cohorts)
 """
@@ -39,6 +40,15 @@ def main():
     import json
     cov = json.loads((ROOT / "results" / "tawos_all_clean" / "text_coverage.json").read_text())
     m["TxReplayed"] = f"{round(100 * cov['pairs_text_replayed'] / cov['pairs'])}"
+    pt = pd.read_csv(ROOT / "results" / "paired_tests" / "tests.csv")  # PLAN.md section 20 (3 Dec 2026)
+    pt = pt[pt.features == "all four"].set_index(["source", "outcome"])
+    for src, c in (("TAWOS", "T"), ("Red Hat", "R")):
+        for o, k in OUT:
+            r = pt.loc[(src, o)]
+            m[f"PtN{c}{k}"], m[f"PtD{c}{k}"] = f"{int(r.projects)}", num(r.mean_diff)
+            m[f"PtT{c}{k}"], m[f"PtW{c}{k}"] = f"{r.p_t:.3f}", f"{r.p_wilcoxon:.3f}"
+            m[f"PtUp{c}{k}"], m[f"PtDn{c}{k}"] = f"{int(r.improved)}", f"{int(r.worse)}"
+    m["PtHolmMin"] = f"{min(pt.p_t_holm.min(), pt.p_wilcoxon_holm.min()):.2f}"
     (ROOT / "paper" / "tables" / "extranums.tex").write_text("".join(f"\\newcommand{{\\{k}}}{{{v}}}\n" for k, v in m.items()))
     print(len(m), "macros")
 
