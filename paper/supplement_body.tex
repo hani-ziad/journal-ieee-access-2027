@@ -92,7 +92,7 @@ Outcome & $k$ & scope & strict & strict+new & New features & History alone \\
 \section*{Paired tests across projects (check)}
 \label{sec:paired}
 
-Table~\ref{tab:paired} gives the paired tests across projects that the paper's Robustness section summarises. For each project with both classes among its test sprints, the AUC of strict and of strict+new was computed on that project's test sprints alone, and the differences were tested against zero. Every project counts once. On TAWOS spillover one project with a single sprint without spillover in its test set loses 0.44, which alone moves the $t$-test.
+Table~\ref{tab:paired} gives the paired tests across projects that the paper's Robustness section summarises. For each project with both classes among its test sprints, the AUC of strict and of strict+new was computed on that project's test sprints alone, and the differences were tested against zero. Every project counts once, so a project with one or two test sprints of the rarer class weighs as much as a large one; that makes these tests noisier than the pooled test of the paper. For spillover on TAWOS the mean gain is \PtDTSp, and for serious spillover on Red Hat \PtDRSs. On TAWOS spillover one project with a single sprint without spillover in its test set loses 0.44, which alone moves the $t$-test.
 
 \begin{table}[h]
 \centering

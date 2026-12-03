@@ -399,6 +399,7 @@ Result (four features as a group; mean per-project AUC difference, p by t-test, 
 No test is below 0.05 after Holm (smallest adjusted p 0.10). The planned bootstrap test pools the test sprints, so large
 projects weigh more; here every project weighs the same, and projects with one to three sprints of the rarer class
 have very noisy AUCs (Moodle, one sprint without spillover in the test set: -0.44 on TAWOS spillover).
-Reading: the pooled gains stand as reported; the gain is not uniform across projects. A short passage in Robustness, the
-table in the supplementary file (Table S5; moved there the same day to keep the paper at 19 pages), one row in the
-later-analyses table.
+Reading: the pooled gains stand as reported; the gain is not uniform across projects. One sentence in Robustness, the
+table in the supplementary file (Table S5; moved there the same day to keep the paper at 19 pages), and a mention in
+the within-project row of the later-analyses table. To make room, the Robustness paragraph no longer lists the six
+variants by name; the Appendix does.

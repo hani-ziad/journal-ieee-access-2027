@@ -499,11 +499,11 @@ check("In every one the new features keep a clear gain for spillover on TAWOS, a
 # paired tests across projects (PLAN.md 20; added 3 Dec 2026)
 _pt = pd.read_csv(jr.ROOT / "results" / "paired_tests" / "tests.csv")
 _pt = _pt[_pt.features == "all four"].set_index(["source", "outcome"])
-check("No test stays below 0.05 after a Holm adjustment over the six", min(_pt.p_t_holm.min(), _pt.p_wilcoxon_holm.min()) > 0.05)
+check("none stays below 0.05 after a Holm adjustment", min(_pt.p_t_holm.min(), _pt.p_wilcoxon_holm.min()) > 0.05)
 _a, _b = _pt.loc[("TAWOS", "spillover")], _pt.loc[("Red Hat", "serious_spillover")]
-check("gives every project one vote",
+check("give every project one vote",
       (_a.improved, _a.worse, _a.projects) == (14, 3, 22) and _a.p_t > 0.05 > _a.p_wilcoxon)
-check("they show that the gain is not uniform across projects",
+check("so the gain is not uniform across projects",
       (_b.improved, _b.worse, _b.projects) == (13, 3, 17) and max(_b.p_t, _b.p_wilcoxon) < 0.05)
 _pp = pd.read_csv(jr.ROOT / "results" / "paired_tests" / "per_project_auc.csv")
 _mo = _pp[(_pp.source == "TAWOS") & (_pp.outcome == "spillover") & (_pp.project == "Moodle")].iloc[0]

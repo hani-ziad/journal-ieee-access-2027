@@ -135,7 +135,7 @@ P = {
  "P70": ([4], "Part of the loss is because older models had less data. After controlling for that, age itself still explains about half the loss or more for two outcomes."),
  "P71": ([1], "Three more rounds of new ideas were tried, with success rules set in advance. None gave a reliable gain."),
  "P72": ([3,4], "The words in the task titles and descriptions were tried in a simple form. They did not help, and the four new facts still helped with the text included. This tests simple word counts only, not the earlier study's more advanced method."),
- "P73": ([2, 7], "The main comparisons were repeated under six changed setups. The two key gains stayed clear in all of them. A simpler test that gives each project one equal vote (a paired t-test) is weaker: most projects improve, but not all, so the gain is not the same everywhere."),
+ "P73": ([2, 3], "The main comparisons were repeated under six changed setups. The two key gains stayed clear in all of them. A simpler test that gives each project one equal vote (a paired t-test) is weaker: most projects improve, but not all, so the gain is not the same everywhere."),
  "P74": ([1], "Advice for a running sprint: just track how much is done, how much is left, and how fast it is going. That carries nearly all the signal."),
  "P75": ([1,3,4], "Advice before a sprint: look at four cheap facts about the planned tasks. A team does not need its own model; one trained on other teams does as well. Models should be retrained regularly because they get worse with age."),
  "P76": ([2], "Two cautions. A warning cut-off must be set locally for each group of teams. And for something as common as spillover, warning on every sprint is nearly as good as a model."),
