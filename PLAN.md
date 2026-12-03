@@ -403,3 +403,6 @@ Reading: the pooled gains stand as reported; the gain is not uniform across proj
 table in the supplementary file (Table S5; moved there the same day to keep the paper at 19 pages), and a mention in
 the within-project row of the later-analyses table. To make room, the Robustness paragraph no longer lists the six
 variants by name; the Appendix does.
+Same day: the method section (Outcomes, Features and Protocol) now states why the project-level bootstrap is the test and not
+a paired t-test: the quantity is a difference of pooled AUCs, sprints of one project are not independent, and per-project
+AUCs are unstable with one or two sprints of the rarer class in a test set.

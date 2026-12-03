@@ -501,7 +501,7 @@ _pt = pd.read_csv(jr.ROOT / "results" / "paired_tests" / "tests.csv")
 _pt = _pt[_pt.features == "all four"].set_index(["source", "outcome"])
 check("none stays below 0.05 after a Holm adjustment", min(_pt.p_t_holm.min(), _pt.p_wilcoxon_holm.min()) > 0.05)
 _a, _b = _pt.loc[("TAWOS", "spillover")], _pt.loc[("Red Hat", "serious_spillover")]
-check("give every project one vote",
+check("per-project AUCs are unstable when a test set holds only one or two sprints of the rarer class",
       (_a.improved, _a.worse, _a.projects) == (14, 3, 22) and _a.p_t > 0.05 > _a.p_wilcoxon)
 check("so the gain is not uniform across projects",
       (_b.improved, _b.worse, _b.projects) == (13, 3, 17) and max(_b.p_t, _b.p_wilcoxon) < 0.05)
