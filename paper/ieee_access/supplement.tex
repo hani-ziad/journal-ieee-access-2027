@@ -47,6 +47,43 @@
 \newcommand{\PpReplayed}{61}
 \newcommand{\PpSingles}{15}
 \newcommand{\PpSinglesPass}{1}
+\newcommand{\PtNTSp}{22}
+\newcommand{\PtDTSp}{+0.043}
+\newcommand{\PtTTSp}{0.167}
+\newcommand{\PtWTSp}{0.017}
+\newcommand{\PtUpTSp}{14}
+\newcommand{\PtDnTSp}{3}
+\newcommand{\PtNTSs}{23}
+\newcommand{\PtDTSs}{+0.070}
+\newcommand{\PtTTSs}{0.054}
+\newcommand{\PtWTSs}{0.082}
+\newcommand{\PtUpTSs}{13}
+\newcommand{\PtDnTSs}{8}
+\newcommand{\PtNTLc}{26}
+\newcommand{\PtDTLc}{$-$0.002}
+\newcommand{\PtTTLc}{0.829}
+\newcommand{\PtWTLc}{0.910}
+\newcommand{\PtUpTLc}{11}
+\newcommand{\PtDnTLc}{11}
+\newcommand{\PtNRSp}{11}
+\newcommand{\PtDRSp}{+0.002}
+\newcommand{\PtTRSp}{0.892}
+\newcommand{\PtWRSp}{0.275}
+\newcommand{\PtUpRSp}{6}
+\newcommand{\PtDnRSp}{4}
+\newcommand{\PtNRSs}{17}
+\newcommand{\PtDRSs}{+0.122}
+\newcommand{\PtTRSs}{0.023}
+\newcommand{\PtWRSs}{0.020}
+\newcommand{\PtUpRSs}{13}
+\newcommand{\PtDnRSs}{3}
+\newcommand{\PtNRLc}{17}
+\newcommand{\PtDRLc}{+0.001}
+\newcommand{\PtTRLc}{0.911}
+\newcommand{\PtWRLc}{1.000}
+\newcommand{\PtUpRLc}{9}
+\newcommand{\PtDnRLc}{8}
+\newcommand{\PtHolmMin}{0.10}
 \begin{document}
 \begin{center}
 {\Large\bfseries Supplementary Material\par}
@@ -56,7 +93,7 @@
 Hani AbuSharkh, Salah Bouktif, Rafat Damseh and Maryam Hanif
 \end{center}
 
-\noindent This file reports in full the three exploratory rounds of planning-time features that the paper's Appendix summarises, and the result rows for the two further labels (seriously late and scope churn). Every analysis here was run after the main study; plans and success rules are in the repository named in the paper's Data Availability section. Feature sets, outcomes and intervals are as defined in the paper.
+\noindent This file reports in full the three exploratory rounds of planning-time features that the paper's Appendix summarises, the result rows for the two further labels (seriously late and scope churn), and the paired tests across projects that the Robustness section summarises. Every analysis here was run after the main study; plans and success rules are in the repository named in the paper's Data Availability section. Feature sets, outcomes and intervals are as defined in the paper.
 
 \section*{A second round of features (exploratory)}
 \label{sec:round2}
@@ -149,6 +186,30 @@ Outcome & $k$ & scope & strict & strict+new & New features & History alone \\
 \midrule
 Seriously late & 17 & 0.598 & 0.618 & 0.628 & +0.010 [+0.001, +0.019] & +0.019 [$-$0.015, +0.062] \\
 Scope churn & 17 & 0.508 & 0.499 & 0.510 & +0.011 [$-$0.012, +0.032] & $-$0.008 [$-$0.049, +0.041] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{Paired tests across projects (check)}
+\label{sec:paired}
+
+Table~\ref{tab:paired} gives the paired tests across projects that the paper's Robustness section summarises. For each project with both classes among its test sprints, the AUC of strict and of strict+new was computed on that project's test sprints alone, and the differences were tested against zero. Every project counts once. On TAWOS spillover one project with a single sprint without spillover in its test set loses 0.44, which alone moves the $t$-test.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Paired tests across projects for the four new features (strict+new $-$ strict, per-project AUC; added after the main results). $n$: projects with both classes in the test set. $p_t$: two-sided paired $t$-test. $p_W$: Wilcoxon signed-rank test. Up and down: projects whose AUC rises or falls. Not adjusted for the six tests; the smallest Holm-adjusted value is \PtHolmMin.}
+\label{tab:paired}
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+& Outcome & $n$ & Mean $\Delta$ & $p_t$ & $p_W$ & Up & Down \\
+\midrule
+TAWOS & Spillover & \PtNTSp & \PtDTSp & \PtTTSp & \PtWTSp & \PtUpTSp & \PtDnTSp \\
+& Serious spillover & \PtNTSs & \PtDTSs & \PtTTSs & \PtWTSs & \PtUpTSs & \PtDnTSs \\
+& Late closure & \PtNTLc & \PtDTLc & \PtTTLc & \PtWTLc & \PtUpTLc & \PtDnTLc \\
+Red Hat & Spillover & \PtNRSp & \PtDRSp & \PtTRSp & \PtWRSp & \PtUpRSp & \PtDnRSp \\
+& Serious spillover & \PtNRSs & \PtDRSs & \PtTRSs & \PtWRSs & \PtUpRSs & \PtDnRSs \\
+& Late closure & \PtNRLc & \PtDRLc & \PtTRLc & \PtWRLc & \PtUpRLc & \PtDnRLc \\
 \bottomrule
 \end{tabular}
 \end{table}

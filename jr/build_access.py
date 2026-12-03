@@ -166,7 +166,7 @@ SUP_FRONT = r"""\begin{document}
 Hani AbuSharkh, Salah Bouktif, Rafat Damseh and Maryam Hanif
 \end{center}
 
-\noindent This file reports in full the three exploratory rounds of planning-time features that the paper's Appendix summarises, and the result rows for the two further labels (seriously late and scope churn). Every analysis here was run after the main study; plans and success rules are in the repository named in the paper's Data Availability section. Feature sets, outcomes and intervals are as defined in the paper.
+\noindent This file reports in full the three exploratory rounds of planning-time features that the paper's Appendix summarises, the result rows for the two further labels (seriously late and scope churn), and the paired tests across projects that the Robustness section summarises. Every analysis here was run after the main study; plans and success rules are in the repository named in the paper's Data Availability section. Feature sets, outcomes and intervals are as defined in the paper.
 
 """
 

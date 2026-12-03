@@ -88,3 +88,27 @@ Outcome & $k$ & scope & strict & strict+new & New features & History alone \\
 \bottomrule
 \end{tabular}
 \end{table}
+
+\section*{Paired tests across projects (check)}
+\label{sec:paired}
+
+Table~\ref{tab:paired} gives the paired tests across projects that the paper's Robustness section summarises. For each project with both classes among its test sprints, the AUC of strict and of strict+new was computed on that project's test sprints alone, and the differences were tested against zero. Every project counts once. On TAWOS spillover one project with a single sprint without spillover in its test set loses 0.44, which alone moves the $t$-test.
+
+\begin{table}[h]
+\centering
+\small
+\caption{Paired tests across projects for the four new features (strict+new $-$ strict, per-project AUC; added after the main results). $n$: projects with both classes in the test set. $p_t$: two-sided paired $t$-test. $p_W$: Wilcoxon signed-rank test. Up and down: projects whose AUC rises or falls. Not adjusted for the six tests; the smallest Holm-adjusted value is \PtHolmMin.}
+\label{tab:paired}
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+& Outcome & $n$ & Mean $\Delta$ & $p_t$ & $p_W$ & Up & Down \\
+\midrule
+TAWOS & Spillover & \PtNTSp & \PtDTSp & \PtTTSp & \PtWTSp & \PtUpTSp & \PtDnTSp \\
+& Serious spillover & \PtNTSs & \PtDTSs & \PtTTSs & \PtWTSs & \PtUpTSs & \PtDnTSs \\
+& Late closure & \PtNTLc & \PtDTLc & \PtTTLc & \PtWTLc & \PtUpTLc & \PtDnTLc \\
+Red Hat & Spillover & \PtNRSp & \PtDRSp & \PtTRSp & \PtWRSp & \PtUpRSp & \PtDnRSp \\
+& Serious spillover & \PtNRSs & \PtDRSs & \PtTRSs & \PtWRSs & \PtUpRSs & \PtDnRSs \\
+& Late closure & \PtNRLc & \PtDRLc & \PtTRLc & \PtWRLc & \PtUpRLc & \PtDnRLc \\
+\bottomrule
+\end{tabular}
+\end{table}

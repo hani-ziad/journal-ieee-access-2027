@@ -448,7 +448,7 @@ Because issue text helped Sprint2Vec \cite{sprint2vec}, a later check added a si
 \subsection{Robustness}
 \label{sec:robust}
 
-The main planning-time comparisons were repeated under four variants (a tuned model, a single calendar cut, without two unusual projects, and before the measurability check) and on two subsets (projects with good sprint-history coverage, and test sprints with no story-point fallback). In every one the new features keep a clear gain for spillover on TAWOS, and strict+new keeps a clear gain over scope for serious spillover. The Appendix gives the numbers (Table~\ref{tab:robust}) and the calibration (Table~\ref{tab:calibration}). A simpler test, added after the main results, gives every project one vote: a paired $t$-test and a Wilcoxon signed-rank test on the per-project AUCs with and without the new features (Table~\ref{tab:paired}). For spillover on TAWOS, \PtUpTSp{} of \PtNTSp{} projects improve and \PtDnTSp{} get worse, with a mean gain of \PtDTSp{} ($p = \PtTTSp$ by the $t$-test, \PtWTSp{} by Wilcoxon). For serious spillover on Red Hat, \PtUpRSs{} of \PtNRSs{} improve and \PtDnRSs{} get worse, with a mean gain of \PtDRSs{} ($p = \PtTRSs$ and \PtWRSs). No test stays below 0.05 after a Holm adjustment over the six. These tests weigh a project with one or two test sprints of the rarer class as much as a large one, so they are noisier than the pooled test, and they show that the gain is not uniform across projects.
+The main planning-time comparisons were repeated under four variants (a tuned model, a single calendar cut, without two unusual projects, and before the measurability check) and on two subsets (projects with good sprint-history coverage, and test sprints with no story-point fallback). In every one the new features keep a clear gain for spillover on TAWOS, and strict+new keeps a clear gain over scope for serious spillover. The Appendix gives the numbers (Table~\ref{tab:robust}) and the calibration (Table~\ref{tab:calibration}). A simpler test, added after the main results, gives every project one vote: a paired $t$-test and a Wilcoxon signed-rank test on the per-project AUCs with and without the new features (supplementary material). For spillover on TAWOS, \PtUpTSp{} of \PtNTSp{} projects improve and \PtDnTSp{} get worse (mean gain \PtDTSp; $p = \PtTTSp$ by the $t$-test, \PtWTSp{} by Wilcoxon). For serious spillover on Red Hat, \PtUpRSs{} of \PtNRSs{} improve and \PtDnRSs{} get worse (\PtDRSs; $p = \PtTRSs$ and \PtWRSs). No test stays below 0.05 after a Holm adjustment over the six. These tests weigh a project with one or two test sprints of the rarer class as much as a large one, so they are noisier than the pooled test, and they show that the gain is not uniform across projects.
 
 
 \section{Discussion}
@@ -751,27 +751,6 @@ Variant & Sp & Ss & Lc & Sp & Ss & Lc \\
 Outcome & Stage & Brier & Ref. & ECE & Slope \\
 \midrule
 \tabinput{tables/calibration.tex}
-\bottomrule
-\end{tabular}
-\end{table}
-
-Table~\ref{tab:paired} gives the paired tests across projects. For each project with both classes among its test sprints, the AUC of strict and of strict+new was computed on that project's test sprints alone, and the differences were tested against zero. Every project counts once. On TAWOS spillover one project with a single sprint without spillover in its test set loses 0.44, which alone moves the $t$-test.
-
-\begin{table}[h]
-\centering
-\small
-\caption{Paired tests across projects for the four new features (strict+new $-$ strict, per-project AUC; added after the main results). $n$: projects with both classes in the test set. $p_t$: two-sided paired $t$-test. $p_W$: Wilcoxon signed-rank test. Up and down: projects whose AUC rises or falls. Not adjusted for the six tests; the smallest Holm-adjusted value is \PtHolmMin.}
-\label{tab:paired}
-\begin{tabular}{@{}llrrrrrr@{}}
-\toprule
-& Outcome & $n$ & Mean $\Delta$ & $p_t$ & $p_W$ & Up & Down \\
-\midrule
-TAWOS & Spillover & \PtNTSp & \PtDTSp & \PtTTSp & \PtWTSp & \PtUpTSp & \PtDnTSp \\
-& Serious spillover & \PtNTSs & \PtDTSs & \PtTTSs & \PtWTSs & \PtUpTSs & \PtDnTSs \\
-& Late closure & \PtNTLc & \PtDTLc & \PtTTLc & \PtWTLc & \PtUpTLc & \PtDnTLc \\
-Red Hat & Spillover & \PtNRSp & \PtDRSp & \PtTRSp & \PtWRSp & \PtUpRSp & \PtDnRSp \\
-& Serious spillover & \PtNRSs & \PtDRSs & \PtTRSs & \PtWRSs & \PtUpRSs & \PtDnRSs \\
-& Late closure & \PtNRLc & \PtDRLc & \PtTRLc & \PtWRLc & \PtUpRLc & \PtDnRLc \\
 \bottomrule
 \end{tabular}
 \end{table}
