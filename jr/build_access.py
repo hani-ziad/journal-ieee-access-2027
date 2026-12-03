@@ -55,7 +55,7 @@ FRONT = r"""\begin{document}
 
 \title{What Predicts Sprint Spillover Without Hindsight? A Two-Source Benchmark of Feature Families on Public Jira Data}
 
-\author{\uppercase{Hani AbuSharkh}\authorrefmark{1,2}, \uppercase{Salah Bouktif}\authorrefmark{2}, \uppercase{Rafat Damseh}\authorrefmark{2}, and \uppercase{Maryam Hanif}\authorrefmark{2}}
+\author{\uppercase{Hani AbuSharkh}\authorrefmark{1,2}, \uppercase{Salah Bouktif}\authorrefmark{2}, and \uppercase{Rafat Damseh}\authorrefmark{2}}
 
 \address[1]{Higher Colleges of Technology, Al Ain, United Arab Emirates (e-mail: habusharkh@hct.ac.ae)}
 \address[2]{United Arab Emirates University, Al Ain, United Arab Emirates}
@@ -124,16 +124,7 @@ Emirates University, Al Ain. His research interests include machine learning and
 medical image computing and computer-aided diagnosis.
 \end{IEEEbiography}
 
-\begin{IEEEbiographynophoto}{Maryam Hanif}
-is a Researcher at United Arab Emirates University, Al Ain, United Arab Emirates, and a Data Analyst at
-BrandSafway, Dubai, United Arab Emirates. She previously worked as an AI engineering intern at e\&
-(etisalat), as a data analyst intern in technology and risk at RAI, and as an IT operations specialist
-at Al Rayan Investment PJSC, Abu Dhabi. Her work focuses on data analytics and applied artificial
-intelligence.
-\end{IEEEbiographynophoto}
 \vspace{0pt plus 1filll}%% IEEEtran puts stretchable space (plus 1fil) before each biography; this stronger glue takes it, so the last biographies are not spread down the page
-%% Drafted 29 Nov 2026 from her LinkedIn profile (education not shown there); Maryam should add her
-%% degrees and approve the text.
 
 \EOD
 
@@ -163,7 +154,7 @@ SUP_FRONT = r"""\begin{document}
 \medskip
 {\large What Predicts Sprint Spillover Without Hindsight? A Two-Source Benchmark of Feature Families on Public Jira Data\par}
 \medskip
-Hani AbuSharkh, Salah Bouktif, Rafat Damseh and Maryam Hanif
+Hani AbuSharkh, Salah Bouktif and Rafat Damseh
 \end{center}
 
 \noindent This file reports in full the three exploratory rounds of planning-time features that the paper's Appendix summarises, the result rows for the two further labels (seriously late and scope churn), and the paired tests across projects that the Robustness section summarises. Every analysis here was run after the main study; plans and success rules are in the repository named in the paper's Data Availability section. Feature sets, outcomes and intervals are as defined in the paper.

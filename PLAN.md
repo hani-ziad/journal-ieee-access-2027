@@ -417,3 +417,5 @@ story points alone score 0.736, as high as its best models on five start-of-spri
 within), and it names change-log replay and time-ordered validation as future work.
 The paper now cites it in the Introduction and in Related Work (three sentences). No analysis was changed. To stay at 19
 pages, wording was shortened in Related Work, the Conclusion and the last Appendix subsection; no number or claim was removed.
+
+Same night: Maryam Hanif removed from the author list at Hani's request (three authors: AbuSharkh, Bouktif, Damseh). Author block, biography, supplement byline and cover letter only.

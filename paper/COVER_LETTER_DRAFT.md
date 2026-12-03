@@ -17,4 +17,4 @@ We submit "What Predicts Sprint Spillover Without Hindsight? A Two-Source Benchm
 This manuscript is not under review elsewhere.
 
 Sincerely,
-Hani AbuSharkh, on behalf of the authors (Salah Bouktif, Rafat Damseh and Maryam Hanif)
+Hani AbuSharkh, on behalf of the authors (Salah Bouktif and Rafat Damseh)

@@ -151,3 +151,7 @@ The CCECE sprint-risk paper was rewritten on 8 Nov as an audit, with a new title
 - Related work: the earlier paper's "shuffling added 0.07 AUC" now says part of that gap is drift between time windows, as the CCECE audit found (test windows 27% to 47% late).
 
 `main.tex` and `ieee_access/access_paper.tex` were patched with the same strings instead of rebuilt, so they match what `jr.build_paper` and `jr.build_access` now produce. A stand-in compile of main.tex gives 15 pages with no undefined references. `main_preview.pdf` was not regenerated. The CCECE audit's other findings (within-project scores, count baselines) are already in this paper's Section 6.5 and its burndown and count comparisons, so nothing else needed changing.
+
+## 3 Dec 2026 (night): three authors
+
+At Hani's request Maryam Hanif was removed from the journal. Authors are now Hani AbuSharkh, Salah Bouktif and Rafat Damseh. Changed: author block, affiliation note, her biography, the supplement byline and the cover letter. No text, number or analysis changed. Still 19 pages.
