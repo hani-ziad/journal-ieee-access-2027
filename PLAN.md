@@ -406,3 +406,14 @@ variants by name; the Appendix does.
 Same day: the method section (Outcomes, Features and Protocol) now states why the project-level bootstrap is the test and not
 a paired t-test: the quantity is a difference of pooled AUCs, sprints of one project are not independent, and per-project
 AUCs are unstable with one or two sprints of the rarer class in a test set.
+
+## 21. Related work: Szava et al. (added 3 Dec 2026, night)
+
+A competition check found one new paper on the same topic: Szava, Sik-Lanyi and Guzsvinecz, "Explainable AI for early
+sprint delivery risk prediction across agile software projects", Algorithms 19(11), 987, 10 Nov 2026. It predicts sprint
+underachievement on the Choetkiertikul 2018 dataset (five project families, 3,834 rows) from a published start-of-sprint
+snapshot, with random folds and leave-one-project-out, no change-log replay and no time order. In its own tables planned
+story points alone score 0.736, as high as its best models on five start-of-sprint features (0.722 across projects, 0.737
+within), and it names change-log replay and time-ordered validation as future work.
+The paper now cites it in the Introduction and in Related Work (three sentences). No analysis was changed. To stay at 19
+pages, wording was shortened in Related Work, the Conclusion and the last Appendix subsection; no number or claim was removed.
