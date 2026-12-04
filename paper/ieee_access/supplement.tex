@@ -84,6 +84,13 @@
 \newcommand{\PtUpRLc}{9}
 \newcommand{\PtDnRLc}{8}
 \newcommand{\PtHolmMin}{0.10}
+\newcommand{\LnLRSs}{+0.031}
+\newcommand{\LnLRSsCI}{[+0.005, +0.065]}
+\newcommand{\LnRFSs}{+0.025}
+\newcommand{\LnRFSsCI}{[+0.004, +0.052]}
+\newcommand{\LnGBSs}{+0.017}
+\newcommand{\LnGBSsCI}{[$-$0.008, +0.048]}
+\newcommand{\LnAddMax}{0.004}
 \begin{document}
 \begin{center}
 {\Large\bfseries Supplementary Material\par}
@@ -93,7 +100,7 @@
 Hani AbuSharkh, Salah Bouktif and Rafat Damseh
 \end{center}
 
-\noindent This file reports in full the three exploratory rounds of planning-time features that the paper's Appendix summarises, the result rows for the two further labels (seriously late and scope churn), and the paired tests across projects that the Robustness section summarises. Every analysis here was run after the main study; plans and success rules are in the repository named in the paper's Data Availability section. Feature sets, outcomes and intervals are as defined in the paper.
+\noindent This file reports in full the three exploratory rounds of planning-time features that the paper's Appendix summarises, the result rows for the two further labels (seriously late and scope churn), the paired tests across projects and the three-learner table that the Robustness section summarises. Every analysis here was run after the main study; plans and success rules are in the repository named in the paper's Data Availability section. Feature sets, outcomes and intervals are as defined in the paper.
 
 \section*{A second round of features (exploratory)}
 \label{sec:round2}
@@ -210,6 +217,41 @@ TAWOS & Spillover & \PtNTSp & \PtDTSp & \PtTTSp & \PtWTSp & \PtUpTSp & \PtDnTSp 
 Red Hat & Spillover & \PtNRSp & \PtDRSp & \PtTRSp & \PtWRSp & \PtUpRSp & \PtDnRSp \\
 & Serious spillover & \PtNRSs & \PtDRSs & \PtTRSs & \PtWRSs & \PtUpRSs & \PtDnRSs \\
 & Late closure & \PtNRLc & \PtDRLc & \PtTRLc & \PtWRLc & \PtUpRLc & \PtDnRLc \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{The three learners (check)}
+\label{sec:learners}
+
+Table~\ref{tab:learners} repeats the main TAWOS comparisons with logistic regression and a random forest beside gradient boosting, from the same result files; the Red Hat replication uses gradient boosting only. With all three, the new features help spillover and not late closure, progress counts beat burndown shape during a sprint, and adding burndown shape changes AUC by at most \LnAddMax. The new features give a clear gain for serious spillover on TAWOS with the two other learners (\LnLRSs{} \LnLRSsCI{} and \LnRFSs{} \LnRFSsCI, against \LnGBSs{} \LnGBSsCI{} for gradient boosting). History over scope varies more by learner; logistic regression gains most for late closure, where the project feature works as a per-team intercept.
+
+\begin{table}[H]
+\centering
+\small
+\caption{The main TAWOS comparisons under all three learners: differences in AUC, per-project time split, pooled. $^{\ast}$: 95\% project-level interval excludes zero. strict carries the project as a feature, so ``history and project'' mixes the two.}
+\label{tab:learners}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+& Spillover & Serious sp. & Late closure \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{New features (strict+new $-$ strict)}} \\
+\quad Logistic regression & +0.033$^{\ast}$ & +0.031$^{\ast}$ & +0.001 \\
+\quad Random forest & +0.018$^{\ast}$ & +0.025$^{\ast}$ & +0.001 \\
+\quad Gradient boosting & +0.037$^{\ast}$ & +0.017 & +0.001 \\
+\multicolumn{4}{@{}l}{\emph{History and project (strict $-$ scope)}} \\
+\quad Logistic regression & $-$0.013 & +0.023 & +0.163$^{\ast}$ \\
+\quad Random forest & +0.005 & +0.062 & +0.013 \\
+\quad Gradient boosting & $-$0.003 & +0.071$^{\ast}$ & +0.042 \\
+\multicolumn{4}{@{}l}{\emph{Counts over burndown at 50\% (ours $-$ worki)}} \\
+\quad Logistic regression & +0.205$^{\ast}$ & +0.160$^{\ast}$ & --- \\
+\quad Random forest & +0.176$^{\ast}$ & +0.193$^{\ast}$ & --- \\
+\quad Gradient boosting & +0.194$^{\ast}$ & +0.178$^{\ast}$ & --- \\
+\multicolumn{4}{@{}l}{\emph{Burndown added at 50\% (ours+worki $-$ ours)}} \\
+\quad Logistic regression & +0.004 & $-$0.001 & --- \\
+\quad Random forest & 0.000 & $-$0.001 & --- \\
+\quad Gradient boosting & 0.000 & 0.000 & --- \\
 \bottomrule
 \end{tabular}
 \end{table}

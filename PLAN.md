@@ -419,3 +419,12 @@ The paper now cites it in the Introduction and in Related Work (three sentences)
 pages, wording was shortened in Related Work, the Conclusion and the last Appendix subsection; no number or claim was removed.
 
 Same night: Maryam Hanif removed from the author list at Hani's request (three authors: AbuSharkh, Bouktif, Damseh). Author block, biography, supplement byline and cover letter only.
+
+## 22. Back to 19 pages after the outside-review fixes (4 Dec 2026)
+
+The fixes of 4 Dec pushed the IEEE Access PDF to 20 pages (only the third biography on page 20). To return to 19:
+the three-learner table and its detail moved from the Appendix to the supplementary file (new last section; the
+Robustness section keeps the one-sentence summary and the three serious-spillover numbers); wording was shortened in
+the Introduction AI sentence, two captions, Data Availability, the Acknowledgment and three Appendix paragraphs; and
+jr/build_access.py puts `\vspace{-1.5\baselineskip}` before the second and third biographies. No number or claim was
+removed; 161 of 161 checks pass. Overleaf shows 19 pages.

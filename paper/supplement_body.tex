@@ -112,3 +112,23 @@ Red Hat & Spillover & \PtNRSp & \PtDRSp & \PtTRSp & \PtWRSp & \PtUpRSp & \PtDnRS
 \bottomrule
 \end{tabular}
 \end{table}
+
+\section*{The three learners (check)}
+\label{sec:learners}
+
+Table~\ref{tab:learners} repeats the main TAWOS comparisons with logistic regression and a random forest beside gradient boosting, from the same result files; the Red Hat replication uses gradient boosting only. With all three, the new features help spillover and not late closure, progress counts beat burndown shape during a sprint, and adding burndown shape changes AUC by at most \LnAddMax. The new features give a clear gain for serious spillover on TAWOS with the two other learners (\LnLRSs{} \LnLRSsCI{} and \LnRFSs{} \LnRFSsCI, against \LnGBSs{} \LnGBSsCI{} for gradient boosting). History over scope varies more by learner; logistic regression gains most for late closure, where the project feature works as a per-team intercept.
+
+\begin{table}[h]
+\centering
+\small
+\caption{The main TAWOS comparisons under all three learners: differences in AUC, per-project time split, pooled. $^{\ast}$: 95\% project-level interval excludes zero. strict carries the project as a feature, so ``history and project'' mixes the two.}
+\label{tab:learners}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+& Spillover & Serious sp. & Late closure \\
+\midrule
+\tabinput{tables/learners.tex}
+\bottomrule
+\end{tabular}
+\end{table}

@@ -78,9 +78,8 @@ The sprint-start reconstruction code reused here was written for \cite{abusharkh
 design and every change to it, and checked all statements, numbers and references. Under his direction,
 Claude (Anthropic) \cite{claude}, a large language model, was used to write and run the
 analysis code behind every result in Sections III-B, III-C and IV and the Appendix, and to draft and edit
-the text of every section. To check this work, every number in the text and tables is written by scripts
-from the result files, and an automated test compares each verbal claim with those files; the code, the
-result files and the test are in the public repository. The authors reviewed the manuscript and take full
+the text of every section. Every number in the text and tables is written by scripts from the result files, and an
+automated test compares each verbal claim with those files; all are in the public repository. The authors reviewed the manuscript and take full
 responsibility for the content.
 %% After you rewrite the Introduction and Discussion yourself, add: "The author wrote the Introduction
 %% and Discussion."
@@ -105,6 +104,7 @@ learning for software project management.
 
 %% Drafted 29 Nov 2026 from each author's public UAEU or IEEE profile and titles given by Hani;
 %% each author must check and approve their own text. Photos supplied by Hani.
+\vspace{-1.5\baselineskip}%% closes part of the class's gap before a biography so the three fit on one page
 \begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{salah_bouktif.jpg}}]{Salah Bouktif}
 received the engineering degree in computer science in 1994 and the master's degree in industrial
 computing in 1996 from the University of Tunis, Tunisia, and the Ph.D. degree in computer science from
@@ -117,6 +117,7 @@ include search-based software engineering, software quality and testing, machine
 mining.
 \end{IEEEbiography}
 
+\vspace{-1.5\baselineskip}%% closes part of the class's gap before a biography so the three fit on one page
 \begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{rafat_damseh.jpg}}]{Rafat Damseh}
 received the Ph.D. degree from Polytechnique Montr\'eal, Canada. He led machine
 learning projects at the Computational Clinical Neuroimaging Group of the MGH Martinos Center for
@@ -159,7 +160,7 @@ SUP_FRONT = r"""\begin{document}
 Hani AbuSharkh, Salah Bouktif and Rafat Damseh
 \end{center}
 
-\noindent This file reports in full the three exploratory rounds of planning-time features that the paper's Appendix summarises, the result rows for the two further labels (seriously late and scope churn), and the paired tests across projects that the Robustness section summarises. Every analysis here was run after the main study; plans and success rules are in the repository named in the paper's Data Availability section. Feature sets, outcomes and intervals are as defined in the paper.
+\noindent This file reports in full the three exploratory rounds of planning-time features that the paper's Appendix summarises, the result rows for the two further labels (seriously late and scope churn), the paired tests across projects and the three-learner table that the Robustness section summarises. Every analysis here was run after the main study; plans and success rules are in the repository named in the paper's Data Availability section. Feature sets, outcomes and intervals are as defined in the paper.
 
 """
 
