@@ -76,9 +76,11 @@ ACK = r"""\section*{Acknowledgment}
 %% accurate: if you rewrite sections yourself or review the code, change the wording to match.
 The sprint-start reconstruction code reused here was written for \cite{abusharkh2027}. The first author set the research question, approved the study
 design and every change to it, and checked all statements, numbers and references. Under his direction,
-Claude (Anthropic), a large language model, was used to write and run the
+Claude (Anthropic) \cite{claude}, a large language model, was used to write and run the
 analysis code behind every result in Sections III-B, III-C and IV and the Appendix, and to draft and edit
-the text of every section. The authors reviewed the manuscript and take full
+the text of every section. To check this work, every number in the text and tables is written by scripts
+from the result files, and an automated test compares each verbal claim with those files; the code, the
+result files and the test are in the public repository. The authors reviewed the manuscript and take full
 responsibility for the content.
 %% After you rewrite the Introduction and Discussion yourself, add: "The author wrote the Introduction
 %% and Discussion."
@@ -184,7 +186,7 @@ def main():
     src = (PAPER / "main.tex").read_text()
     pre, rest = src.split(r"\begin{document}", 1)
     # number macros
-    macros = inline("tables/numbers.tex") + "\n" + inline("tables/textnums.tex") + "\n" + inline("tables/tvnums.tex") + "\n" + inline("tables/reopennums.tex") + "\n" + inline("tables/peoplenums.tex") + "\n" + inline("tables/extranums.tex") + "\n"
+    macros = inline("tables/numbers.tex") + "\n" + inline("tables/textnums.tex") + "\n" + inline("tables/tvnums.tex") + "\n" + inline("tables/reopennums.tex") + "\n" + inline("tables/peoplenums.tex") + "\n" + inline("tables/extranums.tex") + "\n" + inline("tables/learnernums.tex") + "\n"
     # body: from the abstract to the end of the bibliography
     body = rest[rest.index(r"\begin{abstract}"):rest.index(r"\end{thebibliography}") + len(r"\end{thebibliography}")]
     body = body.replace(r"\begin{IEEEkeywords}", r"\begin{keywords}").replace(r"\end{IEEEkeywords}", r"\end{keywords}")

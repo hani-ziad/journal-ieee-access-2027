@@ -176,7 +176,7 @@ check("little better than issue age alone", 0 < rkT["model"] - rkT["age"] < 0.05
 check("None of the three changes plain spillover",
       all(q.loc[("spillover", st), "p_lo"] <= 0 <= q.loc[("spillover", st), "p_hi"] for q in (qT, qR) for st in ("+calendar", "+depth", "+issue model")))
 check("met none of their success rules", not any(passes(qT, o, st) and passes(qR, o, st) for o, st in R2))
-check(r"mean within-project gain \dPZNewSs{} over 16 testable projects, positive in 14", Z("serious_spillover", "strict+new - strict", "ci_low") > 0
+check(r"mean within-project gain \dPZNewSs{} over \ZKSs{} testable projects, positive in \ZPosSs{}", Z("serious_spillover", "strict+new - strict", "ci_low") > 0
       and (lambda q: int(((q["strict+new"] - q["strict"]) > 0).sum()) == 14 and int(q.dropna().shape[0]) == 16)(pd.read_csv(RHR / "transfer_per_project.csv").query("outcome == 'serious_spillover'").pivot_table(index="project", columns="features", values="auc").dropna())
       and int(pd.read_csv(RHR / "transfer_differences.csv").set_index(["outcome", "comparison"]).loc[("serious_spillover", "strict+new - strict"), "projects"]) == 16)
 check(r"Within projects, history alone adds \dPWStrSs{} \cPWStrSs{} for serious spillover on TAWOS and \dPYStrSs{} \cPYStrSs{} on Red Hat",
@@ -382,7 +382,7 @@ tvt = pd.read_csv(jr.ROOT / "results" / "redhat_clean" / "timevalid_transfer.csv
 check("still ranks serious spillover better inside Red Hat projects", tvt.loc[("serious_spillover", NS), "ci_low"] > 0)
 wkd = {s: pd.read_csv(jr.ROOT / "results" / d / "timevalid_weekday.csv").iloc[0] for s, d in (("T", "tawos_all_clean"), ("R", "redhat_clean"))}
 check("no clear edge over the calendar on TAWOS, and a clear one on Red Hat", wkd["T"].ci_low <= 0 and wkd["R"].ci_low > 0)
-check(r"a model with them ranks serious spillover better within Red Hat projects (mean gain \TvdZNewSs{}, \TvZProj{} projects), while team history adds no clear gain",
+check(r"a model with them ranks serious spillover better within Red Hat projects on sprints that began after the TAWOS data end (mean gain \TvdZNewSs{}, \TvZProj{} projects), while team history adds no clear gain",
       tvt.loc[("serious_spillover", NS), "ci_low"] > 0 and tvt.loc[("serious_spillover", "strict - scope"), "ci_low"] <= 0
       and int(tvt.loc[("serious_spillover", NS), "projects"]) == 14)
 check("within projects neither gain is clear for the same label in the other source",
@@ -509,6 +509,19 @@ _pp = pd.read_csv(jr.ROOT / "results" / "paired_tests" / "per_project_auc.csv")
 _mo = _pp[(_pp.source == "TAWOS") & (_pp.outcome == "spillover") & (_pp.project == "Moodle")].iloc[0]
 check("one project with a single sprint without spillover in its test set loses 0.44",
       _mo.negatives == 1 and round(_mo["auc_all four"] - _mo.auc_strict, 2) == -0.44)
+
+# three learners (jr/learners_table.py; Table tab:learners)
+_lp = pall[pall.protocol == "time"].set_index(["model", "outcome", "comparison"])
+_li = pd.read_csv(R / "insprint_differences.csv"); _li = _li[(_li.protocol == "time") & (_li.checkpoint == 0.5)].set_index(["model", "outcome", "comparison"])
+_LRN = ["Logistic regression", "Random forest", GB]
+check("the new features help spillover and not late closure",
+      all(_lp.loc[(m, "spillover", "strict+new - strict"), "ci_low"] > 0 and _lp.loc[(m, "late_closure", "strict+new - strict"), "ci_low"] < 0 < _lp.loc[(m, "late_closure", "strict+new - strict"), "ci_high"] for m in _LRN))
+check("progress counts beat burndown shape during a sprint, and adding burndown shape changes AUC by at most \\LnAddMax",
+      all(_li.loc[(m, o, "ours - worki"), "ci_low"] > 0 for m in _LRN for o in ("spillover", "serious_spillover")))
+check("the new features give a clear gain for serious spillover on TAWOS",
+      all(_lp.loc[(m, "serious_spillover", "strict+new - strict"), "ci_low"] > 0 for m in _LRN[:2]) and _lp.loc[(GB, "serious_spillover", "strict+new - strict"), "ci_low"] < 0)
+check("logistic regression gains most for late closure",
+      _lp.xs("late_closure", level="outcome").xs("strict - scope", level="comparison").delta.idxmax() == "Logistic regression")
 
 print(f"{n - len(fails)} of {n} checks pass")
 print("FAILS:", fails)

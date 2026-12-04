@@ -155,3 +155,9 @@ The CCECE sprint-risk paper was rewritten on 8 Nov as an audit, with a new title
 ## 3 Dec 2026 (night): three authors
 
 At Hani's request Maryam Hanif was removed from the journal. Authors are now Hani AbuSharkh, Salah Bouktif and Rafat Damseh. Changed: author block, affiliation note, her biography, the supplement byline and the cover letter. No text, number or analysis changed. Still 19 pages.
+
+## 4 Dec 2026: outside review (Gemini) and fixes
+
+Applied: in-text citation of Claude (Introduction and Acknowledgment) and a sentence on how numbers are checked; three-learner table (tab:learners, from existing TAWOS results); abstract labels its transfer figure as the time-valid one; the 16 and 14 in the Introduction are now macros (ZKSs, ZPosSs); captions of tab:within and tab:timevalid say strict carries the project feature. New result reported: with logistic regression and random forest the new features give a clear serious-spillover gain on TAWOS, which gradient boosting does not.
+Not applied: H2 left as planned; replayed labels stay post hoc; the IEEE Access header and DOI are the template placeholder; Proposition 3 and Fig. 3 checked and correct. Red Hat LR/RF not run (needs the full Red Hat rerun).
+161 of 161 claim checks pass.

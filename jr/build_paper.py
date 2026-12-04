@@ -52,6 +52,7 @@ BIB = {
 "skellam1948": r"J. G. Skellam, ``A probability distribution derived from the binomial distribution by regarding the probability of success as variable between the sets of trials,'' \emph{J. R. Stat. Soc. Ser. B}, vol. 10, no. 2, pp. 257--261, 1948, doi: 10.1111/j.2517-6161.1948.tb00014.x.",
 "breiman2001": r"L. Breiman, ``Random forests,'' \emph{Mach. Learn.}, vol. 45, no. 1, pp. 5--32, 2001, doi: 10.1023/A:1010933404324.",
 "friedman2001": r"J. H. Friedman, ``Greedy function approximation: A gradient boosting machine,'' \emph{Ann. Statist.}, vol. 29, no. 5, pp. 1189--1232, 2001, doi: 10.1214/aos/1013203451.",
+"claude": r"Anthropic, ``Claude,'' large language model, 2026. [Online]. Available: \url{https://www.anthropic.com/claude}",
 "sklearn": r"F. Pedregosa \emph{et al.}, ``Scikit-learn: Machine learning in Python,'' \emph{J. Mach. Learn. Res.}, vol. 12, no. 85, pp. 2825--2830, 2011.",
 "field2007": r"C. A. Field and A. H. Welsh, ``Bootstrapping clustered data,'' \emph{J. R. Stat. Soc. Ser. B}, vol. 69, no. 3, pp. 369--390, 2007, doi: 10.1111/j.1467-9868.2007.00593.x.",
 "youden1950": r"W. J. Youden, ``Index for rating diagnostic tests,'' \emph{Cancer}, vol. 3, no. 1, pp. 32--35, 1950, doi: 10.1002/1097-0142(1950)3:1<32::AID-CNCR2820030106>3.0.CO;2-3.",
@@ -84,6 +85,7 @@ PRE = r"""% Journal draft for IEEE Access, assembled by jr/build_paper.py from m
 \input{tables/reopennums}
 \input{tables/peoplenums}
 \input{tables/extranums}
+\input{tables/learnernums}
 % \input is not expandable inside tabular in current LaTeX; the primitive is.
 \makeatletter\newcommand{\tabinput}[1]{\@@input #1 }\makeatother
 

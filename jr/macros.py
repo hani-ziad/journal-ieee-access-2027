@@ -266,6 +266,8 @@ def main():
             put(f"zP{OUTC[r.outcome]}{SETS[r.features]}", num(r.per_project_mean))
         put("ZKSs", f"{int(ta[ta.outcome == 'serious_spillover'].k.iloc[0])}")
         put("ZKSp", f"{int(ta[ta.outcome == 'spillover'].k.iloc[0])}")
+        tpp = pd.read_csv(RHR / "transfer_per_project.csv").query("outcome == 'serious_spillover'").pivot_table(index="project", columns="features", values="auc").dropna()
+        put("ZPosSs", f"{int(((tpp['strict+new'] - tpp['strict']) > 0).sum())}")  # projects where the new features help (transfer)
         rf = pd.read_csv(jr.ROOT / "data" / "redhat_clean" / "planning_frame.csv", parse_dates=["start_date"])
         put("RHProj", f"{rf.project.nunique()}")
         put("RHSprints", f"{len(rf):,}")
