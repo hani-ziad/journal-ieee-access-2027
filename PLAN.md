@@ -428,3 +428,24 @@ Robustness section keeps the one-sentence summary and the three serious-spillove
 the Introduction AI sentence, two captions, Data Availability, the Acknowledgment and three Appendix paragraphs; and
 jr/build_access.py puts `\vspace{-1.5\baselineskip}` before the second and third biographies. No number or claim was
 removed; 161 of 161 checks pass. Overleaf shows 19 pages.
+
+## 23. Two further checks after the outside review (fixed 4 Dec 2026, before any result)
+
+Both are exploratory, on TAWOS only (the Red Hat pull kept no text and no per-issue frame here), time-valid protocol of
+section 14, gradient boosting, same intervals. Neither changes a hypothesis verdict.
+
+**23a. A stronger text baseline (jr/text_risk_tests.py).** Section 19 used unsupervised text (TF-IDF, 50 SVD components,
+sprint mean). Here the text is supervised: a logistic regression on TF-IDF words and word pairs predicts, per committed
+issue, whether the issue was unfinished at the planned end. For each quarter it is fitted only on issues of training
+sprints whose outcome was known before the quarter; training sprints get out-of-fold scores (five folds by sprint), test
+sprints get scores from the model fitted on all those training issues. A sprint gets three features: mean, upper quartile
+and maximum of its issues' text risk. Sets: strict+textrisk, strict+new+textrisk. Rule: text "adds" if the pooled interval
+of strict+new+textrisk minus strict+new excludes zero for spillover or serious spillover; the four features "survive
+text" if strict+new+textrisk minus strict+textrisk excludes zero. Whatever comes out is reported.
+
+**23b. Spillover measured in story points (jr/points_label.py).** The spillover labels count issues, not effort. For
+nonempty sprints where at least 80% of committed issues carry story points at the sprint start, the points carry ratio is
+unfinished committed points over committed points (unestimated issues left out). Reported: how many sprints qualify,
+Spearman correlation of the two carry ratios, agreement (Cohen's kappa) of serious spillover at the same 0.30 threshold,
+and the two planning comparisons (strict+new minus strict, strict minus scope) on the points label and, for comparison,
+on the count label over the same sprints. No success rule: this is a description of how much the label choice matters.
