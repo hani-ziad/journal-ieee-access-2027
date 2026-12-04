@@ -1,4 +1,4 @@
-# Cover letter (draft, updated 30 Nov 2026; adapt before submission)
+# Cover letter (final text, 4 Dec 2026; submit with the manuscript)
 
 Dear Editor,
 
@@ -10,11 +10,15 @@ We submit "What Predicts Sprint Spillover Without Hindsight? A Two-Source Benchm
 
 **Relation to earlier work.** A conference paper by H. AbuSharkh and S. Bouktif, "Predicting sprint outcomes from reconstructed Jira state: Count baselines and a leakage audit", is under review at IEEE CCECE 2027 and is cited as [9]. The two papers share the sprint-start reconstruction code, seven of its eight TAWOS projects (part of the 26-project cohort here) and the ten MariaDB and MongoDB projects used as an outside check. No table or number is reused: every result in this manuscript was computed for it. New here are the second, independent source (17 Red Hat projects), the comparison of feature families under one protocol, the four planning-time features, the within-project and time-valid evaluation, cross-source transfer, model ageing, the label audit from replayed issue histories and the formal setting. The Introduction states this relation as well.
 
+**Supplementary material.** One supplementary PDF goes with the manuscript. It holds, in full, the exploratory feature rounds, the result rows for two further labels, the paired tests across projects and the three-learner table that the paper summarises.
+
 **Data and code.** All data are public. The code, the reconstructed data, the plan and a script that checks the manuscript's statements against the result files are in a public repository named in the Data Availability section.
 
 **AI use.** The first author set the research question, approved the study design and checked all statements, numbers and references. Under his direction, Claude (Anthropic) was used to write and run the analysis code and to draft and edit the text, as stated in the Acknowledgment.
 
-This manuscript is not under review elsewhere.
+This manuscript has not been published and is not under review elsewhere. All three authors have read and approved it.
 
 Sincerely,
-Hani AbuSharkh, on behalf of the authors (Salah Bouktif and Rafat Damseh)
+Hani AbuSharkh (corresponding author)
+College of Information Technology, United Arab Emirates University, Al Ain, and Higher Colleges of Technology, United Arab Emirates
+On behalf of Salah Bouktif and Rafat Damseh

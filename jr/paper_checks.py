@@ -485,7 +485,17 @@ _tx = pd.read_csv(jr.ROOT / "results" / "tawos_all_clean" / "text_diff.csv").set
 check("Text adds nothing to strict+new", all(_tx.loc[(o, "strict+new+text - strict+new"), "p_low"] < 0 and _tx.loc[(o, "strict+new+text - strict+new"), "pooled_delta"] < 0
                                              for o in ("spillover", "serious_spillover", "late_closure")))
 _k = _tx.loc[("spillover", "strict+new+text - strict+text")]
-check("With text in the model the four features still add for spillover", _k.p_low > 0 and _k.w_low > 0)
+check("Beside it the four features still add for spillover", _k.p_low > 0 and _k.w_low > 0)
+
+# supervised text and points label (PLAN.md 23; added 4 Dec 2026)
+_trk = pd.read_csv(jr.ROOT / "results" / "tawos_all_clean" / "text_risk_diff.csv").set_index(["outcome", "comparison"])
+check("adds nothing clear either", all(_trk.loc[(o, "strict+new+textrisk - strict+new"), "p_low"] < 0 < _trk.loc[(o, "strict+new+textrisk - strict+new"), "p_high"] or _trk.loc[(o, "strict+new+textrisk - strict+new"), "p_high"] <= 0
+                                       for o in ("spillover", "serious_spillover", "late_closure")))
+_k2, _k3 = _trk.loc[("spillover", "strict+new+textrisk - strict+textrisk")], _trk.loc[("serious_spillover", "strict+new+textrisk - strict+textrisk")]
+check("beside it the gain of the four features for spillover is no longer clear", _k2.p_low < 0 < _k2.p_high)
+check("clear pooled only", _k3.p_low > 0 and _k3.w_low < 0 < _k3.w_high and _k2.w_low < 0)
+_plj = _json.loads((jr.ROOT / "results" / "tawos_all_clean" / "points_label.json").read_text())
+check("a points-weighted carry ratio follows it closely", _plj["spearman"] > 0.9 and _plj["kappa"] > 0.8)
 
 # robustness summary sentence (30 Nov 2026): every variant keeps both intervals above zero
 import re as _re

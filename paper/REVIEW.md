@@ -163,3 +163,5 @@ Not applied: H2 left as planned; replayed labels stay post hoc; the IEEE Access 
 161 of 161 claim checks pass.
 
 4 Dec 2026, later: paper back to 19 pages. Three-learner table moved to the supplementary file (summary and the three serious-spillover numbers stay in Robustness), wording shortened in six places, 1.5 lines less space before the second and third biographies. No number or claim removed; 161/161 checks pass.
+
+4 Dec 2026, evening: two checks for the outside review's open points (PLAN 23). Supervised text adds nothing clear, but with it in the model the four features' spillover gain is no longer clear (+0.014 [-0.003, +0.028]); stated in the paper. Points-weighted spillover agrees with the issue-count label (Spearman 0.96, kappa 0.86). Not fixed and not fixable from the data: labels are not validated against any team's own record. Cover letter finalised (paper/Cover_Letter_IEEE_Access.docx).

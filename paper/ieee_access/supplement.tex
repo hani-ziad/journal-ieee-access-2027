@@ -47,6 +47,10 @@
 \newcommand{\PpReplayed}{61}
 \newcommand{\PpSingles}{15}
 \newcommand{\PpSinglesPass}{1}
+\newcommand{\TxKeepDSs}{+0.020}
+\newcommand{\TxKeepCSs}{[+0.003, +0.042]}
+\newcommand{\TxKeepWSs}{+0.022}
+\newcommand{\TxKeepXSs}{[$-$0.010, +0.060]}
 \newcommand{\PtNTSp}{22}
 \newcommand{\PtDTSp}{+0.043}
 \newcommand{\PtTTSp}{0.167}
@@ -84,6 +88,38 @@
 \newcommand{\PtUpRLc}{9}
 \newcommand{\PtDnRLc}{8}
 \newcommand{\PtHolmMin}{0.10}
+\newcommand{\PlN}{1{,}334}
+\newcommand{\PlAll}{2{,}409}
+\newcommand{\PlRho}{0.96}
+\newcommand{\PlKappa}{0.86}
+\newcommand{\PlAgree}{96}
+\newcommand{\PlTest}{438}
+\newcommand{\PlNewDP}{+0.038}
+\newcommand{\PlNewCP}{[+0.002, +0.095]}
+\newcommand{\PlNewWP}{+0.040}
+\newcommand{\PlNewXP}{[$-$0.029, +0.161]}
+\newcommand{\PlNewDC}{+0.025}
+\newcommand{\PlNewCC}{[$-$0.010, +0.075]}
+\newcommand{\PlNewWC}{+0.032}
+\newcommand{\PlNewXC}{[$-$0.032, +0.123]}
+\newcommand{\TrAddDSp}{+0.003}
+\newcommand{\TrAddCSp}{[$-$0.026, +0.025]}
+\newcommand{\TrAddWSp}{+0.005}
+\newcommand{\TrAddXSp}{[$-$0.017, +0.024]}
+\newcommand{\TrKeepDSp}{+0.014}
+\newcommand{\TrKeepCSp}{[$-$0.003, +0.028]}
+\newcommand{\TrKeepWSp}{+0.021}
+\newcommand{\TrKeepXSp}{[$-$0.007, +0.043]}
+\newcommand{\TrAddDSs}{+0.011}
+\newcommand{\TrAddCSs}{[$-$0.018, +0.036]}
+\newcommand{\TrAddWSs}{+0.015}
+\newcommand{\TrAddXSs}{[$-$0.014, +0.061]}
+\newcommand{\TrKeepDSs}{+0.026}
+\newcommand{\TrKeepCSs}{[+0.003, +0.053]}
+\newcommand{\TrKeepWSs}{$-$0.001}
+\newcommand{\TrKeepXSs}{[$-$0.027, +0.045]}
+\newcommand{\TrAddDLc}{$-$0.006}
+\newcommand{\TrAddCLc}{[$-$0.014, +0.000]}
 \newcommand{\LnLRSs}{+0.031}
 \newcommand{\LnLRSsCI}{[+0.005, +0.065]}
 \newcommand{\LnRFSs}{+0.025}
@@ -255,6 +291,15 @@ Table~\ref{tab:learners} repeats the main TAWOS comparisons with logistic regres
 \bottomrule
 \end{tabular}
 \end{table}
+
+\section*{Two further checks: supervised text and spillover in story points (exploratory)}
+\label{sec:further}
+
+Both checks were planned on 4 December 2026 after an outside review, before any result, on TAWOS with the time-valid protocol and gradient boosting.
+
+\emph{Supervised text.} The paper's text baseline is unsupervised. With it in the model, the gain of the four features for serious spillover is \TxKeepDSs{} \TxKeepCSs{} pooled and \TxKeepWSs{} \TxKeepXSs{} within projects. Here a logistic regression on TF-IDF words and word pairs predicts, for each committed issue, whether it was unfinished at the planned end. For each quarter it is fitted only on issues of training sprints whose outcome was known before the quarter; training sprints get out-of-fold scores (five folds by sprint). A sprint gets the mean, upper quartile and maximum of its issues' scores. Added to strict+new, this text risk changes AUC by \TrAddDSp{} \TrAddCSp{} for spillover (\TrAddWSp{} \TrAddXSp{} within projects), \TrAddDSs{} \TrAddCSs{} for serious spillover (\TrAddWSs{} \TrAddXSs) and \TrAddDLc{} \TrAddCLc{} for late closure, so text does not add by the rule set in advance. With text risk in the model, the four features add \TrKeepDSp{} \TrKeepCSp{} for spillover (\TrKeepWSp{} \TrKeepXSp{} within projects), which is not clear, and \TrKeepDSs{} \TrKeepCSs{} for serious spillover (\TrKeepWSs{} \TrKeepXSs{} within), clear pooled only. For spillover, then, supervised issue text and the four features carry overlapping information, and neither clearly adds to the other.
+
+\emph{Spillover in story points.} The spillover labels count issues. Of the \PlAll{} nonempty sprints, \PlN{} have story points on at least 80\% of their committed issues at the sprint start. On these, the points carry ratio (unfinished committed points over committed points) has a Spearman correlation of \PlRho{} with the issue carry ratio, and serious spillover at the same 0.30 threshold agrees for \PlAgree\% of sprints (Cohen's kappa \PlKappa). On the \PlTest{} test sprints, the four features add \PlNewDP{} \PlNewCP{} for the points label (\PlNewWP{} \PlNewXP{} within projects) and \PlNewDC{} \PlNewCC{} for the issue label (\PlNewWC{} \PlNewXC). Counting effort instead of issues therefore changes little. It does not answer the larger threat named in the paper, that a project may resolve issues later than the work stops.
 
 \begin{thebibliography}{9}
 \bibitem{abusharkh2027} H. AbuSharkh and S. Bouktif, ``Predicting sprint outcomes from reconstructed Jira state: Count baselines and a leakage audit,'' submitted to the IEEE Canadian Conf. Electr. Comput. Eng. (CCECE), 2027.

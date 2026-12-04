@@ -132,3 +132,12 @@ Table~\ref{tab:learners} repeats the main TAWOS comparisons with logistic regres
 \bottomrule
 \end{tabular}
 \end{table}
+
+\section*{Two further checks: supervised text and spillover in story points (exploratory)}
+\label{sec:further}
+
+Both checks were planned on 4 December 2026 after an outside review, before any result, on TAWOS with the time-valid protocol and gradient boosting.
+
+\emph{Supervised text.} The paper's text baseline is unsupervised. With it in the model, the gain of the four features for serious spillover is \TxKeepDSs{} \TxKeepCSs{} pooled and \TxKeepWSs{} \TxKeepXSs{} within projects. Here a logistic regression on TF-IDF words and word pairs predicts, for each committed issue, whether it was unfinished at the planned end. For each quarter it is fitted only on issues of training sprints whose outcome was known before the quarter; training sprints get out-of-fold scores (five folds by sprint). A sprint gets the mean, upper quartile and maximum of its issues' scores. Added to strict+new, this text risk changes AUC by \TrAddDSp{} \TrAddCSp{} for spillover (\TrAddWSp{} \TrAddXSp{} within projects), \TrAddDSs{} \TrAddCSs{} for serious spillover (\TrAddWSs{} \TrAddXSs) and \TrAddDLc{} \TrAddCLc{} for late closure, so text does not add by the rule set in advance. With text risk in the model, the four features add \TrKeepDSp{} \TrKeepCSp{} for spillover (\TrKeepWSp{} \TrKeepXSp{} within projects), which is not clear, and \TrKeepDSs{} \TrKeepCSs{} for serious spillover (\TrKeepWSs{} \TrKeepXSs{} within), clear pooled only. For spillover, then, supervised issue text and the four features carry overlapping information, and neither clearly adds to the other.
+
+\emph{Spillover in story points.} The spillover labels count issues. Of the \PlAll{} nonempty sprints, \PlN{} have story points on at least 80\% of their committed issues at the sprint start. On these, the points carry ratio (unfinished committed points over committed points) has a Spearman correlation of \PlRho{} with the issue carry ratio, and serious spillover at the same 0.30 threshold agrees for \PlAgree\% of sprints (Cohen's kappa \PlKappa). On the \PlTest{} test sprints, the four features add \PlNewDP{} \PlNewCP{} for the points label (\PlNewWP{} \PlNewXP{} within projects) and \PlNewDC{} \PlNewCC{} for the issue label (\PlNewWC{} \PlNewXC). Counting effort instead of issues therefore changes little. It does not answer the larger threat named in the paper, that a project may resolve issues later than the work stops.

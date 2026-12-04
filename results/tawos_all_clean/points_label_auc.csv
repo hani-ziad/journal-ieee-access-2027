@@ -1,0 +1,13 @@
+stage,outcome,checkpoint,protocol,features,n,n_all,pooled,within,projects
+planning,serious_spillover_points,,paper,scope,438,444,0.7182865658621692,0.6143599740090968,18
+planning,serious_spillover_points,,paper,strict,438,444,0.7438572259377727,0.6530214424951267,18
+planning,serious_spillover_points,,paper,strict+new,438,444,0.7659566734515847,0.6738141650422352,18
+planning,serious_spillover_points,,time-valid,scope,438,444,0.696695987205583,0.583170890188434,18
+planning,serious_spillover_points,,time-valid,strict,438,444,0.7279732480372202,0.6400259909031839,18
+planning,serious_spillover_points,,time-valid,strict+new,438,444,0.7661020645536494,0.6796621182586094,18
+planning,serious_spillover_count_same_sprints,,paper,scope,438,444,0.695871695871696,0.6730103806228374,18
+planning,serious_spillover_count_same_sprints,,paper,strict,438,444,0.7635135135135135,0.6678200692041523,18
+planning,serious_spillover_count_same_sprints,,paper,strict+new,438,444,0.7849346599346599,0.6885813148788927,18
+planning,serious_spillover_count_same_sprints,,time-valid,scope,438,444,0.6818755568755569,0.6512110726643598,18
+planning,serious_spillover_count_same_sprints,,time-valid,strict,438,444,0.7586501336501337,0.6671280276816609,18
+planning,serious_spillover_count_same_sprints,,time-valid,strict+new,438,444,0.7832640332640333,0.698961937716263,18

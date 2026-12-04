@@ -1,0 +1,12 @@
+{
+  "nonempty": 2409,
+  "qualify": 1334,
+  "projects": 26,
+  "spearman": 0.9577948230069953,
+  "kappa": 0.8628468151269295,
+  "agree": 0.9572713643178411,
+  "positive_count": 0.8058470764617691,
+  "positive_points": 0.808095952023988,
+  "serious_spillover_points_test": 438,
+  "serious_spillover_count_same_sprints_test": 438
+}

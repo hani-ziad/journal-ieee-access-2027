@@ -449,3 +449,15 @@ unfinished committed points over committed points (unestimated issues left out).
 Spearman correlation of the two carry ratios, agreement (Cohen's kappa) of serious spillover at the same 0.30 threshold,
 and the two planning comparisons (strict+new minus strict, strict minus scope) on the points label and, for comparison,
 on the count label over the same sprints. No success rule: this is a description of how much the label choice matters.
+
+**Results of section 23 (4 Dec 2026, evening).**
+- 23a: supervised text risk added to strict+new: spillover +0.003 [-0.026, +0.025], serious spillover +0.011 [-0.018, +0.036],
+  late closure -0.006 [-0.014, +0.000]. By the rule, text does not add. Four features with text risk in the model:
+  spillover +0.014 [-0.003, +0.028] (within +0.021 [-0.007, +0.043]), not clear; serious spillover +0.026 [+0.003, +0.053]
+  (within -0.001), clear pooled only. So against supervised text the four features do not "survive" for spillover; the
+  two carry overlapping information. Reported as such in the paper (Further rounds of features) and the supplement.
+- 23b: 1,334 of 2,409 nonempty sprints qualify (26 projects). Spearman 0.96, kappa 0.86, agreement 96%. Four features
+  on 438 test sprints: points label +0.038 [+0.002, +0.095], issue label +0.025 [-0.010, +0.075]. The label choice
+  (issues or points) changes little. The late-resolution threat is not answered by this.
+- Paper: one sentence each in the text paragraph and the Construct threat, one table row renamed, new last section in the
+  supplement (4 pages). Still 19 pages. 165 of 165 checks pass.

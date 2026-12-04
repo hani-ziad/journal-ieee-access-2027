@@ -49,6 +49,23 @@ def main():
             m[f"PtT{c}{k}"], m[f"PtW{c}{k}"] = f"{r.p_t:.3f}", f"{r.p_wilcoxon:.3f}"
             m[f"PtUp{c}{k}"], m[f"PtDn{c}{k}"] = f"{int(r.improved)}", f"{int(r.worse)}"
     m["PtHolmMin"] = f"{min(pt.p_t_holm.min(), pt.p_wilcoxon_holm.min()):.2f}"
+    pl = json.loads((ROOT / "results" / "tawos_all_clean" / "points_label.json").read_text())  # PLAN.md section 23b (4 Dec 2026)
+    pd_ = pd.read_csv(ROOT / "results" / "tawos_all_clean" / "points_label_diff.csv")
+    pd_ = pd_[pd_.protocol == "time-valid"].set_index(["outcome", "comparison"])
+    m["PlN"], m["PlAll"] = f"{pl['qualify']:,}".replace(",", "{,}"), f"{pl['nonempty']:,}".replace(",", "{,}")
+    m["PlRho"], m["PlKappa"], m["PlAgree"] = f"{pl['spearman']:.2f}", f"{pl['kappa']:.2f}", f"{round(100 * pl['agree'])}"
+    m["PlTest"] = f"{pl['serious_spillover_points_test']}"
+    for tag, o in (("P", "serious_spillover_points"), ("C", "serious_spillover_count_same_sprints")):
+        r = pd_.loc[(o, "strict+new - strict")]
+        m[f"PlNewD{tag}"], m[f"PlNewC{tag}"] = num(r.pooled_delta), iv(r.p_low, r.p_high)
+        m[f"PlNewW{tag}"], m[f"PlNewX{tag}"] = num(r.within_delta), iv(r.w_low, r.w_high)
+    tr = ROOT / "results" / "tawos_all_clean" / "text_risk_diff.csv"  # PLAN.md section 23a (4 Dec 2026)
+    x = pd.read_csv(tr).set_index(["outcome", "comparison"])
+    for o, k in OUT:
+        for tag, cmp in (("Add", "strict+new+textrisk - strict+new"), ("Keep", "strict+new+textrisk - strict+textrisk")):
+            r = x.loc[(o, cmp)]
+            m[f"Tr{tag}D{k}"], m[f"Tr{tag}C{k}"] = num(r.pooled_delta), iv(r.p_low, r.p_high)
+            m[f"Tr{tag}W{k}"], m[f"Tr{tag}X{k}"] = num(r.within_delta), iv(r.w_low, r.w_high)
     (ROOT / "paper" / "tables" / "extranums.tex").write_text("".join(f"\\newcommand{{\\{k}}}{{{v}}}\n" for k, v in m.items()))
     print(len(m), "macros")
 
