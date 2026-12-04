@@ -98,9 +98,18 @@ python -m jr.timevalid            # (TAWOS settings) time-valid rerun on TAWOS, 
 python -m jr.timevalid transfer   # (TAWOS settings) transfer on Red Hat sprints after the TAWOS cutoff
 JR_TAWOS_DIR=data/raw/redhat JR_EXCLUDE_UNRECORDED=1 python -m jr.timevalid   # the same on Red Hat, about 30 min
 python -m jr.timevalid table      # table and text macros for the paper
+# Later checks (TAWOS settings; each is described in PLAN.md)
+python -m jr.text_features        # issue text as it stood at each sprint start (PLAN 19)
+python -m jr.text_tests           # unsupervised text baseline (PLAN 19)
+python -m jr.text_risk_tests      # supervised text baseline, about 30 min (PLAN 23a)
+python -m jr.points_label         # spillover measured in story points, about 3 min (PLAN 23b)
+python -m jr.paired_tests         # paired t-test and Wilcoxon across projects (PLAN 20)
+python -m jr.learners_table       # the three-learner table for the supplementary file
+python -m jr.extra_numbers        # text macros for these checks
 python -m jr.tables               # the paper's tables
 python -m jr.macros               # every number in the paper's text
 python -m jr.build_paper          # assembles paper/main.tex from main_body.tex with the verified references
+python -m jr.build_access         # the IEEE Access version and the supplementary file (paper/ieee_access/)
 python -m jr.figures              # the paper's figure
 python -m jr.theory_checks        # the theory identities
 python -m jr.paper_checks         # every number in the paper's text
