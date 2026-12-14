@@ -29,7 +29,8 @@ Outcomes: late closure and spillover (as before), plus three new labels: serious
 | `jr/worki_features.py` | Worki-style R1 to R11, copied unchanged from the critique repository. |
 | `jr/run.py` | Every experiment: planning-time, in-sprint, outside projects. Primary comparisons carry two bootstrap intervals. |
 | `jr/theory_checks.py` | Checks every number in the theory section against the result files. |
-| `paper/main.tex` | The IEEE Access draft (IEEEtran journal class; still to be moved into the official IEEE Access template). Inputs `theory.tex`, `tables/*.tex` and `fig_primary.pdf`, all generated from the results. `REVIEW.md` lists what a reviewer will still raise. |
+| `paper/main.tex` | The paper in the IEEEtran journal class, assembled from `main_body.tex`. Inputs `theory.tex`, `tables/*.tex` and the figures, all generated from the results. |
+| `paper/ieee_access/` | The same paper in the IEEE Access template (`access_paper.tex`) and the supplementary file (`supplement.tex`, `supplement.pdf`), written by `jr/build_access.py`. |
 | `jr/theory_numbers.py`, `jr/tables.py`, `jr/figures.py` | Theory numbers and calibration, the paper's tables, and its figure, all from the result files. |
 | `jr/confirm.py`, `jr/binomial.py` | The confirmation set (19 projects not in the development run) and the binomial and beta-binomial predictors. |
 | `jr/paper_checks.py` | Checks every number typed into the paper's text against the result files. |

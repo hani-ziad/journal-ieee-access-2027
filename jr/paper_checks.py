@@ -118,7 +118,7 @@ check("Ours beats worki by 0.09 to 0.22 AUC", round(min(h2all), 2) == 0.09 and r
 check("on TAWOS, on the held-out subset and on Red Hat",
       all(I(o, "ours - worki", cp, col="ci_low") > 0 and C("in-sprint", o, "ours - worki", cp, "ci_low") > 0
           and X("in-sprint", o, "ours - worki", cp, "ci_low") > 0 for o in SPILL for cp in CPS))
-check("eleven burndown-chart indicators from an earlier study add no clear gain to counts of issues done and still open",
+check("burndown-chart indicators add no clear gain to counts of issues done and still open",
       all(W("in-sprint", o, "ours - worki", cp, "ci_low") > 0 and Y("in-sprint", o, "ours - worki", cp, "ci_low") > 0 for o in SPILL for cp in CPS)
       and max(max(W("in-sprint", o, "ours+worki - ours", cp), Y("in-sprint", o, "ours+worki - ours", cp)) for o in ALL4 for cp in CPS) < 0.01)
 check("burndown-shape indicators add no clear gain to simple progress counts in either source",
@@ -382,7 +382,7 @@ tvt = pd.read_csv(jr.ROOT / "results" / "redhat_clean" / "timevalid_transfer.csv
 check("still ranks serious spillover better inside Red Hat projects", tvt.loc[("serious_spillover", NS), "ci_low"] > 0)
 wkd = {s: pd.read_csv(jr.ROOT / "results" / d / "timevalid_weekday.csv").iloc[0] for s, d in (("T", "tawos_all_clean"), ("R", "redhat_clean"))}
 check("no clear edge over the calendar on TAWOS, and a clear one on Red Hat", wkd["T"].ci_low <= 0 and wkd["R"].ci_low > 0)
-check(r"a model with them ranks serious spillover better within Red Hat projects on sprints that began after the TAWOS data end (mean gain \TvdZNewSs{}, \TvZProj{} projects), while team history adds no clear gain",
+check(r"a model with them ranks serious spillover better within Red Hat projects on sprints that began after the TAWOS data end (mean gain \TvdZNewSs{}, \TvZProj{} projects)",
       tvt.loc[("serious_spillover", NS), "ci_low"] > 0 and tvt.loc[("serious_spillover", "strict - scope"), "ci_low"] <= 0
       and int(tvt.loc[("serious_spillover", NS), "projects"]) == 14)
 check("within projects neither gain is clear for the same label in the other source",
@@ -413,7 +413,7 @@ check(r"give AUC gains of \TvvdTNewSp{} for spillover on TAWOS (\TvvwTNewSp{} wi
 # reopened-issue audit (results/redhat_clean/reopen_audit)
 import json as _json
 ro = _json.loads((jr.ROOT / "results" / "redhat_clean" / "reopen_audit" / "summary.json").read_text())
-check(r"misjudge \TRoEnd\% of TAWOS issues and \RoEnd\% of sampled Red Hat ones at the planned end",
+check(r"misjudge \TRoEnd\% of committed TAWOS issue--sprint pairs and \RoEnd\% of sampled Red Hat issues at the planned end",
       ro["n"] == 300 and ro["errors"] == 0 and round(100 * ro["mismatch_at_planned_end"] / ro["n"], 1) == 2.7)
 check("None had been resolved at the sprint start", ro["resolved_at_start_but_counted_committed"] == 0)
 # full TAWOS replay (results/tawos_all_clean/reopen_audit.json, reopen_relabel.csv)

@@ -461,3 +461,10 @@ on the count label over the same sprints. No success rule: this is a description
   (issues or points) changes little. The late-resolution threat is not answered by this.
 - Paper: one sentence each in the text paragraph and the Construct threat, one table row renamed, new last section in the
   supplement (4 pages). Still 19 pages. 165 of 165 checks pass.
+
+## 24. Last edits before submission (14 Dec 2026)
+
+No analysis changed. Text only: abstract shortened to 249 words and its reopened-issue figure worded as issue-sprint
+pairs; a citation to Claude in every section (IEEE Access checklist); the two paired tests named; two sentences in the
+Discussion offering an untested reading of why the gains fall on different labels; one clause in the Conclusion on the
+supervised text baseline. The review log and cover letter were taken out of the public tree. 165 of 165 checks pass.
