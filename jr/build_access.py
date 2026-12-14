@@ -75,10 +75,10 @@ ACK = r"""\section*{Acknowledgment}
 %% stated here. This paragraph describes how the work was actually done in the Claude project. Keep it
 %% accurate: if you rewrite sections yourself or review the code, change the wording to match.
 The sprint-start reconstruction code reused here was written for \cite{abusharkh2027}. The first author set the research question, approved the study
-design and every change to it, and checked all statements, numbers and references. Under his direction,
-Claude (Anthropic) \cite{claude}, a large language model, was used to write and run the
-analysis code behind every result in Sections III-B, III-C and IV and the Appendix, and to draft and edit
-the text of every section. Every number in the text and tables is written by scripts from the result files, and an
+design and every change to it, directed each analysis and checked all statements, numbers and references.
+Claude (Anthropic) \cite{claude}, a large language model, was used as an assistant that followed his
+instructions: it wrote and ran analysis code for Sections III-B, III-C and IV and the Appendix, and
+helped draft and edit the text of all sections. Every number in the text and tables is written by scripts from the result files, and an
 automated test compares each verbal claim with those files; all are in the public repository. The authors reviewed the manuscript and take full
 responsibility for the content.
 %% After you rewrite the Introduction and Discussion yourself, add: "The author wrote the Introduction
@@ -88,6 +88,7 @@ responsibility for the content.
 
 BIOS = r"""
 \raggedbottom
+\vspace{-1.5\baselineskip}%% as for the other two biographies
 \begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{hani_abusharkh.jpg}}]{Hani AbuSharkh}
 received the M.A.Sc. degree in information systems technology from Concordia University, Montreal, QC,
 Canada, in 2011. He is currently pursuing the Ph.D. degree in informatics and computing at United Arab
@@ -160,7 +161,7 @@ SUP_FRONT = r"""\begin{document}
 Hani AbuSharkh, Salah Bouktif and Rafat Damseh
 \end{center}
 
-\noindent This file reports in full the three exploratory rounds of planning-time features that the paper's Appendix summarises, the result rows for the two further labels (seriously late and scope churn), the paired tests across projects and the three-learner table that the Robustness section summarises. Every analysis here was run after the main study; plans and success rules are in the repository named in the paper's Data Availability section. Feature sets, outcomes and intervals are as defined in the paper. As in the paper, the text was drafted with Claude (Anthropic), a large language model, under the first author's direction.
+\noindent This file reports in full the three exploratory rounds of planning-time features that the paper's Appendix summarises, the result rows for the two further labels (seriously late and scope churn), the paired tests across projects and the three-learner table that the Robustness section summarises. Every analysis here was run after the main study; plans and success rules are in the repository named in the paper's Data Availability section. Feature sets, outcomes and intervals are as defined in the paper. As in the paper, Claude (Anthropic), a large language model, was used as a coding and writing assistant under the first author's instructions.
 
 """
 

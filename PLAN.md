@@ -465,6 +465,6 @@ on the count label over the same sprints. No success rule: this is a description
 ## 24. Last edits before submission (14 Dec 2026)
 
 No analysis changed. Text only: abstract shortened to 249 words and its reopened-issue figure worded as issue-sprint
-pairs; a citation to Claude in every section (IEEE Access checklist); the two paired tests named; two sentences in the
+pairs; the AI-use statement reworded (Claude named as a coding and writing assistant under the first author's instructions, cited in the Introduction and the Acknowledgment, which name the sections); the two paired tests named; one sentence in the
 Discussion offering an untested reading of why the gains fall on different labels; one clause in the Conclusion on the
 supervised text baseline. The review log and cover letter were taken out of the public tree. 165 of 165 checks pass.
