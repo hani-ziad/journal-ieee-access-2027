@@ -55,7 +55,7 @@ FRONT = r"""\begin{document}
 
 \title{What Predicts Sprint Spillover Without Hindsight? A Two-Source Benchmark of Feature Families on Public Jira Data}
 
-\author{\uppercase{Hani AbuSharkh}\authorrefmark{1,2}, \uppercase{Salah Bouktif}\authorrefmark{2}, and \uppercase{Rafat Damseh}\authorrefmark{2}}
+\author{\uppercase{Hani AbuSharkh}\authorrefmark{1,2} and \uppercase{Salah Bouktif}\authorrefmark{2}}
 
 \address[1]{Higher Colleges of Technology, Al Ain, United Arab Emirates (e-mail: habusharkh@hct.ac.ae)}
 \address[2]{United Arab Emirates University, Al Ain, United Arab Emirates}
@@ -63,8 +63,8 @@ FRONT = r"""\begin{document}
 %% \tfootnote{This work was supported in part by ...}
 
 \markboth
-{AbuSharkh \textit{et al.}: What Predicts Sprint Spillover Without Hindsight?}
-{AbuSharkh \textit{et al.}: What Predicts Sprint Spillover Without Hindsight?}
+{AbuSharkh and Bouktif: What Predicts Sprint Spillover Without Hindsight?}
+{AbuSharkh and Bouktif: What Predicts Sprint Spillover Without Hindsight?}
 
 \corresp{Corresponding author: Hani AbuSharkh (e-mail: habusharkh@hct.ac.ae).}
 
@@ -118,15 +118,6 @@ include search-based software engineering, software quality and testing, machine
 mining.
 \end{IEEEbiography}
 
-\vspace{-1.5\baselineskip}%% closes part of the class's gap before a biography so the three fit on one page
-\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{rafat_damseh.jpg}}]{Rafat Damseh}
-received the Ph.D. degree from Polytechnique Montr\'eal, Canada. He led machine
-learning projects at the Computational Clinical Neuroimaging Group of the MGH Martinos Center for
-Biomedical Imaging, Harvard Medical School. He joined United Arab Emirates University in 2021 and is
-an Associate Professor in the Department of Computer Science and Software Engineering, College of Information Technology, United Arab
-Emirates University, Al Ain. His research interests include machine learning and deep learning for
-medical image computing and computer-aided diagnosis.
-\end{IEEEbiography}
 
 \vspace{0pt plus 1filll}%% IEEEtran puts stretchable space (plus 1fil) before each biography; this stronger glue takes it, so the last biographies are not spread down the page
 
@@ -158,7 +149,7 @@ SUP_FRONT = r"""\begin{document}
 \medskip
 {\large What Predicts Sprint Spillover Without Hindsight? A Two-Source Benchmark of Feature Families on Public Jira Data\par}
 \medskip
-Hani AbuSharkh, Salah Bouktif and Rafat Damseh
+Hani AbuSharkh and Salah Bouktif
 \end{center}
 
 \noindent This file reports in full the three exploratory rounds of planning-time features that the paper's Appendix summarises, the result rows for the two further labels (seriously late and scope churn), the paired tests across projects and the three-learner table that the Robustness section summarises. Every analysis here was run after the main study; plans and success rules are in the repository named in the paper's Data Availability section. Feature sets, outcomes and intervals are as defined in the paper. As in the paper, Claude (Anthropic), a large language model, was used as a coding and writing assistant under the first author's instructions.

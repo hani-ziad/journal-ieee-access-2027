@@ -468,3 +468,6 @@ No analysis changed. Text only: abstract shortened to 249 words and its reopened
 pairs; the AI-use statement reworded (Claude named as a coding and writing assistant under the first author's instructions, cited in the Introduction and the Acknowledgment, which name the sections); the two paired tests named; one sentence in the
 Discussion offering an untested reading of why the gains fall on different labels; one clause in the Conclusion on the
 supervised text baseline. The review log and cover letter were taken out of the public tree. 165 of 165 checks pass.
+
+
+Same day (14 Dec 2026, evening): Rafat Damseh asked to be removed from the author list. Two authors now: Hani AbuSharkh and Salah Bouktif. Author block, running head, biography, supplement byline and cover letter changed; no text, number or analysis changed. Still 19 pages.
