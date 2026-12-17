@@ -1,5 +1,7 @@
 # Journal study for IEEE Access (2027)
 
+> **Superseded (18 Dec 2026).** This repository is kept as the record of the earlier, five-label version of the study, with its plan (`PLAN.md`) and all its results. The journal paper now reports the two spillover labels in the main text and the other three in its supplementary material. The current code and paper are at https://github.com/hani-ziad/sprint-spillover-benchmark. Nothing here will change again.
+
 A new study, separate from the two CCECE 2027 papers in the SwEng_202610 repository. This repository is standalone: the change-log reconstruction code of the earlier phases is vendored under `prior/` (only path constants changed), and the eight-project extract plus the ten outside projects are under `data/raw/`. The paper goes to IEEE Access only after the CCECE decision (25 March 2027); if IEEE Access rejects it, the fallback is *Information* (MDPI).
 
 **Read `PLAN.md` first.** It says what the paper is, fixes every label, feature, comparison and hypothesis, names a primary analysis, and logs every change with its reason. Every result is reported whatever it shows.
